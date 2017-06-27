@@ -2,7 +2,7 @@ Welcome to the INCC6 wiki!
 ### LA-UR-10-6227
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Los_Alamos_logo.svg/200px-Los_Alamos_logo.svg.png)
 <p>Nuclear Nonproliferation Division</p>
-Safeguards Science and Technology Group, N-1
+<p>Safeguards Science and Technology Group, N-1</p>
 <p>Safeguards and Security Systems Group, N-4</p>
           
                                 INCC Software
