@@ -1,0 +1,11 @@
+# Introduction
+
+### overview
+
+INCC is a general purpose neutron coincidence counting program that runs on personal computers running any Microsoft Windows operating system. It is intended for nondestructive passive and active neutron verification applications. Passive neutron verification techniques include calibration curve, known alpha, known multiplication, add-a-source, multiplicity, curium ratio and truncated multiplicity. Active techniques include calibration curve, multiplicity, collar and active/passive. You can use all of these techniques with INCC. Active multiplicity presently determines the neutron multiplication of a uranium item, but does not determine the uranium mass.
+
+You can verify items using multiple verification techniques at the same time by selecting multiple analysis methods. For example, you might verify plutonium items using the passive calibration curve and the known alpha techniques simultaneously. Collar verifications cannot be combined with other verification techniques. You can group verification measurements by inspection number.
+
+You can use any of the common coincidence electronics packages: the Canberra JSR-11 and JSR-12, the Canberra JSR-14 in either PSR or JSR-12 mode, the Los Alamos MSR4 multiplicity module, the Canberra 2150 multiplicity module (a commercial version of the MSR4), the Los Alamos and Aquila portable shift register (PSR), the Los Alamos intelligent shift register (ISR), the Advanced Multiplicity Shift Register (AMSR) and the Los Alamos dual gated shift register (DGSR). To use the Canberra JSR-14, you must use the Canberra program to set the high voltage mode to “portable”.
+
+All measurement results are stored in both database and text files. You can save and restore the entire database or measurement data, measurement (detector) parameters and calibration parameters for transfer between computers. You can import Stratum Authority and Item Relevant Data files from IFSS, SPAN and NMAX. You can export files for the Operator-Inspector Measurement Database and Logsheet and you can export Performance Monitoring files. You can review, create reports and print any measurement data and results at any time.
