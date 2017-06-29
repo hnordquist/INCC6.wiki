@@ -1,0 +1,5 @@
+# Units
+Unless otherwise stated, time is in seconds, mass is in grams, rates are in counts per second, lengths are in centimeters and isotopic composition is in weight percent. To convert from parts per million (ppm) to weight percent, divide by 10,000.
+
+# Date format
+The format in a date edit field will always be whatever you have chosen for your computer. You will get an error message that tells you the correct format if you try to enter an invalid date. You may use “Regional Settings” in the “Control Panel” group to change the date format. The date format for results will always be YY.MM.DD, regardless of what format you have chosen for your computer. The years 52 through 99 represent 1952 through 1999. The years 00 through 51 represent 2000 through 2051. All arithmetic involving years, such as the decay correction of isotopics, is done in Julian time so that the two digit year is not a problem.
