@@ -27,3 +27,8 @@ To perform the installation:
 3. Double-click on the named file to run the INCC installation,, and follow the instructions. The installation software will guide you through the required steps.
 4. The default installation location is C:\incc. But you may choose a location other than the default to install the software.
 5. When the installation has completed, click on Start, then click on Programs, then click on the INCC file folder and then click on the INCC 5 icon. The program should start up, and display the main menu in Inspection mode.
+
+# Integrated Review Installation Configuration
+INCC normally uses contextual locations for runtime assets. These asset locations and names may be modified using entries in the InccCfg.ini file. When installed as a supporting tool within a LANL Integrated Review Software installation, INCC may optionally use the asset location features of the Facility Manager application. The Facility Manager maintains locations of data and configuration paths for the use of tools such as INCC. To use the FacilityManager features, create or edit the file InccCfg.ini; said file must reside in the same folder as the INCC executable, incc.exe. Disable the existing configuration entries by prefixing the entries with using # characters, and add the two lines below. The next time INCC runs, INCC resource asset locations will be determined using the current facility defined for the Facility Manager.
+[DEFAULT_FACILITY_INFO]
+bUSEIRS=y
