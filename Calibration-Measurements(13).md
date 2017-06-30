@@ -1,0 +1,16 @@
+# Calibration Measurements
+1. Select Acquire | Calibration. You must be in Maintenance mode.
+2. Select the material type for your calibration standard.
+3. Select an item id from the drop down list or type in a new item id, type in the known mass of your standard.
+4. Enter any comment you want to make.
+5. Enter the count time per cycle in seconds and the number of cycles, or using measurement precision, enter the percent precision and the lower and upper limits on the number of cycles.
+6. Select "Shift register" as the data source.
+7. Select quality control (QC) tests on, that is, check the box.
+8. Check the print box if you want printed results at the end of the measurement. You can always print results later under Report | Calibration if you do not want to print now. Check the ending comment box if you want to be able to add a description of the measurement when it has completed.
+9. Select the "Isotopics" button and enter the isotopic composition for your calibration standard.
+10. Analysis methods for which you want to calibrate must have already been selected from Maintain | Calibration | Analysis Methods. There are four analysis methods that you can use for calibration in this program: passive calibration curve, active calibration curve, known alpha, and add-a-source. The calibration procedures for the other analysis methods are not as simple and are not part of the INCC program.
+The add-a-source calibration is used to get calibration data for the doubles rate from the item versus the effective 240Pu mass of the item. You must get the calibration coefficients for the add-a-source correction factor outside this program.Be certain that the measurement (detector) parameters are set the way you want them in Setup | Measurement Parameters because the calibration results depend on these parameters, and you must use the same parameters for the verification measurements.
+In addition, if you want to do calibration measurements using the known alpha method, you must enter the alpha weight and the rho-zero values in Maintain | Calibration | Known Alpha.
+11. Select the "OK" button and the calibration measurement will start.
+12. You can end the measurement early, if desired, by selecting "Quit measurement with results" or "Abort measurement" button. If you choose the quit option, the results will be calculated with the data from the cycles completed so far. If you choose the abort option all the data from the current measurement will be destroyed.
+13. When the measurement is finished, you will get two results windows, one for the cycle data and one for the final results. The last twenty results windows will stay on the screen unless you close them manually. Final results are produced for each analysis method selected. For the active calibration curve method, the results are the doubles rate and standard deviation. For the passive calibration curve and add-a-source methods, the results are the effective 240Pu mass and the doubles rate with its standard deviation. For the known alpha method, the results are the effective 240Pu mass and the doubles rate, with its standard deviation, corrected for multiplication .
