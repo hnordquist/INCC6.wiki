@@ -30,5 +30,6 @@ To perform the installation:
 
 # Integrated Review Installation Configuration
 INCC normally uses contextual locations for runtime assets. These asset locations and names may be modified using entries in the InccCfg.ini file. When installed as a supporting tool within a LANL Integrated Review Software installation, INCC may optionally use the asset location features of the Facility Manager application. The Facility Manager maintains locations of data and configuration paths for the use of tools such as INCC. To use the FacilityManager features, create or edit the file InccCfg.ini; said file must reside in the same folder as the INCC executable, incc.exe. Disable the existing configuration entries by prefixing the entries with using # characters, and add the two lines below. The next time INCC runs, INCC resource asset locations will be determined using the current facility defined for the Facility Manager.
+
 [DEFAULT_FACILITY_INFO]
 bUSEIRS=y
