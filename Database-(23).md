@@ -1,0 +1,9 @@
+# Database
+
+File | Database provides a quick way to switch databases in INCC, without replacing the primary default INCC database. The menu command opens a list dialog. The current database path is the first entry in the list. The additional entries in the list are for adding paths to other databases. To change a database, 1) check the box to the left of the desired database, 2) select the “OK” button to switch to the new INCC database.
+
+To add a database to the list of database choices, 1) select the list entry to hold the path to the new database, 2) use the “Select” button to navigate to the database folder of an INCC database, 3) then when the folder with the correct filename is found, select “Open”, 4) the new database location will be placed in the list entry selected. Note that an INCC database folder must contain the database file ncc_db.dbd, the file dialog operation in step 3 will not accept a database folder section without the presence of this file. Additional checking occurs to detect if the selected database is compatible with current INCC software. The operation in step 3 will not open an INCC database from version prior to 5.00. Attempting to open an INCC database version prior to 5.00 generates an informational warning message. Please refer to see File | Restore All Data above for the correct procedure for accessing an INCC database version prior to INCC 5.00.
+
+In a standalone INCC installation, the selected databases and last current database information is retained across INCC invocations. The last database accessed using the database switch feature will be the default database for INCC the next time INCC is started.
+
+Note: when INCC runs under the control of a LANL Integrated Review System (IRS) configuration, database choices are temporary, changes are not retained after INCC is closed. INCC will restart using the IRS configured INCC database. The location of the earlier database choice is retained for convenience.
