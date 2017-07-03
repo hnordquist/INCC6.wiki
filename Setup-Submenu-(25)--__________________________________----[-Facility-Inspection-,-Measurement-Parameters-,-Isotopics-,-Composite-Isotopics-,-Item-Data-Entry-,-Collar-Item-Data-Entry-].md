@@ -65,7 +65,8 @@ Multiple composite isotopic data sets may be stored in the database simultaneous
 
 To use this feature, select Setup | Item Data Entry. You can enter item ids to be measured, along with their material balance area, material type, isotopics, stratum id, inventory change code, I/O code, declared mass, heavy metal declared uranium mass and heavy metal declared length. You can only select a material type, isotopics id and stratum id from a drop down list. Therefore, you must have already entered the desired material types from the Material Type Add/Delete dialog box, the desired isotopics from the Isotopics dialog box and the desired stratum ids from Stratum id Add/Delete dialog box. You may also enter item from a disk file through the File | Get External Data | Item Relevant Data File option.
 The possible values for the Inventory change code are:
-Blank field PIV or IIV
+
+Blank field-  PIV or IIV
 
 RD- Received during interim (domestic)
 
@@ -81,7 +82,7 @@ SN- Shipped/measured during interim inspection
 
 The possible values for the I/O code are:
 
-Blank field PIV
+Blank field- PIV
 
 X- IIV
 
