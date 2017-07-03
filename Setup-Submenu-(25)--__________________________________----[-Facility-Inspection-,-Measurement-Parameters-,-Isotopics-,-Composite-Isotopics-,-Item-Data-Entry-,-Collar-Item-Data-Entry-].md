@@ -54,3 +54,55 @@ CO Composite
 
 If the isotopics source code is CO, all the isotopic composition values and dates will be grayed out because composite isotopics can only be changed by selecting Setup | Composite Isotopics. Selecting the "Add isotopics data set" button, and then typing in the isotopics id in the dialog box that will appear will allow you to enter a new set of isotopics even if the previously displayed isotopics were grayed out because the isotopics source code was CO.
 Multiple isotopic data sets may be stored in the database simultaneously, and a particular set may be selected by its isotopics id. The selected isotopics data set will be used by all verifications until another one is selected. An isotopics data set may be written to a disk file by selecting the "Write isotopics to file" button, and then selecting the disk drive, path and file name from the standard Windows Save As dialog box that will appear. A new isotopics data set may be created by typing in the desired isotopics values, then selecting the "Add isotopics data set" button, and then typing in the isotopics id in the dialog box that will appear. The isotopics values for an already existing isotopics data set may be changed by selecting the desired isotopics id, typing in the new values, and then selecting the "Save isotopics data set" button. The isotopics id for an existing isotopics data set may be changed by selecting the desired isotopics id, selecting the "Edit isotopics id" button, and then typing in the new isotopics id in the dialog box that will appear. An isotopics data set may be deleted from the database by selecting the desired isotopics id and then selecting the "Delete isotopics data set" button. This will be necessary when the maximum of 1000 isotopics data sets is reached.
+
+# Composite Isotopics
+To use this feature, select Setup | Composite Isotopics. The composite plutonium isotopic composition, consisting of up to 20 sets of isotopics, for the verification item can either be entered from the keyboard or read in from a disk file. Enter the 241Am content as weight percent of plutonium. When you have all the isotopic compositions entered correctly, select the "Calculate and Store Isotopics" button. This will cause the composite isotopics, weighted by mass, to be calculated and stored in the isotopics database using the composite isotopics id. Only isotopic compositions with a mass greater than zero will be included in the composite isotopics calculation. The composite isotopic composition is weighted by mass. If you forget to select the "Calculate and Store Isotopics" button, you will be reminded when you select OK to exit the composite isotopics dialog box.
+
+If you use a disk file for the composite plutonium isotopic composition, the file must contain first the composite isotopics id, then the mass in grams Pu, and then the isotopic data in the same order as shown in the dialog box, with the errors at the end. Repeat the mass, isotopic data and errors for each set that makes up the isotopic composition. The dates must be in the format chosen for your windows system. You can change the date format through the control panel by clicking on the “Regional settings” icon. The disk file must be a text (ASCII) file, with the data elements separated by commas. If the composite isotopics id contains spaces, it must be enclosed in double quotes. For a complete description of the composite isotopics file format, see "Composite isotopics data file format".
+
+Multiple composite isotopic data sets may be stored in the database simultaneously, and a particular one may be selected by its composite isotopics id. A composite isotopics data set may be written to a disk file by selecting the "Write composite isotopics to file" button, and then selecting the disk drive, path and file name from the standard Windows Save As dialog box that will appear. A new composite isotopics data set may be created by typing in the desired composite isotopics values, then selecting the "Add composite isotopics data set" button, and then typing in the composite isotopics id in the dialog box that will appear. The composite isotopics values for an already existing composite isotopics data set may be changed by selecting the desired composite isotopics id, typing in the new values, and then selecting the "Save composite isotopics data set" button. The composite isotopics id for an existing composite isotopics data set may be changed by selecting the desired composite isotopics id, selecting the "Edit composite isotopics id" button, and then typing in the new composite isotopics id in the dialog box that will appear. A composite isotopics data set may be deleted from the database by selecting the desired composite isotopics id and then selecting the "Delete composite isotopics data set" button. This will be necessary when the maximum of 1000 composite isotopics data sets is reached.
+# Item Data Entry
+
+To use this feature, select Setup | Item Data Entry. You can enter item ids to be measured, along with their material balance area, material type, isotopics, stratum id, inventory change code, I/O code, declared mass, heavy metal declared uranium mass and heavy metal declared length. You can only select a material type, isotopics id and stratum id from a drop down list. Therefore, you must have already entered the desired material types from the Material Type Add/Delete dialog box, the desired isotopics from the Isotopics dialog box and the desired stratum ids from Stratum id Add/Delete dialog box. You may also enter item from a disk file through the File | Get External Data | Item Relevant Data File option.
+The possible values for the Inventory change code are:
+Blank field PIV or IIV
+
+RD- Received during interim (domestic)
+
+RF- Received during interim (foreign)
+
+RN- Received during interim
+
+SD- Shipped/measured during interim inspection (domestic)
+
+SF- Shipped/measured during interim inspection (foreign)
+
+SN- Shipped/measured during interim inspection
+
+The possible values for the I/O code are:
+
+Blank field PIV
+
+X- IIV
+
+I- Received during interim
+
+A- Received/measured during PIV and before PIV date
+
+C- Received/measured during PIV and after PIV date
+
+O- Shipped/measured during interim inspection
+
+B- Shipped/measured during PIV and before PIV date
+
+D- Shipped/measured during PIV and after PIV date
+
+F- Flow measurement
+
+T- Test measurement
+
+Z- Other
+
+# Collar Item Data Entry
+
+To use this feature, select Setup | Collar Item Data Entry. You can enter collar item ids to be measured, along with their rod length, rod length error, total 235U, total 235U error, total 238U, total 238U error, total number of rods, total number of poison rods, poison percent, poison percent error and poison rod type. You can only select a poison rod type. Therefore, you must have already entered the desired poison rod type from Poison Rod Type Add/Delete. For each collar item you must also have used Item Data Entry to create a corresponding entry.
