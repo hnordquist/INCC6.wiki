@@ -20,7 +20,7 @@ To use this analysis method select Maintain | Calibration | Passive Calibration 
 
       4. D = a (1 - e^-bm)
 
-Where D is the doubles rate, m is the mass of effective 240Pu or 235U, and a, b, c, and d are calibration coefficients.
+Where D is the doubles rate, m is the mass of effective <sup>240</sup>Pu or 235U, and a, b, c, and d are calibration coefficients.
 
 You can enter the parameters from the keyboard or use the Deming code to enter the parameters automatically. The extra error term (sigma x) is always zero unless you change it from the keyboard. This error is used to account for extra error sources, for example, error sources not accounted for by the curve fitting process. The extra error is expressed as percent relative standard deviation; the corresponding mass error is combined quadratically with the mass error calculated from the calibration curve variances and covariances and the doubles rate standard deviation.
 The polynomial curve type can have more than one solution for a specified doubles rate. In this case the software selects the smallest mass that is within the upper and lower mass limits. If there is no solution within the mass limits, then the software selects the smallest positive mass. If there is no positive mass, then the least negative mass is selected.
@@ -44,15 +44,15 @@ To use this analysis method select Maintain | Calibration | Known Alpha. There i
    
    D = a + bm
 
-Where D is the doubles rate corrected for multiplication and m is the effective 240 Pu mass.
+Where D is the doubles rate corrected for multiplication and m is the effective <sup>240</sup> Pu mass.
 
 The alpha value is the ratio of neutrons from (alpha, n) reactions to neutrons from spontaneous fissions. For pure plutonium metal, alpha is zero because there are no (alpha, n) reactions. For pure plutonium oxide, alpha can be calculated from the plutonium isotopic composition because the (alpha, n) yield for oxygen is known for each of the plutonium isotopes. This calculation is performed by the software. The alpha value used for the multiplication-correction calculation is the alpha value for pure plutonium oxide multiplied by a weighting factor called the alpha weight. For pure plutonium metal the alpha weight is zero, For pure plutonium oxide, the alpha weight is one. If items have uniform impurities that change the alpha value for pure oxide by a known amount, the alpha value for these items can be calculated by using the appropriate alpha weight.
 
-Rho-zero is the ratio of the doubles to singles rates times (1 + α) for a nonmultiplying item of 240Pu. Rho-zero is used as a reference value for the multiplication correction calculation. It depends on the detector parameters. Get the recommended value for rho-zero from the user's manual for the detector.
+Rho-zero is the ratio of the doubles to singles rates times (1 + α) for a non multiplying item of <sup>240</sup>Pu. Rho-zero is used as a reference value for the multiplication correction calculation. It depends on the detector parameters. Get the recommended value for rho-zero from the user's manual for the detector.
 
 You can enter the calibration coefficients a and b and their variances and covariance from the keyboard or use the Deming code to enter the values automatically. The alpha weight, rho-zero, and the extra error term (sigma x) must be entered from the keyboard. The extra error term (sigma x) is always zero unless you change it from the keyboard. This error is used to account for extra error sources, for example, error sources not accounted for by the curve fitting process. The extra error is expressed as percent relative standard deviation; the corresponding mass error is combined quadratically with the mass error calculated from the calibration curve variances and covariances and the doubles rate standard deviation.
 
-The constant k is used in the equation that determines the neutron multiplication. It depends on the moments of the spontaneous fission neutron distributions of 240Pu and on the induced fission neutron distributions of 239Pu. The default value is 2.166.
+The constant k is used in the equation that determines the neutron multiplication. It depends on the moments of the spontaneous fission neutron distributions of <sup>240</sup>Pu and on the induced fission neutron distributions of 239Pu. The default value is 2.166.
 
 There are two heavy metal correction parameters for MOX "collar" measurements, and a radio button to enable these parameters which are usually not used. The correction factor is applied to the singles and doubles as follows:
 
@@ -112,7 +112,7 @@ The curve types that can be used for calculating the correction factor are:
 
     moisture corrected Dc = Dc * CF
 
-The moisture corrected Dc is then used in the multiplication corrected calibration curve to determine the effective 240Pu mass.
+The moisture corrected Dc is then used in the multiplication corrected calibration curve to determine the effective <sup>240</sup>Pu mass.
 
 The calibration parameters can be printed with the measurement (detector) parameters by selecting the "Print calibration parameters" button.
 
