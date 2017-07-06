@@ -117,3 +117,51 @@ The moisture corrected Dc is then used in the multiplication corrected calibrati
 The calibration parameters can be printed with the measurement (detector) parameters by selecting the "Print calibration parameters" button.
 
 # Known M
+To use this analysis method select Maintain | Calibration | Known M. There is a calibration parameter set for each material type. A set consists of five nuclear data constants, calibration coefficients b and c, and the excess error, sigma(x). You will probably not need to change the nuclear constants from their default values:
+   
+Spontaneous fission rate of  <sup>240</sup>Pu (fissions/g/s): 473.5
+1st factorial moment of  <sup>240</sup>Pu spontaneous fission neutron distribution: 2.154
+2nd factorial moment of  <sup>240</sup>Pu spontaneous fission neutron distribution: 3.789
+1st factorial moment of  <sup>239</sup>Pu 2-MeV induced fission neutron distribution: 3.163
+2nd factorial moment of  <sup>239</sup>Pu 2-MeV induced fission neutron distribution:8.240
+
+The calibration coefficients b and c relate the neutron multiplication (M) to the effective <sup>239</sup>Pu mass (m) through the calibration equation:
+M = 1 + bm + cm^2
+All parameters must be entered from the keyboard. The calibration of M versus m must be done outside this program. The extra error is expressed as percent relative standard deviation; the corresponding mass error is combined quadratically with the mass error calculated from the calibration curve variances and covariances and the doubles rate standard deviation.
+
+The calibration parameters can be printed with the measurement (detector) parameters by selecting the "Print calibration parameters" button.
+
+# Passive Multiplicity
+
+### To use this analysis method select Maintain | Calibration | Passive Multiplicity.
+
+There are five types of analysis: (1) conventional multiplicity, (2) weighted point model multiplicity, (3) solve for efficiency, (4) dual-energy model, and (5) known alpha. Only one type can be used at a time. Radio buttons are used to make the selection. Conventional multiplicity analysis solves for effective <sup>240</sup>Pu mass, neutron multiplication, and alpha from the singles, doubles, and triples rates using energy-independent, point model equations and using the detection efficiency and gate fractions entered as measurement parameters. The weighted point model multiplicity analysis allows the coefficients of the point model equations to be modified. If the detection efficiency is unknown, but the plutonium mass is very small (e.g., waste measurements in moderated drums), then the neutron multiplication can be neglected and the point-model equations can be solved for effective <sup>240</sup>Pu mass, alpha, and efficiency. The dual-energy model is an extension of the energy independent, point-model equations that uses two neutron energies: one to approximate the average energy of the (alpha,n) neutrons and one for the fission-spectrum neutrons. The known alpha option calculates alpha from isotopics and solves for multiplication, efficiency and <sup>240</sup>Pu effective mass. For this case, the error analysis is simplified by only using the triples error, and ignoring the singles and doubles error.
+There is a calibration parameter set for each material type. A set consists of seven nuclear data constants, three calibration coefficients (a, b, c), and the excess error, sigma(x). In addition, for dual-energy analysis, the calibration parameters include a table of energy-dependent values for (1) the detection efficiency for (alpha,n) neutrons, (2) the ratio of the efficiency of the inner ring of 3He tubes to that of the outer ring for (alpha,n) neutrons, and (3) the ratio of the induced-fission probability for (alpha,n) neutrons to that for fission-spectrum neutrons.
+You will probably not need to change the nuclear constants from their default values:
+Spontaneous fission rate of <sup>240</sup>Pu (fissions/g/s):
+
+1st factorial moment of <sup>240</sup>Pu spontaneous fission neutron distribution: 2.154
+
+2nd factorial moment of <sup>240</sup>Pu spontaneous fission neutron distribution: 3.789
+
+3rd factorial moment of <sup>240</sup>Pu spontaneous fission neutron distribution: 5.211
+
+1st factorial moment of <sup>239</sup>Pu 2-MeV induced fission neutron distribution: 3.163
+
+2nd factorial moment of <sup>239</sup>Pu 2-MeV induced fission neutron distribution: 8.240
+
+3rd factorial moment of <sup>239</sup>Pu 2-MeV induced fission neutron distribution: 17.321
+
+Coefficients a, b, and c determine a correction factor (CF1) for the effective <sup>240</sup>Pu assay mass that depends on the neutron multiplication (M) through the equation:
+
+CF1 = a + b (M - 1) + c (M - 1)^2
+
+For no correction, set a = 1 and b = c = 0.
+
+The efficiency correction factor (ECF) is used to make small adjustments to the detection efficiency for different material types. The value used in the code in passive multiplicity analysis is the product of the detector efficiency (from the Measurement Parameters dialog) multiplied by the ECF. This allows samples with significantly different properties (size, shape, isotopic composition etc.) to be analyzed without changing the detector in INCC. The default value is 1.0.
+
+The known alpha model uses the alpha weight value. The (alpha, n) yield is calculated assuming the plutonium is pure oxide. The alpha weight is a weighting factor that can be used to adjust the calculated yield as needed. For pure oxide alpha weight is 1; for pure metal alpha weight is 0. This parameter is only used for known alpha multiplicity analysis.
+
+All parameters must be entered from the keyboard. The coefficients a, b and c must be determined outside this program. The extra error is expressed as percent relative standard deviation; the corresponding mass error is combined quadratically with the mass error calculated from the calibration curve variances and covariances and the doubles rate standard deviation.
+
+The calibration parameters can be printed with the measurement (detector) parameters by selecting the "Print calibration parameters" button.
