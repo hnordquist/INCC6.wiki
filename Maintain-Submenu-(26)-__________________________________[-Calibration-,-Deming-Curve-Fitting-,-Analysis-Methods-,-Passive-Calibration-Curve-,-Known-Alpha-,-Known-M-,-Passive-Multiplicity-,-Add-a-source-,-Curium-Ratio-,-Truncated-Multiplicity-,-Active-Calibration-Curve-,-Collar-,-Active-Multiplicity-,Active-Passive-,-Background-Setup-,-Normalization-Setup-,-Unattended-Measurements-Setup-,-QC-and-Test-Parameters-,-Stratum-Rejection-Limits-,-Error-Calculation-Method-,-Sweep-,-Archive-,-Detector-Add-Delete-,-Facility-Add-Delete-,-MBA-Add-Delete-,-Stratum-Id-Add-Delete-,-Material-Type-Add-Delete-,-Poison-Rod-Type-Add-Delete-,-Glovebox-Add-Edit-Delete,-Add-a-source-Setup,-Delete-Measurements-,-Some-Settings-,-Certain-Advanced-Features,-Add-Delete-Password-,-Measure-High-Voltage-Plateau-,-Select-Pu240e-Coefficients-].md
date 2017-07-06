@@ -382,3 +382,24 @@ If you choose “Calculate the accidentals count rates (T^2G)” then the follow
     Doubles rate = ((Reals + Accidentals) - (singles * singles * gate length)) / count time
 If you choose to calculate the accidentals rates then the error analysis will automatically be set to the sample standard deviation method. The default is to use the measured accidentals rates. When the doubles rate is obtained from the calculated accidentals coincidence rate, the doubles rate for a complete measurement is calculated as the average of the doubles rates for the individual cycles and differs slightly from the doubles rate calculated from the summed raw data; this method was chosen because the calculation assumes that the singles rate is constant during the data collection, and this is more likely to be true for each cycle than for the entire measurement.
 # Stratum Rejection Limits
+To use this feature, select Maintain | Stratum Rejection Limits. For each stratum id you can enter a historical bias, historical random uncertainty and historical systematic uncertainty for the current detector. These values may also be obtained from Stratum Authority disk files by using File | Get External Data | Stratum Authority File. For verification measurements the mass acceptance test is as follows:
+
+Total uncertainty (delta) = sqrt (random^2 + systematic^2)
+
+Then the acceptance range is:
+
+bias - 3 * delta <= ((declared mass - measured mass) / declared mass) <= bias + 3 * delta
+
+If the measured mass is outside this acceptance range, then the measurement will be marked as having failed the quality test on all results displays and printouts and the discrepancy/anomaly flag will be set to “Y” and the delta value will be reported as the relative standard deviation in the PSA/Logsheet output file.
+# Error Calculation Method
+To use this feature, select Maintain | Error Calculation Method.
+
+There are two choices for calculating the measurement errors that result from counting statistics fluctuations: theoretical standard deviation and sample standard deviation. The theoretical standard deviations are calculated from error models that approximate the true errors; these errors are accurate to within about ±15% and can be calculated from any number of cycles. The sample standard deviations are calculated from the observed scatter of repeated cycles; the accuracy of these errors is determined by the number of cycles. The relative error of the sample standard deviation is 1√(2/n), where n is the number of cycles.
+The default selection is theoretical standard deviations. For highly multiplying items, the theoretical error models underestimate the true errors by 50% to 100%, so sample standard deviations are recommended for this kind of material.. If an AMSR is being used then the sample standard deviation is always used regardless of which error method is chosen because the theoretical models will overestimate the errors.
+
+# Sweep
+To configure and control the activation of this feature, select Maintain | Sweep. The Sweep Data Feature dialog is displayed. Configure the ‘Sweep’ features and select “OK”.
+‘Sweep’ is an automatic backup feature for analysis results. An INCC analysis creates text report using a time and date naming scheme (see Output files - File Naming Conventions below). INCC can also export a complete binary copy of all analysis results for a specific detector. INCC creates a separate file for each analysis which include the original measurement data, the calibration parameters used for the analysis, and the complete analysis results (see Maintain | Transfer Save As/Export for transfer file details). ‘Sweep’, when activated, takes advantage of these two types of INCC output files by automatically copying a text result and a binary transfer file to a user determined location. When activated, ‘Sweep’ will create these copies for each measurement analysis performed.
+To activate 'Sweep', select the “Use the Sweep Feature” check box on the Sweep Feature Data dialog. To choose a sweep location, select the “Select Location:” button, and use the presented file dialog to navigate to the desired location, the folder to place the ‘swept’ copies of measurement results. Select “OK” to save the settings and close the dialog. Subsequent measurement analyses will use these ‘Sweep’ settings.
+
+Because both the transfer binary file and the text results files share the same measurement file name and type file suffix, the ‘Sweep’ feature adds the .TXT suffix to the test results file. For example, suppose the ‘Sweep’ location is set to d:\Sweep\helvetii\, and the ‘Sweep’ feature has been activated. A Verification measurement is performed, with results file name 576O5502.VER. The transfer file name will also be 576O5502.VER. The ‘Sweep’ feature simply appends a .txt to the test results file 576O5502.VER.txt. Two files are copied to the sweep location: 576O5502.VER.and 576O5502.VER.txt.
