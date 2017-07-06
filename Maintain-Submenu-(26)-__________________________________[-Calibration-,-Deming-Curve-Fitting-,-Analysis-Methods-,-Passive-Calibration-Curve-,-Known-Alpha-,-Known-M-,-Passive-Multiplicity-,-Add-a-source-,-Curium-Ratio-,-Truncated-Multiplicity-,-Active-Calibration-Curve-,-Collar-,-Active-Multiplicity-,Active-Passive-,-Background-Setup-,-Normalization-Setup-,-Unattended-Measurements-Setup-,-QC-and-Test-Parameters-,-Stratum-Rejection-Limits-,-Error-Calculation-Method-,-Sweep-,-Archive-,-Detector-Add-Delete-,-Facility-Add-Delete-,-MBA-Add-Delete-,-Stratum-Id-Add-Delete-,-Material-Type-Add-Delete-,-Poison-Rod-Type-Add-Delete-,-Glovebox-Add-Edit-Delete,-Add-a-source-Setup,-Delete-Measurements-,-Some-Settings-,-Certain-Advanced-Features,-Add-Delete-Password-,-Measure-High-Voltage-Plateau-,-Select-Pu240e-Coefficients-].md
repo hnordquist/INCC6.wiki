@@ -285,3 +285,22 @@ There is a set of calibration parameters for each material type. For active mult
 3rd factorial moment of fast neutron induced fission of <sup>235</sup>U: 9.476
 
 The calibration parameters can be printed with the measurement (detector) parameters by selecting the "Print calibration parameters" button.
+
+# Active/Passive
+### To use this analysis method select Maintain | Calibration | Active/Passive.
+The active/passive technique is used for the active verification of items which have a passive neutron yield. At present this technique simply subtracts the passive count rates from the active count rates and calculates the effective 235U mass from the calibration curve.
+There is a calibration parameter set for each material type. A set consists of the curve type, the coefficients, the variances, the covariances, and an extra error term (sigma x).
+
+The curve types are:
+
+    1. D = a + bm + cm^2 + dm^3
+    2. D = am^b
+    3. D = am / (1 + bm)
+    4. D = a (1 - e^-bm)
+
+Where D is the doubles rate, m is the mass of effective 240Pu or 235U, and a, b, c, and d are calibration coefficients.
+You can enter the parameters from the keyboard or use the Deming code to enter the parameters automatically. The extra error term (sigma x) is always zero unless you change it from the keyboard. This error is used to account for extra error sources, for example, error sources not accounted for by the curve fitting process. The extra error is expressed as percent relative standard deviation; the corresponding mass error is combined quadratically with the mass error calculated from the calibration curve variances and covariances and the doubles rate standard deviation.
+The calibration parameters can be printed with the measurement (detector) parameters by selecting the "Print calibration parameters" button.
+
+# Background Setup
+You can inspect and change the background count rates under Maintain | Background Setup. The background rates are the passive singles, doubles, and triples rates with errors (room background), the active background singles rate and error (AmLi source background), and the passive and active background rates in scaler 1 and scaler 2 (the extra scalers on the PSR, MSR4, 2150 and AMSR shift-register units). Normally you do not need to use the Background Setup option. After a background measurement has completed, the background rates are automatically stored.
