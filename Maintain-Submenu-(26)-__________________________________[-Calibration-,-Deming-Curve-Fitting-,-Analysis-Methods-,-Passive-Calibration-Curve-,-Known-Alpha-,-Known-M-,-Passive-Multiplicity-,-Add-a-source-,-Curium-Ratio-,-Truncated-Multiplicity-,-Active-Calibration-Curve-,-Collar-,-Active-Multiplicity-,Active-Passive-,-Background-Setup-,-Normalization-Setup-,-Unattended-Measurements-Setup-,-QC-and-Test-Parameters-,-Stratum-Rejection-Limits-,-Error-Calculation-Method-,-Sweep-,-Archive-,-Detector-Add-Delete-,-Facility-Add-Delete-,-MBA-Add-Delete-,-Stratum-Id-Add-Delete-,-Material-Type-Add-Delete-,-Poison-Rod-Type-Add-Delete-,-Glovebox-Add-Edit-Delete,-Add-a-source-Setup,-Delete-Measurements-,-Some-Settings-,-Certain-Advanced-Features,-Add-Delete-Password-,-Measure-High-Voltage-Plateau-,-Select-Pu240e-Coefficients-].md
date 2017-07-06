@@ -165,3 +165,123 @@ The known alpha model uses the alpha weight value. The (alpha, n) yield is calcu
 All parameters must be entered from the keyboard. The coefficients a, b and c must be determined outside this program. The extra error is expressed as percent relative standard deviation; the corresponding mass error is combined quadratically with the mass error calculated from the calibration curve variances and covariances and the doubles rate standard deviation.
 
 The calibration parameters can be printed with the measurement (detector) parameters by selecting the "Print calibration parameters" button.
+
+# Add-a-source
+To use this analysis method select Maintain | Calibration | Add-a-source. There is a calibration parameter set for each material type. The parameters for the add-a-source technique consist of parameters for the calibration of the doubles rate versus effective <sup>240</sup>Pu mass and parameters for the add-a-source correction. The parameters for the calibration of doubles rate versus effective <sup>240</sup>Pu mass have the same meaning as those used for the passive calibration curve method. The parameters for the add-a-source correction consist of the number of add-a-source cycles, the add-a-source correction coefficients, the add-a-source reference date, and the add-a-source reference rates.
+
+The add-a-source measurement consists of the measurement of an item followed by the measurement of the item plus the add-a-source located at one to five positions in the assay chamber. The number of positions is set in the dialog box for "CompuMotor Setup" or “PLC Setup” under Maintain | Add-a-source Setup. The add-a-source parameter "Number of cycles" is the number of cycles for the add-a-source at each of the add-a-source positions.
+
+The add-a-source correction factor (cf) for the doubles rate is:
+
+    cf = 1 + a + b*delta + c*delta^2 + d*delta^3
+
+Where a, b, c, and d are calibration coefficients and:
+    delta = r - 1
+
+Where r is the ratio of the add-a-source reference doubles rate to the measured add-a-source doubles rate. The calibration coefficients a, b, c, and d must be determined outside this program.
+The add-a-source reference doubles rate (D0 average) is the average of the reference doubles rates for up to five add-a-source positions. As you enter the reference doubles rates for the add-a-source positions, the average is displayed. You cannot enter the average directly. The add-a-source reference date (D0 reference date) is the date when the reference doubles rates were measured at the add-a-source positions.
+The calibration coefficients for the passive calibration curve can be transferred automatically from the Deming program or can be entered from the keyboard. All add-a-source parameters must be entered from the keyboard. The extra error is expressed as percent relative standard deviation; the corresponding mass error is combined quadratically with the mass error calculated from the calibration curve variances and covariances and the doubles rate standard deviation.
+The calibration parameters can be printed with the measurement (detector) parameters by selecting the "Print calibration parameters" button.
+
+# Curium Ratio
+
+To use this analysis method select Maintain | Calibration | Curium Ratio. There is a calibration parameter set for each material type. A calibration parameter set consists of the curve type, coefficients, variances, covariances, an extra error term (sigma x), and a button choice for using either single or doubles rates for the analysis.
+
+The curve types are:
+
+    1. D = a + bm + cm^2 + dm^3
+
+    2. D = am^b
+    
+    3. D = am / (1 + bm)
+
+    4. D = a (1 - e^-bm)
+
+Where D is the count rate (doubles or singles, depending upon the selected button option), m is the mass of <sup>244</sup>curium, and a, b, c, and d are calibration coefficients.
+The parameters are entered from the keyboard. The extra error term (sigma x) is always zero unless you change it. This error is used to account for extra error sources, for example, error sources not accounted for by the curve fitting process (errors in the facility supplied curium mass ratios are not entered here). The extra error is expressed as percent relative standard deviation; the corresponding mass error is combined quadratically with the mass error calculated from the calibration curve variances and covariances and the count rate standard deviation.
+The calibration parameters can be printed with the measurement (detector) parameters by selecting the "Print calibration parameters" button.
+
+# Truncated Multiplicity
+
+The truncated multiplicity analysis method is used for the measurement of very small Pu items when the cosmic ray background interferes with the measurement. Truncated multiplicity analysis uses only the first three multiplicity values (the zeros, ones , and twos) in the multiplicity distributions and thus ignores the higher multiplicities that are produced primarily by cosmic rays; this improves the precision of the assay mass.
+To use this analysis method, select Maintain | Calibration | Truncated Multiplicity. Each material type has its own set of parameters. The truncated multiplicity parameters are the two calibration coefficients (a and b) and the choice of analysis methods. The analysis can be done using the known efficiency method, the unknown efficiency method, or both. In the known efficiency method, the efficiency is taken from the measurement parameters for the detector (under Setup | Measurement Parameters). In the unknown efficiency method the efficiency is calculated from the measured twos/ones ratio. If you select both analysis methods, you will get two verification results; the software does not try to select the preferred result. However, if you select truncated multiplicity with other analysis methods, such as passive multiplicity or calibration curve, then only the known efficiency solution from truncated multiplicity analysis is used to determine the primary result.
+The calibration coefficient 'a' is a correction factor for the measured ones rate in the known-efficiency solution. Select 'a' so that the assay mass is correct for a small Pu standard. The calibration coefficient 'b' is a correction factor for the measured ones rate in the unknown-efficiency solution. Select 'b' so that the assay mass is correct for a small Pu standard.
+
+# Active Calibration Curve
+
+To use this analysis method select Maintain | Calibration | Active Calibration Curve. There is a calibration parameter set for each material type. A set consists of the curve type, the coefficients, the variances, the covariances, and an extra error term (sigma x).
+
+The curve types are:
+
+    1. D = a + bm + cm^2 + dm^3
+
+    2. D = am^b 
+
+    3. D = am / (1 + bm)
+
+    4. D = a (1 - e^-bm)
+
+Where D is the doubles rate, m is the mass of <sup>235</sup>U, and a, b, c, and d are calibration coefficients.
+You can enter the parameters from the keyboard or use the Deming code to enter the parameters automatically. The extra error term (sigma x) is always zero unless you change it from the keyboard. This error is used to account for extra error sources, for example, error sources not accounted for by the curve fitting process. The extra error is expressed as percent relative standard deviation; the corresponding mass error is combined quadratically with the mass error calculated from the calibration curve variances and covariances and the doubles rate standard deviation.
+The calibration parameters can be printed with the measurement (detector) parameters by selecting the "Print calibration parameters" button.
+
+# Collar
+
+To use this analysis method select Maintain | Calibration | Collar. Select the material type (PWR, BWR, etc.) and the mode [Thermal (no Cd)] or [Fast (Cd)]. Then select the Next button to enter the calibration coefficients. You can set upper and lower mass limits, if desired; after a verification measurement is completed, a warning is given if the assay mass is outside of the mass limits.
+
+A recent enhancement to the Collar Calibration parameters increases the specificity of the poison absorption factor (PAF) for a given poison rod type. Normally, a PAF value is globally associated with a single rod type, and specified in the global Poison Rod Type Add/Delete feature. Specific PAF values may now be assigned to each thermal mode, for a single material type. On the first dialog of the Collar Calibration parameters, a rod type selector is shown. The corresponding PAF for the selected rod type is also shown. To override the default PAF for the selected rod type, enter a new PAF value in the edit box. The new value will be associated with the currently selected detector, material type and thermal mode. On the third dialog, a table entry is provided for entering coefficients for each rod type. The active PAF value for each rod is shown. A new PAF value may be entered from this dialog. These new unique PAF values are used in analyses and retained in measurement results.
+
+The only calibration curve type used for the collar so far is D = am/(1 + bm), where D is the doubles rate, m is the <sup>235</sup>U mass, and a and b are calibration coefficients. You can enter the calibration coefficients and errors from the keyboard or read them from a disk file under File | Get External Data | Initial Data. The extra error term (sigma x) is normally zero. This error is used to account for error sources not accounted for by the curve-fitting process and is expressed as percent relative standard deviation; the corresponding mass error is combined quadratically with the mass error calculated from the calibration curve variances and covariances and the doubles rate standard deviation.
+The number of calibration rods is the number of rods in the fuel assembly used to determine the calibration parameters.
+
+The poison correction factor k3 has the form:
+
+    k3 = 1 + n * N0 / N * a * [1 - exp(-lambda * poison)] * (b - c * E)
+
+where:
+    n = number of poison rods in the measured fuel assembly
+
+    N0 = number of rods in reference fuel assembly
+
+    N = total number of rods in the measured fuel assembly
+
+    lambda = poison absorption factor
+
+    poison = weight-percent poison in the poison rods
+
+    E = <sup>235</sup>U enrichment in percent
+
+    a, b, c = calibration constants
+
+Lambda depends on the type of poison rod. You can enter new poison rod types under Maintain | Poison Rod Type Add/Delete.
+
+    k4 = 1 + a * (b - U)
+
+where:
+    U = total uranium mass in grams
+
+    a, b = calibration constants
+The uranium mass correction factor k4 has the form:
+
+The extra item correction factor k5 accounts for other sample effects such as protective bagging and cardboard around a fuel assembly. The k5 correction factor can be composed of up to 20 separate factors and their absolute errors which can be enabled on an individual measurement basis. The final k5 correction factor is the product of all the k5 components selected for a particular measurement.
+
+You can find details about collar calibration in the Los Alamos report “Neutron Collar Calibration and Evaluation for Assay of LWR Fuel Assemblies Containing Burnable Neutron Absorbers”, LA-11965-MS (1990). This report gives calibration parameters for PWR and BWR fuel assemblies containing gadolinium poison rods.
+You can print all of the collar calibration parameters by clicking on “Print calibration parameters” in either the “Collar Calibration” or “Correction Factors” dialog box.
+
+# Active Multiplicity
+### To use this analysis method select Maintain | Calibration | Active Multiplicity.
+There is a set of calibration parameters for each material type. For active multiplicity verification the only quantity determined at present is the neutron multiplication; verification <sup>235</sup>U mass is not determined. The neutron multiplication can be determined from the measured triples and doubles rates and six nuclear data constants. You will probably not need to change these constants from their default values:
+
+1st factorial moment of thermal neutron induced fission of <sup>235</sup>U: 2.414
+
+2nd factorial moment of thermal neutron induced fission of <sup>235</sup>U: 4.638
+
+3rd factorial moment of thermal neutron induced fission of <sup>235</sup>U: 6.818
+
+1st factorial moment of fast neutron induced fission of <sup>235</sup>U: 2.637
+
+2nd factorial moment of fast neutron induced fission of <sup>235</sup>U: 5.623
+
+3rd factorial moment of fast neutron induced fission of <sup>235</sup>U: 9.476
+
+The calibration parameters can be printed with the measurement (detector) parameters by selecting the "Print calibration parameters" button.
