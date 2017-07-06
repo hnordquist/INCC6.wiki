@@ -311,9 +311,55 @@ You can inspect and change the background count rates under Maintain | Backgroun
     Use AmLi source for normalization test
     Collar normalization test
 Normally AmLi is used for normalization measurements with active systems such as the AWCC and Cf252 is used with passive systems such as the HLNC. Normalization measurements with the UNCL are always done with the fourth option. If you select “Use AmLi source for normalization test”, you will get a dialog box with the following items:
+    
     AmLi source id
     Normalization constant
     Normalization constant error
     AmLi reference singles rate
     AmLi reference singles date
     Acceptance limit (%)
+
+Enter the id of your AmLi source. The normalization constant and error are initially 1 and 0, respectively. When you make a normalization measurement, the new normalization constant and error are displayed here. You can enter the normalization constant and error from the keyboard here, if necessary for special situations. When you make an initial source measurement with an AmLi source, the singles rate and date are stored as the AmLi reference rate and date and are displayed here. You can enter the reference rate and date from the keyboard, if necessary. The acceptance limit in percent determines whether the result of a normalization measurement is accepted. If the measurement produces a normalization constant that differs from 1 by more than the acceptance limit, then the constant is saved as the new normalization constant; otherwise, the normalization constant is set to 1 and the error is set to 0.
+
+If you select “Use Cf252 source doubles rate for normalization test”, you will get a dialog box with the following items:
+
+    Cf252 source id
+    Normalization constant
+    Normalization constant error
+    Cf252 reference doubles rate
+    Cf252 reference doubles rate error
+    Cf252 reference doubles date
+    Precision limit (%)
+    Acceptance limit (std dev)
+    Acceptance limit (%)
+
+This is similar to the dialog box for AmLi normalization. The Cf252 reference rate error is included here because the counting-statistics error of the doubles rate is not necessarily negligible. Likewise, a precision limit is included. If an initial source or normalization measurement produces a precision for the doubles rate that is greater (i.e., worse) than the precision limit, then the result is not accepted. There are two acceptance limits. If a normalization measurement produces a normalization constant that differs from 1 by more than the acceptance limit in percent and by more than the acceptance limit in standard deviations, then the constant is saved as the new normalization constant; otherwise, the normalization constant is set to 1 and the error is set to 0. If you are using an add-a-source system, you can use the add-a-source as the normalization source. If you want to do this, check the add-a-source box at the bottom of the window and enter the desired position for the add-a-source during initial-source and normalization measurements.
+
+If you select “Use Cf252 source singles rate for normalization test”, you will get a dialog box with the following items:
+
+    Cf252 source id
+    Normalization constant
+    Normalization constant error
+    Cf252 reference singles rate
+    Cf252 reference singles rate error
+    Cf252 reference singles date
+    Precision limit (%)
+    Acceptance limit (std dev)
+    Acceptance limit (%)
+
+This is very similar to the dialog box for Cf252 source doubles rate. The only difference is that singles rates are used instead of doubles rates and there is no choice to use add-a-source. This option should only be used if the doubles rates are very low.
+
+    AmLi source id
+    Neutron yield relative to MRC-95
+    Normalization constant
+    Normalization constant error
+    MRC-95 reference singles rate
+    MRC-95 reference singles date
+    Acceptance limit (%)
+
+All the AmLi sources and collars have been cross-calibrated and are referenced to the AmLi source MRC-95. You can use any AmLi source for collar verification if you know its yield relative to MRC-95. Many AmLi relative source yields are listed in Table II of the Los Alamos report “Neutron Collar Calibration and Evaluation for Assay of LWR Fuel Assemblies Containing Burnable Neutron Absorbers”, LA-11965-MS (1990), p. 4. Many reference singles rates and dates for MRC-95 in UNCL detectors are listed in Tables XII-XV of this report [columns “T0 (empty)” and “T0 date”, respectively]. The acceptance limit is the same as described above.
+
+# Unattended Measurements Setup
+To use this feature, select Maintain | Unattended Measurements Setup. This will bring up the “Unattended Measurement Parameters” dialog box which is detector dependent. INCC can be used in conjunction with Radiation Review to analyze measurements acquired in unattended mode by either Shift Register Collect or Multi-Instrument Collect. In this case, Radiation Review can send a data matching message to INCC requesting the display of the previously imported verification measurement for the detector specified in the message that most closely matches the requested date and time. If the time difference between the requested date and time and the measurement date and time exceeds (plus or minus) the maximum time in seconds specified by a parameter entered from the “Unattended Measurement Parameters” dialog box, then a message will be displayed indicating no match was found for the requested verification measurement date and time.
+When importing measurements from Radiation Review you have the option of being presented with an acquire dialog box for checking and possibly changing parameters as each measurement is imported or you can check the “Auto import” box here and have INCC use whatever parameters were previously entered for the item id of the current measurement. If no item id parameters were previously entered then you will be presented with an acquire dialog box regardless of whether or not the “Auto import” box was checked.
+If you select “Collar normalization test”, you will get a dialog box with the following items:
