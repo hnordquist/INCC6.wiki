@@ -381,3 +381,4 @@ If you choose “Calculate the accidentals count rates (T^2G)” then the follow
 
     Doubles rate = ((Reals + Accidentals) - (singles * singles * gate length)) / count time
 If you choose to calculate the accidentals rates then the error analysis will automatically be set to the sample standard deviation method. The default is to use the measured accidentals rates. When the doubles rate is obtained from the calculated accidentals coincidence rate, the doubles rate for a complete measurement is calculated as the average of the doubles rates for the individual cycles and differs slightly from the doubles rate calculated from the summed raw data; this method was chosen because the calculation assumes that the singles rate is constant during the data collection, and this is more likely to be true for each cycle than for the entire measurement.
+# Stratum Rejection Limits
