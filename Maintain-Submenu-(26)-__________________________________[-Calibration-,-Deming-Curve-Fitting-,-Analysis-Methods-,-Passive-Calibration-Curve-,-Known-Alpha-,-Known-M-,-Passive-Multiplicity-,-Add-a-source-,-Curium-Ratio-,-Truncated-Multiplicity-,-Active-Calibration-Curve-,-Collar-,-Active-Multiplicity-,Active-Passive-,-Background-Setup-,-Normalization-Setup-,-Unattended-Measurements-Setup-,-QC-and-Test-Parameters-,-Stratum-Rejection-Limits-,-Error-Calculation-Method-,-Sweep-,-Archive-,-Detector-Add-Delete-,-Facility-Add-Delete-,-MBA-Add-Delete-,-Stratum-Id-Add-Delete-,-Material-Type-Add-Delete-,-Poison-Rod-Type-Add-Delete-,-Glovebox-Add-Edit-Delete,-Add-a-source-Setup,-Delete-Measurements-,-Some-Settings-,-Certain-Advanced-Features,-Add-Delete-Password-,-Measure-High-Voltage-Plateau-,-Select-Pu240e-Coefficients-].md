@@ -403,3 +403,23 @@ To configure and control the activation of this feature, select Maintain | Sweep
 To activate 'Sweep', select the “Use the Sweep Feature” check box on the Sweep Feature Data dialog. To choose a sweep location, select the “Select Location:” button, and use the presented file dialog to navigate to the desired location, the folder to place the ‘swept’ copies of measurement results. Select “OK” to save the settings and close the dialog. Subsequent measurement analyses will use these ‘Sweep’ settings.
 
 Because both the transfer binary file and the text results files share the same measurement file name and type file suffix, the ‘Sweep’ feature adds the .TXT suffix to the test results file. For example, suppose the ‘Sweep’ location is set to d:\Sweep\helvetii\, and the ‘Sweep’ feature has been activated. A Verification measurement is performed, with results file name 576O5502.VER. The transfer file name will also be 576O5502.VER. The ‘Sweep’ feature simply appends a .txt to the test results file 576O5502.VER.txt. Two files are copied to the sweep location: 576O5502.VER.and 576O5502.VER.txt.
+
+# Archive
+To use this feature, select Maintain | Archive.
+The Archive dialog box provides the user with the ability to control the number of days before an automatic file archive or automatic file deletion action is taken in each of three cases:
+
+1. For each measurement, ASCII results files are created in the \DATA subdirectory, and then automatically moved to the \DATA\ARCHIVE subdirectory after a specified number of days. The default is 90 days.
+
+2. After the specified number of days, ASCII measurement results files are automatically deleted from both the \DATA subdirectory and the \DATA\ARCHIVE subdirectory. The default is 1000 days.
+
+3. After the specified number of days, measurement results are automatically deleted from the INCC database.. The default is 10000 days, effectively disabling this option.
+
+To effectively disable some or all of these features, simply set the number of days to a very large number. However, automatic archive and deletion prevent the \DATA directory and the database from becoming very large and thus degrading performance.
+
+Warning: INCC and all other applications will be unable to execute if the database becomes so large that it uses all the available hard disk space.
+
+# Detector Add/Delete
+To use this feature, select Maintain | Detector Add/Delete. A default detector id of XXXX/XXX/YY is provided with INCC when it is installed. The first four characters are the detector type, for example AWCC, the middle three characters identify the detector, and the last two characters are the configuration id.
+
+To add a new detector, select “Add detector” from the dialog box, and then a dialog box will be displayed for you to type in the new detector (maximum of 11 characters in the form XXXX/XXX/YY) which will be placed in the detector id list. There is a maximum of 100 detectors. The detector type will automatically be converted to all uppercase letters.
+To delete a detector, select “Delete detector” from the dialog box, and then a dialog box will be displayed for you to select the detector to be deleted from a drop down list.
