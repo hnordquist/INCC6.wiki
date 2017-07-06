@@ -310,3 +310,4 @@ You can inspect and change the background count rates under Maintain | Backgroun
     Use Cf252 source singles rate for normalization test
     Use AmLi source for normalization test
     Collar normalization test
+Normally AmLi is used for normalization measurements with active systems such as the AWCC and Cf252 is used with passive systems such as the HLNC. Normalization measurements with the UNCL are always done with the fourth option.
