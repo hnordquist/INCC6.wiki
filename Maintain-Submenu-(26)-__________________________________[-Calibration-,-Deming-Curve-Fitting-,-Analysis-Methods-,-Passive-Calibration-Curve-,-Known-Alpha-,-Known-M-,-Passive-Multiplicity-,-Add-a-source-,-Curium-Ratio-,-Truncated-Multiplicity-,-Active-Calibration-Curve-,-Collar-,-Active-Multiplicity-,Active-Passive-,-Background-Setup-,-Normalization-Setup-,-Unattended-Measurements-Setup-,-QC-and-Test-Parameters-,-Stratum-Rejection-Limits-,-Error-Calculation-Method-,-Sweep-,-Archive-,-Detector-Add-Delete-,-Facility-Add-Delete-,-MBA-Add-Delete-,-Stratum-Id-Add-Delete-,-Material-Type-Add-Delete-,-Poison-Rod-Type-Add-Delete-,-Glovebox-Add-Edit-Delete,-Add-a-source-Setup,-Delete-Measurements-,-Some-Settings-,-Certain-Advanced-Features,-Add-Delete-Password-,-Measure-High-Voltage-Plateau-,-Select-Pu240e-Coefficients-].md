@@ -424,3 +424,75 @@ To use this feature, select Maintain | Detector Add/Delete. A default detector i
 To add a new detector, select “Add detector” from the dialog box, and then a dialog box will be displayed for you to type in the new detector (maximum of 11 characters in the form XXXX/XXX/YY) which will be placed in the detector id list. There is a maximum of 100 detectors. The detector type will automatically be converted to all uppercase letters.
 To delete a detector, select “Delete detector” from the dialog box, and then a dialog box will be displayed for you to select the detector to be deleted from a drop down list.
 
+# Facility Add/Delete
+To use this feature, select Maintain | Facility Add/Delete. A default facility of XXXX is provided with INCC when it is installed.To add a new facility, select “Add facility” from the dialog box, and then a dialog box will be displayed for you to type in the new facility (maximum of 12 characters) and facility description (maximum of 20 characters) which will be placed in the facility list. There is a maximum of 50 facilities. The facility will automatically be converted to all uppercase letters.
+To delete a facility, select “Delete facility” from the dialog box, and then a dialog box will be displayed for you to select the facility to be deleted from a drop down list.
+#  MBA Add/Delete
+To use this feature, select Maintain | MBA Add/Delete. A default Material Balance Area (MBA) of XXXX is provided with INCC when it is installed.
+To add a new MBA, select “Add material balance area” from the dialog box, and then a dialog box will be displayed for you to type in the new MBA (maximum of 4 characters) and MBA description (maximum of 20 characters) which will be placed in the MBA list. There is a maximum of 50 material balance areas. The MBA will automatically be converted to all uppercase letters.
+To delete an MBA, select “Delete material balance area” from the dialog box, and then a dialog box will be displayed for you to select the MBA to be deleted from a drop down list.
+# Stratum Id Add/Delete
+To use this feature, select Maintain | Stratum Id Add/Delete.
+To add a new stratum id, select “Add stratum id” from the dialog box, and then a dialog box will be displayed for you to type in the new stratum id (maximum of 12 characters) and description (maximum of 20 characters) which will be placed in the stratum id list. There is a maximum of 100 stratum ids. The stratum id will automatically be converted to all uppercase letters. You must use Maintain | Stratum Rejection Limits to enter a historical bias, historical random uncertainty and historical systematic uncertainty for each detector.
+To delete a stratum id, select “Delete stratum id” from the dialog box, and then a dialog box will be displayed for you to select the stratum id to be deleted from a drop down list.
+# Material Type Add/Delete
+To use this feature, select Maintain | Material Type Add/Delete. A default material type of Pu is provided with INCC when it is installed.To add a new material type, select “Add material type” from the dialog box, and then a dialog box will be displayed for you to type in the new material type (maximum of 5 characters) which will be placed in the material type list. There is a maximum of 100 material types.
+To delete an material type, select “Delete material type” from the dialog box, and then a dialog box will be displayed for you to select the material type to be deleted from a drop down list.
+# Poison Rod Type Add/Delete
+To use this feature, select Maintain | Poison Rod Type Add/Delete. A default poison rod type of G for gadolinium is provided with INCC when it is installed.
+To add a new poison type, select “Add poison rod type” from the dialog box, and then a dialog box will be displayed for you to type in the new poison rod type (maximum of one character) and its poison absorption factor (default is .647) which will be placed in the poison rod type list. There is a maximum of 10 poison types.
+The default poison absorption factor for each rod type may be overridden for select Detector, Material Type and Thermal Code settings in Collar Calibration parameters. See the description in the Collar Calibration section.
+To delete a poison rod type, select “Delete poison rod type” from the dialog box, and then a dialog box will be displayed for you to select the poison rod type to be deleted from a drop down list.
+# Glovebox Add/Edit/Delete
+To use this feature, select Maintain | Glovebox Add/Edit/Delete.
+This feature is used only for holdup measurements performed using the Acquire | Holdup option. It allows glovebox measurement geometries to be defined, edited, or removed from the database. The existing glovebox configurations can also be printed from here. In order to perform a measurement with Acquire | Holdup, it is necessary to have at least one glovebox defined. Four pieces of information are required to define a glovebox: (1) a glovebox identification number, (2) the number of rows (i.e. the number of vertical measurement positions), (3) the number of columns (i.e. the number of horizontal measurement positions), and (4) the distance between the detector and the glovebox. Item 4 is only for information purposes and is not required. The maximum number of rows allowed is 2 (minimum is 1), and the maximum number of columns allowed is 6 (minimum is 1).
+To add a new glovebox, select “Add glovebox” from the dialog box, and then a dialog box will be displayed for you to type in the new glovebox id (maximum of 20 characters) and its dimensions (1 or 2 rows and 1 to 6 columns) which will be placed in the glovebox id list. There is a maximum of 100 glovebox ids.To delete a glovebox, select “Delete glovebox” from the dialog box, and then a dialog box will be displayed for you to select the glovebox id to be deleted from a drop down list.
+To change the dimensions of an existing glovebox, select “Edit an existing glovebox” from the dialog box.
+To display and optionally print all the defined gloveboxes and their configuration, select “Display glovebox configuration” from the dialog box.
+# Add-a-source Setup
+To use this feature, select Maintain | Add-a-source Setup. Add-a-source Setup is only used for systems with either a manual or automated add-a-source. It provides the method for setting up the manual add-a-source placement or setting up a CompuMotor 4000, CompuMotor 3000, JCC21 series PLC, WM3100 series or Canberra counter PLC to be used to move the 252Cf source into position for verification measurements. First select which type of hardware is to be used to control movement of the 252Cf source by clicking on the appropriate radio button. Then select the “OK” button.
+If CompuMotor 4000 or CompuMotor 3000 is selected, the CompuMotor setup screen will be displayed. You can select COM Port 1 through COM Port 10. The distance to the over travel switches, the CompuMotor steps per inch, the bit mask settings, the axis number and the bit state when the CompuMotor is in an over travel switch depend upon how the CompuMotor was installed, and should only have to be set once. The number of and distances to measurement positions depend upon the physical configuration of the detector and the type of material being measured. Select the CompuMotor serial port that matches the hardware setup.
+If JCC21 Series PLC, WM3100 series PLC or Canberra counter PLC is selected, the PLC setup screen will be displayed. You can select COM Port 1 through COM Port 10. The number of and distance to measurement positions depend upon the physical configuration of the detector and the type of material being measured. The WM3100 series PLC will automatically control opening and closing the door and turning the drum rotator on and off.
+If manual is selected, the Manual Add-a-source Setup screen will be displayed. Enter the number of 252Cf source positions to be measured. The first measurement will be without the 252Cf source, and the remaining measurements will be with the 252Cf source. A message will be displayed when the 252Cf source should be moved to a new position.
+# Delete Measurements
+To use this feature, select Maintain | Delete Measurements. This feature allows the user to delete measurements from the database that are no longer needed. An inverse chronological list (most recent first) of all measurements is displayed, one per line. Click on the line for each measurement to be deleted, and it will be highlighted in blue. When you have selected all the measurements you want to delete, select the “OK” button.
+# Some Settings
+To use this feature, select Maintain | Some Settings. This menu item provides access to some miscellaneous INCC settings.
+Selecting “Clear ‘Ask Once’ Settings” resets the affirmation dialog prompt state to ‘Ask’ (the default for INCC). Some INCC affirmation dialogs can be hidden permanently after the user has responded to the dialog at least once. Clearing the ‘Ask Once’ settings causes dialog affirmations that have been presented to the user, and subsequently hidden, to be presented to the user again for affirmation.
+The “Control DB Vista Popups” setting is used to suppress internal warning and error popup dialogs that may occur when an INCC database is disrupted. Caution: this feature should not be used under normal operating circumstances. Use this feature only for diagnostic and recovery procedures. An INCC database is also known as a “DB Vista” database. The internal DB Vista database management system will notify an INCC user with popup dialogs when low-level problems with an INCC database are encountered during processing. Database disruption can occur in unusual conditions, such as hard disk failure, surpassing hard disk space limits or power cycling the machine while an INCC database operation is in progress. When diagnosing or working to recover data from a disrupted INCC database, use the “Suppress DB Error Notifications” setting to suppress internal DB Vista database popups.
+# Certain Advanced Features
+Certain advanced features may appear after the Some Settings menu. Features found here depend upon the INCC variant (one of US, IAEA, or EURATOM), and include Add/Delete Password, Measure High Voltage Plateau and Select Pu240e Coefficients.
+# Add/Delete Password
+To use this feature, select Maintain | Add/Delete Password. Access to the Maintain menu and advanced features may be controlled using a password. Activate password use, and enter a password, using this feature. Similarly, an active password may be removed using this feature. The password feature provides a light barrier to unauthorized or inadvertent tampering of important calibration settings, and should be used together with complementary user training and administrative controls.
+
+# Measure High Voltage Plateau
+To use this feature, select Maintain | Measure High Voltage Plateau. This feature is a method for observing the behavior of a particular detector across several voltage levels.INCC performs a sequence of measurement runs with a detector. The number of runs is based on the entered parameters. At successively higher voltage levels, singles are measured and recorded. INCC presents a results report, updated after each successive run. The report is saved in a file, using a predefined name; the file name is shown on the face of the report.
+The method comprises the steps of
+
+Retrieving four parameters values from the plateau entry dialog:
+
+<sup>min</sup>V minimum voltage limit
+
+<sup>max</sup>V maximum voltage limit
+
+<sup>step</sup>V voltage step size, range is 2 to 100 volts
+
+t step count time
+
+number of runs = (<sup>max</sup>V - <sup>min</sup>V) / <sup>step</sup>V + 1
+
+voltage = <sup>min</sup>V
+
+i = 0
+
+Performing a sequence of measurements, where each measurement uses a higher voltage level, increased by stepV, the level not going over the maximum voltage level maxV and the run count not going over number of runs:
+
+for i <= number of runs and voltage < <sup>max</sup>V
+
+voltage = <sup>min</sup>V + i * <sup>step</sup>V;
+
+set the detector’s voltage;
+
+take one measurement for t seconds (a run);
+
+i = i + 1;
