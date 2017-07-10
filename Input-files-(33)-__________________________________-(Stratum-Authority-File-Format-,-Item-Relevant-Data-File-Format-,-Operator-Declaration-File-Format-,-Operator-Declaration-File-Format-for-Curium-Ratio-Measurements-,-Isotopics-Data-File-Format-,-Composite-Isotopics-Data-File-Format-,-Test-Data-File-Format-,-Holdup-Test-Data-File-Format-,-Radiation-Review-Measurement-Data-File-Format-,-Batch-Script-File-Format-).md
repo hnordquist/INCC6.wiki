@@ -224,4 +224,42 @@ Isotopics data files are entirely in text (ASCII).
 record format:
 
 Isotopics id, Isotopics source code, <sup>238</sup>Pu, <sup>239</sup>Pu. <sup>240</sup>Pu, <sup>241</sup>Pu, <sup>242</sup>Pu, Pu date, <sup>241</sup>Am, Am date, <sup>238</sup>Pu error, <sup>239</sup>Pu error, <sup>240</sup>Pu error, <sup>241</sup>Pu error, <sup>242</sup>Pu error, <sup>241</sup>Am error
-Record format:
+
+Only the first 12 characters of the isotopics id will be used. If the isotopics id contains a space or other white space character, it must be enclosed in double quotes.
+
+The possible two character isotopics source codes are: OD, IA, IM, OA, OC, OE, OS, CO.
+
+All isotopic values are in weight % Pu.
+
+All error values are in weight % Pu.
+
+The date format is: YYYYMMDD
+
+C# omposite Isotopics Data File Format
+All values within a record must be separated by commas and there must not be any carriage return and line feed (CRLF). If a text string contains a space, tab or comma , it must be enclosed in double quotes. All fields must always be present. Each record must be terminated by a carriage return and line feed (CRLF), but no comma. The exception is the last record which must not have either a comma or CRLF terminator.
+
+Composite isotopics data files are entirely in text (ASCII).
+
+First record format
+
+Isotopics id, Isotopics source code,Pu mass, <sup>238</sup>Pu, <sup>239</sup>Pu. <sup>240</sup>Pu, <sup>241</sup>Pu, <sup>242</sup>Pu, Pu date, <sup>241</sup>Am, Am date, <sup>238</sup>Pu error, <sup>239</sup>Pu error, <sup>240</sup>Pu error, <sup>241</sup>Pu error, <sup>242</sup>Pu error, <sup>241</sup>Am error
+
+Format of all records except the first:
+
+<sup>238</sup>Pu, <sup>239</sup>Pu. <sup>240</sup>Pu, <sup>241</sup>Pu, <sup>242</sup>Pu, Pu date, <sup>241</sup>Am, Am date, <sup>238</sup>Pu error, <sup>239</sup>Pu error, <sup>240</sup>Pu error, <sup>241</sup>Pu error, <sup>242</sup>Pu error, <sup>241</sup>Am error
+
+Only the first 12 characters of the isotopics id will be used. If the isotopics id contains a space
+or other white space character, it must be enclosed in double quotes.
+
+The possible two character isotopics source codes are: OD, IA, IM, OA, OC, OE, OS, CO.
+
+Mass is in grams Pu. Composite isotopics are weighted by mass.
+
+All isotopic values are in weight % Pu. All error values are in weight % Pu.
+
+The date format is: YYYYMMDD
+
+Repeat the mass, isotopic values and error values for each set of isotopics up to a maximum
+of six.
+
+
