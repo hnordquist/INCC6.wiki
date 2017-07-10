@@ -74,7 +74,7 @@ Record format:
 
     Declared enriched U (g)                         floating point
 
-     Declared enriched U error                       floating point
+    Declared enriched U error                       floating point
 
     Declared total U235 (g)                         floating point
  
