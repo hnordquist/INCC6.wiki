@@ -16,3 +16,62 @@ Record format:
     Historical random uncertainty                         floating point number
 
     Historical systematic uncertainty                     floating point number
+
+# Item Relevant Data File Format
+All values within a record must be separated by commas and there must not be any carriage return and line feed (CRLF). If a text string contains a space, tab or comma , it must be enclosed in double quotes. All fields must always be present. Each record must be terminated by a carriage return and line feed (CRLF), but no comma. The exception is the last record which must not have either a comma or CRLF terminator.
+
+The default file name is NCC_Item.dat 
+
+Item Relevant Data files are entirely in text (ASCII).
+
+Record format:
+
+    Facility code           12 characters
+
+    MBA code                 4 characters
+
+    Item id                 12 characters
+
+    Stratum id              12 characters
+
+    Inventory change code    2 characters
+
+    I/O code                 1 character
+
+    Material type            5 characters
+
+    Isotopics source code    2 characters
+
+         possible values: OD, IA, IM, OA, OC, OE, OS, CO
+
+    Item type                1 character
+
+        blank         normal item
+
+        P             component item
+
+        C             composite item
+
+        L             LWR fuel assembly
+
+Isotopics id                                    12 characters
+Declared fuel rod length (cm)                   floating point
+Declared fuel rod length error                  floating point
+Declared total Pu (g)                           floating point
+Declared total Pu error                         floating point
+Declared depleted U (g)                         floating point
+Declared depleted U error                       floating point
+Declared natural U (g)                          floating point
+Declared natural U error                        floating point
+Declared enriched U (g)                         floating point
+Declared enriched U error                       floating point
+Declared total U235 (g)                         floating point
+Declared total U235 error                       floating point
+Declared total U238 (g)                         floating point
+Declared total U238 error                       floating point
+Pu 238 %                                        floating point
+Pu 239 %                                        floating point
+
+     
+
+   
