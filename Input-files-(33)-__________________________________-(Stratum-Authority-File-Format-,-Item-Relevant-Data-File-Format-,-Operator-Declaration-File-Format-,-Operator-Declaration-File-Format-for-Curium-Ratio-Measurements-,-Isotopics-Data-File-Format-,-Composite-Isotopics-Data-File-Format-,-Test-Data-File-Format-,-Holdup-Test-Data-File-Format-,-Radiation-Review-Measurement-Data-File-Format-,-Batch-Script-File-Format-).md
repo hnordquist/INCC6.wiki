@@ -152,5 +152,37 @@ Normalization measurement flag “Cf” if a Normalization measurement, otherwis
 
     Isotopics source code                  2 characters
 
+possible values: OD, IA, IM, OA, OC, OE, OS, CO
+
+    Isotopics id                                   12 characters
+
+    Pu 238 %                                      floating point
+
+    Pu 239 %                                      floating point
+
+    Pu 240 %                                      floating point
+
+    Pu 241 %                                      floating point
+
+    Pu 242 %                                      floating point
+
+    Pu isotopics measurement date                 YYYYMMDD 
+
+    Am 241 %                                      floating point
+
+    Am isotopics measurement date                 YYYYMMDD 
+
+    Pu 238 error                                  floating point
+
+    Pu 239 error                                  floating point
+
+    Pu 240 error                                  floating point
+
+    Pu 241 error                                  floating point
+
+    Pu 242 error                                  floating point
+
+    Am 241 error                                  floating point
+
 
    
