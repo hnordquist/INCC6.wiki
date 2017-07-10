@@ -496,3 +496,7 @@ set the detector’s voltage;
 take one measurement for t seconds (a run);
 
 i = i + 1;
+
+# Select Pu240e Coefficients
+To use this feature, select Maintain | Select Pu240e Coefficients. The standard coefficients for <sup>240</sup>Pu-effective, used in INCC plutonium mass calculations, are known from the PANDA book [20], (and see Effective <sup>240</sup>Pu Mass). These standard values for coefficients may be substituted for others in INCC mass calculations. This feature provides three additional choices for these coefficients, based on the accumulated work described in ESARDA 1999 [35].
+
