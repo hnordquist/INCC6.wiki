@@ -88,6 +88,69 @@ Record format:
 
     Pu 239 %                                        floating point
 
-     
+    
+    
+     Pu 240 %                                floating point
+
+     Pu 241 %                                floating point
+
+     Pu 242 %                                floating point
+
+     Pu isotopics measurement date           YYYYMMDD 
+
+     Am 241 %                                floating point
+
+     Am isotopics measurement date           YYYYMMDD 
+
+     Pu 238 error                            floating point
+
+     Pu 239 error                            floating point
+
+     Pu 240 error                            floating point
+
+     Pu 241 error                            floating point
+
+     Pu 242 error                            floating point
+
+     Am 241 error                            floating point
+
+    Isotopics type                           1 character
+
+P = permanent, do not ever delete from database (not currently used) 
+
+    Declared total rods                      integer
+
+    Declared total poison rods               integer
+
+    Declared poison %                        floating point
+
+    Declared poison % error                  floating point
+
+    Declared rod type                        1 character
+# Operator Declaration File Format
+All values within a record must be separated by commas and there must not be any carriage return and line feed (CRLF). If a text string contains a space, tab or comma , it must be enclosed in double quotes. All fields must always be present. Each record must be terminated by a carriage return and line feed (CRLF), but no comma. The exception is the last record which must not have either a comma or CRLF terminator.
+Operator declaration files are entirely in text (ASCII).
+
+Record format:
+
+Normalization measurement flag “Cf” if a Normalization measurement, otherwise empty
+
+
+    MBA code                               4 characters
+
+    Item id                               12 characters
+
+    Stratum id                            12 characters
+
+    Inventory change code                  2 characters
+
+    I/O code                               1 character
+
+    Material type                          5 characters
+
+    Declared mass (g)                      floating point
+
+    Isotopics source code                  2 characters
+
 
    
