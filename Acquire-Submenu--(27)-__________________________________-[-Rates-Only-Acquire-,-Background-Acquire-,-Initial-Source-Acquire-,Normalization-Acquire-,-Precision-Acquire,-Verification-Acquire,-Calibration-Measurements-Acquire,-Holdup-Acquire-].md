@@ -85,3 +85,5 @@ If the Curium Ratio analysis method is selected, a second dialog box will appear
     Curium-to-uranium mass ratio-                                           Cm (g) / U (g) ratio
     Curium-to-uranium mass ratio error-                                     Cm/U ratio error
     Curium-to-uranium mass ratio analysis date-                             Cm/U ratio date
+
+If the plutonium isotopics are known, an effective half-life for the Pu can be entered (Pu effective half-life (yr)). The default value is the half-life of 240Pu. The effective half-life can be calculated using the following equation:
