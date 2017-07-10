@@ -55,21 +55,37 @@ Record format:
         L             LWR fuel assembly
 
 Isotopics id                                    12 characters
+
 Declared fuel rod length (cm)                   floating point
+
 Declared fuel rod length error                  floating point
+
 Declared total Pu (g)                           floating point
+
 Declared total Pu error                         floating point
+
 Declared depleted U (g)                         floating point
+
 Declared depleted U error                       floating point
+
 Declared natural U (g)                          floating point
+
 Declared natural U error                        floating point
+
 Declared enriched U (g)                         floating point
+
 Declared enriched U error                       floating point
+
 Declared total U235 (g)                         floating point
+
 Declared total U235 error                       floating point
+
 Declared total U238 (g)                         floating point
+
 Declared total U238 error                       floating point
+
 Pu 238 %                                        floating point
+
 Pu 239 %                                        floating point
 
      
