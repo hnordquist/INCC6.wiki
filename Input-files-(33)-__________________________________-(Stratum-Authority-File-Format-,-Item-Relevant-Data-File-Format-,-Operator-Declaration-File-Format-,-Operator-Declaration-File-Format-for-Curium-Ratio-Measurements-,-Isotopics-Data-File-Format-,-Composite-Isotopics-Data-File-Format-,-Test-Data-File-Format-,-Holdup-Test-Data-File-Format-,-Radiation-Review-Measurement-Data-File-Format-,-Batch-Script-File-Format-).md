@@ -15,4 +15,4 @@ Record format:
 
     Historical random uncertainty                         floating point number
 
-Historical systematic uncertainty                                    floating point number
+    Historical systematic uncertainty                     floating point number
