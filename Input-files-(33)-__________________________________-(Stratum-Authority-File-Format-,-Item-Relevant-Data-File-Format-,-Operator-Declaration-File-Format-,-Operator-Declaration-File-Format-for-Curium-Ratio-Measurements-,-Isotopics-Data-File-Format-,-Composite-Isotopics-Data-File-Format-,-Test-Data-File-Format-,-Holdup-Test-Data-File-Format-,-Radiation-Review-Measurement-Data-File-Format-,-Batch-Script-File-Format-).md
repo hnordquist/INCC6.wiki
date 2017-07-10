@@ -203,7 +203,7 @@ Record format:
 
     Declared U mass (g)                        floating point
 
-    Declared 235U mass (g)                     floating point
+    Declared <sup>235</sup>U mass (g)                     floating point
 
     Cm/Pu ratio                                floating point
 
