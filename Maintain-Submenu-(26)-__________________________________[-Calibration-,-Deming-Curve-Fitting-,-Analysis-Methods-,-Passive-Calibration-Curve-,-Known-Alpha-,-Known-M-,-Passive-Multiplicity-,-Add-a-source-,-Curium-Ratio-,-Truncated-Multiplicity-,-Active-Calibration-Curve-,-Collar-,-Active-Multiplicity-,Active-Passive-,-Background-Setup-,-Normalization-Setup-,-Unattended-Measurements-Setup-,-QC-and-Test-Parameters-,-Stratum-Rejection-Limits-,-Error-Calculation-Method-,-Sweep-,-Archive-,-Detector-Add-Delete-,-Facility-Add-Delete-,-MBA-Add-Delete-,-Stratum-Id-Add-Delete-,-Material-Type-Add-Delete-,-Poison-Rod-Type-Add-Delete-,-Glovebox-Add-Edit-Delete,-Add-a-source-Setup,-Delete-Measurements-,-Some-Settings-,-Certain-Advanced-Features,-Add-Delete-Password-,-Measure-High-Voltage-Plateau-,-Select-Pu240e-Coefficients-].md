@@ -424,4 +424,3 @@ To use this feature, select Maintain | Detector Add/Delete. A default detector i
 To add a new detector, select “Add detector” from the dialog box, and then a dialog box will be displayed for you to type in the new detector (maximum of 11 characters in the form XXXX/XXX/YY) which will be placed in the detector id list. There is a maximum of 100 detectors. The detector type will automatically be converted to all uppercase letters.
 To delete a detector, select “Delete detector” from the dialog box, and then a dialog box will be displayed for you to select the detector to be deleted from a drop down list.
 
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_1.png)
