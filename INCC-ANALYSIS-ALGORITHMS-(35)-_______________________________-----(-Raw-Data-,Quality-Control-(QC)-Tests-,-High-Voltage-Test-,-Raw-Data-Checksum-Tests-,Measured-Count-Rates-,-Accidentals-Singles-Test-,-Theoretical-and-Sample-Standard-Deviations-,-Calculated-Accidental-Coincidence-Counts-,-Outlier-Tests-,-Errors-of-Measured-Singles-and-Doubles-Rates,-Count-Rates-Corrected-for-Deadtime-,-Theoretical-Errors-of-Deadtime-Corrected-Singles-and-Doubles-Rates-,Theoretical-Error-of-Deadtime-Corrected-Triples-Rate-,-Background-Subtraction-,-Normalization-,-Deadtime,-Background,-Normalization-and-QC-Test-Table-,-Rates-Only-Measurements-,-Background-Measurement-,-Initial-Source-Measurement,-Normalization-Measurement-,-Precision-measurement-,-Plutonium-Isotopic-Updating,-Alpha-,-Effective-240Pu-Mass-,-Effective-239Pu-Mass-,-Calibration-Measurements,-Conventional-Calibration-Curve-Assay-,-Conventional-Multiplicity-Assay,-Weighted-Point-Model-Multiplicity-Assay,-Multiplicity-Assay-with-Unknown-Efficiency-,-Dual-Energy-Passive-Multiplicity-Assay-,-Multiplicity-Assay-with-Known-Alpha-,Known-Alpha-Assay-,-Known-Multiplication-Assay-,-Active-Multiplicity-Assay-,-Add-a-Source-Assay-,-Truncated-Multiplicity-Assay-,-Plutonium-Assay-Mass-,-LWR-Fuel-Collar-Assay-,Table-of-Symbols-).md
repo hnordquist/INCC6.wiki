@@ -245,3 +245,27 @@ where
 = triples deadtime coefficient
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_44.png)
+
+where the multiplicity deadtime coefficients αn and βn are given by
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_45.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_46.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_47.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_48.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_49.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_50.png)
+
+if ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_51.png)
+
+then 
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_52.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_53.png)
