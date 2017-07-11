@@ -174,3 +174,5 @@ All values within a record must be separated by commas and there will not be any
 Isotopics data files are entirely in text (ASCII).
 
 Record format:
+
+Isotopics id, Isotopics source code, <sup>238</sup>Pu, <sup>239</sup>Pu. <sup>240</sup>Pu, <sup>241</sup>Pu, <sup>242</sup>Pu, Pu date, <sup>241</sup>Am, Am date, <sup>238</sup>Pu error, <sup>239</sup>Pu error, <sup>240</sup>Pu error, <sup>241</sup>Pu error, <sup>242</sup>Pu error, <sup>241</sup>Am error
