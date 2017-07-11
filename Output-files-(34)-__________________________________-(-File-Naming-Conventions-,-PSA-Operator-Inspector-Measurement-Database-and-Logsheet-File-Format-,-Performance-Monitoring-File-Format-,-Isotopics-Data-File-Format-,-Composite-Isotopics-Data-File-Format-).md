@@ -167,3 +167,10 @@ NCC_perf.dat
     expected/measured singles or doubles rate               floating point Ratio expected/measured singles or 
 
     doubles rate error floating point Normalization test pass (Y/N)     1 character
+
+# Isotopics Data File Format
+All values within a record must be separated by commas and there will not be any carriage return and line feed (CRLF). If a text string contains a space, tab or comma , it will be enclosed in double quotes. All fields will always be present. Each record will be terminated by a carriage return and line feed (CRLF), but no comma. The exception is the last record which will not have either a comma or CRLF terminator.
+
+Isotopics data files are entirely in text (ASCII).
+
+Record format:
