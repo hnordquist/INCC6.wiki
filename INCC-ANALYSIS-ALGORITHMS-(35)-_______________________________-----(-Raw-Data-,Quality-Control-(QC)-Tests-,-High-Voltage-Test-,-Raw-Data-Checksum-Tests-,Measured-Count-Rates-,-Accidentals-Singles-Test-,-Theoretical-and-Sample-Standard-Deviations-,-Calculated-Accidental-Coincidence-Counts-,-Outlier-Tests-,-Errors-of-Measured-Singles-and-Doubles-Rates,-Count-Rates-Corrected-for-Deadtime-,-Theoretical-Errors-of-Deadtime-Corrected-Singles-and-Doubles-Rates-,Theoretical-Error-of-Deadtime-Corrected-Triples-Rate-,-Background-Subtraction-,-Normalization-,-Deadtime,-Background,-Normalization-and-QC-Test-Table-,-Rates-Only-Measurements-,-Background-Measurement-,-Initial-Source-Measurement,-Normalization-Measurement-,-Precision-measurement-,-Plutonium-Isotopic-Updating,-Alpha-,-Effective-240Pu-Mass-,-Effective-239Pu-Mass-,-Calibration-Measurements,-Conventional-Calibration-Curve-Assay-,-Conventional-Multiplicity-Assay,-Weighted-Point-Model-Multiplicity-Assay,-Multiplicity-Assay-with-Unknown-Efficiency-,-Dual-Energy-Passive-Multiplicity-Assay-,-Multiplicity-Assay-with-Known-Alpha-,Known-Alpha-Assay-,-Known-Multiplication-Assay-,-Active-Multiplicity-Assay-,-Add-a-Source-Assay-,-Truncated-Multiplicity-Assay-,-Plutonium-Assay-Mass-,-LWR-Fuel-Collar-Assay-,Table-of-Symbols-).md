@@ -269,3 +269,5 @@ then
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_52.png)
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_53.png)
+
+The count rates of the auxiliary scalers are not corrected for deadtime.
