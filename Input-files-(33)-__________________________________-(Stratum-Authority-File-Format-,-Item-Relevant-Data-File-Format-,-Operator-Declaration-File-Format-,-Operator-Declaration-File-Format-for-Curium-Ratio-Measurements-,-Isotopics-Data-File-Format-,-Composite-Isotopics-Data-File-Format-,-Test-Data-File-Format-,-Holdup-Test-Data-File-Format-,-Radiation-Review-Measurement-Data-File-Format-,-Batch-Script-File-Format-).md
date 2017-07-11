@@ -425,3 +425,6 @@ Below is sample batch script file.
     •    Each successive line identifies an existing measurement.
     •    The accented field entries have been modified, or may be modified, for batch 
     processing to produce new analysis results.
+    • The third measurement entry is commented out with a # character.
+
+
