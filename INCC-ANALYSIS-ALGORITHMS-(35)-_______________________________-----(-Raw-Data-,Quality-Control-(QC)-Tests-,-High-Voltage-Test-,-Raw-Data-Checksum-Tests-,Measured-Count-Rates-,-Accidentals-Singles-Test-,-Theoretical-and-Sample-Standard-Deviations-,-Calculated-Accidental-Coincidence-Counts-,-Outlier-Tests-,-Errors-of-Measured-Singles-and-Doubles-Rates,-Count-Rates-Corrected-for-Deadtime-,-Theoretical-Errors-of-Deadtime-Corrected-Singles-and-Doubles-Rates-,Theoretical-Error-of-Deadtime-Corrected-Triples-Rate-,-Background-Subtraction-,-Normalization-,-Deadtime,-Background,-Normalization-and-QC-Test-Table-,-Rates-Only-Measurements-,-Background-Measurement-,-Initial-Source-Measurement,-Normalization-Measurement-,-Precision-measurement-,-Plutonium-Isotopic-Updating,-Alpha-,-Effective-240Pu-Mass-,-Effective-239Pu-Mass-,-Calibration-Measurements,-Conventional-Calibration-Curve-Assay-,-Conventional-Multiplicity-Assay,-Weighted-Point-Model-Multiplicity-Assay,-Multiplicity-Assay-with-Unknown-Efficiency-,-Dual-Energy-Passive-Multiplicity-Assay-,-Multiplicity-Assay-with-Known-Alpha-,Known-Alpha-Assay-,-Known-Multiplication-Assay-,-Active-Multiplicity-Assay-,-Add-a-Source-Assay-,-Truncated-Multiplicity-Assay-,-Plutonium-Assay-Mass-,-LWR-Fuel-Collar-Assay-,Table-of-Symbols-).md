@@ -116,3 +116,132 @@ should be unity within statistical errors. Set
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_15.png)
 
 The accidentals/singles test passes if
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_16.png)
+
+ where ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_17.png)
+is the accidentals/singles precision limit in percent (default = 0.1 %) or if
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_18.png)
+
+where ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_19.png)
+is the accidentals/singles outlier limit in standard deviations (default = 3) and
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_20.png)
+is an empirical estimate of the standard deviation of z.
+
+The accidentals/singles test is not done if
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_22.png)
+
+where ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_23.png)
+ is the accidentals/singles test rate limit (default: 1000 counts/s). The test is also not done for background measurements.
+
+# Theoretical and Sample Standard Deviations
+Standard deviations can be obtained from theoretical equations (default) or from the observed scatter of the determined quantities (sample standard deviations). If sample standard deviations are selected, the standard deviation of quantity x for individual cycles is [23]
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_24.png)
+
+and the standard deviation of the mean is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_25.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_26.png)
+= number of cycles that pass the high voltage, checksum
+and accidentals/singles tests
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_27.png)
+= value of quantity x for cycle n
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_28.png)
+= average value of x over N<sub>c</sub> cycles
+
+If N<sub>c</sub> = 1, then the sample standard deviation is set to zero.
+# Calculated Accidental Coincidence Counts
+Calculations of the measured doubles rate can be based on the calculated, rather than the measured, accidental coincidence counts, which can be obtained from the singles counts [20]:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_29.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_30.png)
+
+The measured doubles rate is then
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_31.png)
+
+and the error calculation method is presently forced to sample standard deviations.
+
+If N<sub>c</sub> ≤ 100 (default), this procedure is followed at the end of each cycle:
+
+1. Calculate the average doubles and triples rates for all completed cycles.
+
+2. Find the largest deviates from the average for both the doubles rates and the triples rates.
+
+3. If the largest deviate for the doubles rate is greater than three standard deviations (default) from the average, tag the corresponding cycle as an outlier.
+
+4. If the largest deviate for the triples rate is greater than three standard deviations (default) from the average, tag the corresponding cycle as an outlier.
+
+5. Calculate the average doubles and triples rates for all completed cycles not tagged as outliers.
+
+6. Using all completed cycles not tagged as outliers, repeat from step 2 until no new outliers are found.
+
+If N<sub>c</sub> > 100 (default), this procedure is done once at the end of the measurement:
+
+1. Calculate the average doubles and triples rates for all completed cycles.
+
+2. For each cycle where the doubles rate is greater than three standard deviations (default) from the average, tag the corresponding cycle as an outlier.
+
+3. For each cycle where the triples rate is greater than three standard deviations (default) from the average, tag the corresponding cycle as an outlier.
+
+4. Calculate the average doubles and triples rates for all completed cycles not tagged as outliers.
+For verification measurements, the outlier test is performed on the effective 240Pu mass rather than on the doubles and triples rates when sample standard deviations are selected as the error calculation method. However, for add-a-source measurements, the outlier test is always performed on the doubles and triples rates.
+# Errors of Measured Singles and Doubles Rates
+
+The theoretical error of the measured singles rate is [3]
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_32.png)
+
+where the theoretical doubles gate fraction is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_33.png)
+
+where 
+P = predelay 
+
+τ = detector die away time
+
+The theoretical error of the measured doubles rate is [3]
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_36.png)
+
+where 
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_37.png)
+
+# Count Rates Corrected for Deadtime
+The deadtime correction for the singles and doubles rates uses the deadtime expression
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_38.png)
+
+where A and B are deadtime coefficients. The deadtime corrected singles rate is [2]
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_39.png)
+
+and the deadtime corrected doubles rate is [2]
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_40.png)
+
+The deadtime corrected triples rate is [21, 22]
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_41.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_42.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_43.png)
+= triples deadtime coefficient
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_44.png)
