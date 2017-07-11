@@ -118,3 +118,52 @@ Pu total, primary analysis method (g)- floating point
 
 Primary analysis method- 1 character
 
+# Performance Monitoring File Format
+
+All values will be separated by commas. If a text string contains a space or other white space
+character, it will be enclosed in double quotes. All fields will always be present. NULL strings 
+(“”) or zeros will be used when a field is not applicable. All floating point values will have six 
+digits to the right of the decimal point.
+
+This file contains only initial source and normalization measurements. The default file name is 
+NCC_perf.dat
+
+    Facility code                                          12 characters
+
+    MBA code                                               4 characters
+
+    Inspection year                                        YYYY
+
+    Inspection number                                      12 characters
+
+    Measurement date                                       YYYYMMDD
+
+    Measurement time                                       HHMMSS
+
+    Measurement type                                       1 character
+
+    (S = initial source, N = normalization)
+
+    Detector type                                          11 characters
+
+    Detector id                                             8 characters
+
+    Configuration id                                        2 characters
+
+    Electronics id                                          8 characters
+
+    Normalization source id                                 12 characters
+
+    Measurement, total good count time                      integer
+
+    Singles sum                                             integer
+
+    R + A sum                                               integer
+
+    Reals sum                                               integer
+
+    Normalization constant                                  floating point Ratio 
+
+    expected/measured singles or doubles rate               floating point Ratio expected/measured singles or 
+
+    doubles rate error floating point Normalization test pass (Y/N)     1 character
