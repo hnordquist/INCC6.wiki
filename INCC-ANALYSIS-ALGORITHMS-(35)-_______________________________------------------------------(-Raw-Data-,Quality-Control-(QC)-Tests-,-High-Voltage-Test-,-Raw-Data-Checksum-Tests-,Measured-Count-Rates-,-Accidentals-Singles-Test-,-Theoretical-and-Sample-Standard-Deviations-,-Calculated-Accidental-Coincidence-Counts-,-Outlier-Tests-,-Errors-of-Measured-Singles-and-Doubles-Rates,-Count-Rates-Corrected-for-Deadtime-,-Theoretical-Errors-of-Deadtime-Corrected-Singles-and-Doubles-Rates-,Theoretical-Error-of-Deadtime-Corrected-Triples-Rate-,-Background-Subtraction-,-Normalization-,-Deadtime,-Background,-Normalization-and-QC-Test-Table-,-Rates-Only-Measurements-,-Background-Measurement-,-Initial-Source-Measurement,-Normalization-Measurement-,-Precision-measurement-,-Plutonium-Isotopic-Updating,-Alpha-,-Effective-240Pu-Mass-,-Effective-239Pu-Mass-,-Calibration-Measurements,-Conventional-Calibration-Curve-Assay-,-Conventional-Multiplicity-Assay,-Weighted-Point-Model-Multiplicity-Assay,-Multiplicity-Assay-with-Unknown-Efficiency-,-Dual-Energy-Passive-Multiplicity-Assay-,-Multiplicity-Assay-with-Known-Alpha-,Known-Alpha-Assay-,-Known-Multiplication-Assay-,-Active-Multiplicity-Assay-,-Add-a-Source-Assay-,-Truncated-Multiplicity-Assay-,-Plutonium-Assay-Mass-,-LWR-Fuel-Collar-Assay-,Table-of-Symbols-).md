@@ -276,3 +276,15 @@ The count rates of the auxiliary scalers are not corrected for deadtime.
 The theoretical error of the deadtime corrected singles rate is
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_54.png)
+
+and, ignoring the correlation between Sm and Dm, the theoretical error of the deadtime corrected doubles rate is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_58.png)
+
+# Theoretical Error of Deadtime Corrected Triples Rate
+
+Before including the multiplicity deadtime parameter C, the error of the deadtime corrected triples rate is obtained [3] from the multiplicity singles, doubles, and triples variance-covariance matrix (3 x 3)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_59.png)
+
+where
