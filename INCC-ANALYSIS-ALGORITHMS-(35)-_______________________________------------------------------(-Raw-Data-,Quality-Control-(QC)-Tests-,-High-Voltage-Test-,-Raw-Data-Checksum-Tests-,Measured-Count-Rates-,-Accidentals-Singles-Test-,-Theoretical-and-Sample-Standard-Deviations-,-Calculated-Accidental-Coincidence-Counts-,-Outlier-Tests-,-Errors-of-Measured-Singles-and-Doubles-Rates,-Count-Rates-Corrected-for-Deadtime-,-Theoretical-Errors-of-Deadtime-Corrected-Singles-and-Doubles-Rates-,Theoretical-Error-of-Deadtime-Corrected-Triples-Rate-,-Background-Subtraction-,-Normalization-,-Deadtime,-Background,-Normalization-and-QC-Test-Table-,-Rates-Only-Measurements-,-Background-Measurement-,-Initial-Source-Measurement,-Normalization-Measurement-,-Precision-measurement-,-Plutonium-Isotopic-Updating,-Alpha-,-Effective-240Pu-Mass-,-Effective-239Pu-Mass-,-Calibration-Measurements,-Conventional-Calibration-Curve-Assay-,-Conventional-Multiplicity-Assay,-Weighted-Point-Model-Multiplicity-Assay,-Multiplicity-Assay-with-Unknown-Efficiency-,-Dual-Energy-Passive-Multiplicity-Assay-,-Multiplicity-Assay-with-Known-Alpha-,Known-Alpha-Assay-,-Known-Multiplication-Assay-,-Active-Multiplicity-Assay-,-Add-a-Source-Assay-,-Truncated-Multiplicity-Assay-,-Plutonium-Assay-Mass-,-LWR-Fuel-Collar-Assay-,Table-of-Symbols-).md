@@ -322,3 +322,41 @@ where
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_68.png)
 
 The elements of the U<sub>A</sub> matrix are
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_69.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_69.png)
+
+where 
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_71.png)
+
+The elements of the X matrix are
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_72.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_73.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_74.png)
+
+where the subscripts s, d, and t refer to singles, doubles, and triples, respectively, and the subscript i refers to real-plus-accidental multiplicities from 0 to 127.
+
+The elements of the Y matrix are
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_75.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_76.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_77.png)
+
+where the subscripts s, d, and t refer to singles, doubles, and triples, respectively, and the subscript i refers to accidental multiplicities from 0 to 127.
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_78.png)
+
+the variance of the singles rate is set to
+
+Ignoring errors in the term ()1+CSm in the equation for the deadtime corrected triples rate, the error matrix for the deadtime corrected triples rate is calculated from the scalar product
+
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_79.png)
+In the resulting matrix
