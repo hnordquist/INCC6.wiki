@@ -271,3 +271,8 @@ then
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_53.png)
 
 The count rates of the auxiliary scalers are not corrected for deadtime.
+
+# Theoretical Errors of Deadtime Corrected Singles and Doubles Rates
+The theoretical error of the deadtime corrected singles rate is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_54.png)
