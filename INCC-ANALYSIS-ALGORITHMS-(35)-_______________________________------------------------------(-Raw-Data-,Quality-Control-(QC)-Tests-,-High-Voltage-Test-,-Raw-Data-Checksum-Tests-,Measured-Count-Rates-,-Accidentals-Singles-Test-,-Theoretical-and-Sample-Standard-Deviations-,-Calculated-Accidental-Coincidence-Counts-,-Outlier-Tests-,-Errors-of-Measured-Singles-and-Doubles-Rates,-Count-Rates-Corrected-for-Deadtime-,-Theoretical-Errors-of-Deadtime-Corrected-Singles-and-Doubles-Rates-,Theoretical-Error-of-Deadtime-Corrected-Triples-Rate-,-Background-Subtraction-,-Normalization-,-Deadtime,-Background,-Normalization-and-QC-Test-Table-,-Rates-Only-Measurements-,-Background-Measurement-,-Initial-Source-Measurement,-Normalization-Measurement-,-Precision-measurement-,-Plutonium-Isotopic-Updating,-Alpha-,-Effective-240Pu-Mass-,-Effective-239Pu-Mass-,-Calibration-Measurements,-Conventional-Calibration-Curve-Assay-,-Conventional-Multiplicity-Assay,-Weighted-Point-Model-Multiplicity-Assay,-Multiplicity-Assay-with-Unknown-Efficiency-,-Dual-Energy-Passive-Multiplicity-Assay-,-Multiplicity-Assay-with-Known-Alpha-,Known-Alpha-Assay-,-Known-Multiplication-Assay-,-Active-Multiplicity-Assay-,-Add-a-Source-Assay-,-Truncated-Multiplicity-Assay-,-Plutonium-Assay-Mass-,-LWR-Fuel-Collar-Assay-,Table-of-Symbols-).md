@@ -290,13 +290,27 @@ Before including the multiplicity deadtime parameter C, the error of the deadtim
 where
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_60.png)
+= variance-covariance matrix for the real-plus-accidental multiplicity
+distribution (128 x 128)
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_61.png)
+= variance-covariance matrix for the accidental multiplicity
+distribution (128 x 128)
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_62.png)
+= matrix of partial derivatives of the singles, doubles, and triples rates
+with respect to the real-plus-accidental multiplicities (3 x 128)
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_63.png)
+= transpose of X (128 x 3)
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_64.png)
+= matrix of partial derivatives of the singles, doubles, and triples rates
+with respect to the accidental multiplicities (3 x 128)
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_65.png)
+= transpose of Y (128 x 3)
+
+Using the multinomial model, the elements of the ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_60.png) matrix are
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_66.png)
