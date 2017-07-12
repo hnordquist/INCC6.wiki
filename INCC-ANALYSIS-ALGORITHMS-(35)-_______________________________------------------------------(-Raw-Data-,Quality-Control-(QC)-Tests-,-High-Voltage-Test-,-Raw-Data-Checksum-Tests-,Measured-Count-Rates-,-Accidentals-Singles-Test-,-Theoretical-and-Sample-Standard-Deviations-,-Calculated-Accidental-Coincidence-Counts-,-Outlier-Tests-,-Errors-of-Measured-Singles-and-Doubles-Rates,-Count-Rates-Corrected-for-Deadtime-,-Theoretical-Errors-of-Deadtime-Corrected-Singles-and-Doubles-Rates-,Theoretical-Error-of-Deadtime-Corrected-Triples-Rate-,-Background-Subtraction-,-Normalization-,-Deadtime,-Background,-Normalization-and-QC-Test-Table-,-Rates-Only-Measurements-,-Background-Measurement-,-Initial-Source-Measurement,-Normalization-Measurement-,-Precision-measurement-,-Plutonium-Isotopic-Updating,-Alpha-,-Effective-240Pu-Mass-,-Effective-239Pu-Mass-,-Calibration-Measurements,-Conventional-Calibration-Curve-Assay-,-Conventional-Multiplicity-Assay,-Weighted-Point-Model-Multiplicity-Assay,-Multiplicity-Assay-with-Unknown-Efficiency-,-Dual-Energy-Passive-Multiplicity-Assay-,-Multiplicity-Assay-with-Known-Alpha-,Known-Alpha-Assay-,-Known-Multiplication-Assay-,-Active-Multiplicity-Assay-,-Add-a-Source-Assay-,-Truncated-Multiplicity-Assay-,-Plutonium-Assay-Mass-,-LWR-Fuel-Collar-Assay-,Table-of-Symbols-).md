@@ -545,3 +545,40 @@ D<sup>A</sup> = date of americium analysis
 m<sub>Pu</sub><sup>M</sup> = plutonium mass on measurement date
 
 m<sup>P</sup><sub>uP</sub> = plutonium mass on plutonium analysis date
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_141.png)
+
+fi  = decay fraction for isotope i from plutonium analysis date to americium analysis date
+
+gi  = decay fraction for isotope i from americium analysis date to measurement date
+
+hi  = decay fraction for isotope i from plutonium analysis date to measurement data 
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_145.png)  = weight percent of plutonium for isotope i on measurement date
+
+
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_146.png)  = weight percent of plutonium for isotope i on plutonium analysis date
+
+
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_147.png) = weight percent of plutonium for isotope i on americium analysis date
+
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_148.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_149.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_150.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_151.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_152.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_153.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_154.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_155.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_156.png)
