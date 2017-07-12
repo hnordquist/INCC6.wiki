@@ -288,3 +288,15 @@ Before including the multiplicity deadtime parameter C, the error of the deadtim
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_59.png)
 
 where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_60.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_61.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_62.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_63.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_64.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_65.png)
