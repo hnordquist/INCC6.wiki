@@ -600,23 +600,24 @@ Accounting for the beta decay of 241Pu to 241Am and the alpha decay of 241Am, th
 
 the 0.002% alpha decay of <sup>241</sup>Pu is ignored and the growth of <sup>241</sup>Am is calculated as shown in Ref. 29. Thus, the <sup>241</sup>Am weight percent on the measurement date is
 
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_156.png)
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_157.png)
 
 The errors of the updated plutonium isotopic weight percents are set to the approximate values
 
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_157.png)
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_158.png)
 
 and the error of the updated 241Am weight percent is set to the approximate value
 
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_158.png)
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_159.png)
 
 where
-
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_159.png)
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_160.png)
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_161.png)
+
+### Multiple component updating
+Composite items can be specified to have different isotopic compositons, with a plutonium mass specified for each composition. Multiple component updating calculates an isotopic composition for the entire item. The symbol definitions are
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_162.png)
 
