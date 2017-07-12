@@ -537,7 +537,11 @@ This refers to a plutonium item with a single isotopic composition. The plutoniu
 definitions are:
 
 D<sup>M</sup> = date of measurement 
+
 D<sup>P</sup> = date of plutonium analysis 
+
 D<sup>A</sup> = date of americium analysis 
+
 m<sub>Pu</sub><sup>M</sup> = plutonium mass on measurement date
+
 m<sup>P</sup><sub>uP</sub> = plutonium mass on plutonium analysis date
