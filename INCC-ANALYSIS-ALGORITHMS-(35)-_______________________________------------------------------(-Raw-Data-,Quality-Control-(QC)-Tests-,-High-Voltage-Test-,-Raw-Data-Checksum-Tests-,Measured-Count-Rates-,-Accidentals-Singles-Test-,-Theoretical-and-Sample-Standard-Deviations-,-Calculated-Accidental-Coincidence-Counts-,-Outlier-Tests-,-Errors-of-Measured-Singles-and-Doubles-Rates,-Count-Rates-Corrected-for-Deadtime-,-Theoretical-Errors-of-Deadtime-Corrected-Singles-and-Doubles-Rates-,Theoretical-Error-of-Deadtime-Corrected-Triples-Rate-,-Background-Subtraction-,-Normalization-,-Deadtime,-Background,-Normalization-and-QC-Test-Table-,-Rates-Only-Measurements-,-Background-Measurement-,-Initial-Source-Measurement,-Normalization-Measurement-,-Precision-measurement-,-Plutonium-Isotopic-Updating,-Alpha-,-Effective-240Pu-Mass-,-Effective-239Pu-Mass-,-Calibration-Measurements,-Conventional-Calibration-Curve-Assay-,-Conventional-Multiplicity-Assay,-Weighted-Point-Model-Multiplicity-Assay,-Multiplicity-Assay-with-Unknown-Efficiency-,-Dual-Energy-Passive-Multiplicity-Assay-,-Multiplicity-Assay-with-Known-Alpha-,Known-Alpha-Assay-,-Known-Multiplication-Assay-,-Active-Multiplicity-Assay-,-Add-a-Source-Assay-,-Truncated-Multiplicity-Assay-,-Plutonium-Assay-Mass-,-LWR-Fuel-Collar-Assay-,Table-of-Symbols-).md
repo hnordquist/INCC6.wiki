@@ -314,3 +314,11 @@ with respect to the accidental multiplicities (3 x 128)
 Using the multinomial model, the elements of the ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_60.png) matrix are
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_66.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_67.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_68.png)
+
+The elements of the U<sub>A</sub> matrix are
