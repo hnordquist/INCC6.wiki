@@ -360,3 +360,163 @@ Ignoring errors in the term ()1+CSm in the equation for the deadtime corrected t
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_79.png)
 In the resulting matrix
+
+# Background Subtraction
+The singles, doubles, and triples rates with deadtime correction and background subtraction are, respectively:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_83.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_84.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_85.png)
+
+where B<sub>s</sub>, B<sub>d</sub>, and B<sub>t</sub> are the background singles, doubles, and triples rates, respectively.
+
+The corresponding errors of the singles and doubles rates are
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_89.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_90.png)
+
+respectively. The error of the background triples rate is ignored, so
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_91.png)
+
+The count rates of the auxilliary scalers with background subtraction are
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_92.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_93.png)
+
+where B<sub>x1</sub> and B<sub>x2</sub> are the background rates for auxilliary scalers 1 and 2, respectively.
+There is no error analysis for the auxilliary scalers.
+
+# Normalization
+
+The normalization constant K is a correction factor for the doubles rate that accounts for any change in detector efficiency. Because the singles, doubles, and triples rates are proportional to ε, ε2, and ε3, respectively, where ε is the detector efficiency, the normalization constants for the singles and triples rates are ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_96.png) and ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_97.png) , respectively.
+
+The normalized singles rate (following deadtime correction and background subtraction) is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_98.png)
+
+and the error is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_99.png)
+
+The normalized doubles rate (following deadtime correction and background subtraction) is 
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_100.png)
+
+
+The normalized triples rate (following deadtime correction and background subtraction) is 
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_102.png)
+
+and (ignoring the error of the normalization constant) the normalized error matrix is calculated from the scaler product ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_103.png)
+
+so the error of the triples rate is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_104.png)
+
+The count rates for the auxiliary scalers are not normalized.
+
+# Deadtime, Background, Normalization and QC Test Table
+The table below lists all the measurement types in the INCC program and indicates whether deadtime, background and normalization corrections are done, and whether the accidentals/singles (A/S) and outlier tests are performed. An “x” means that the correction is made or the test is performed.
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_105.png)
+
+Except for truncated multiplicity measurements.
+
+# Rates Only Measurements
+A rates only measurement produces the singles, doubles, and triples rates and the auxilliary scaler rates as its only results. The singles, doubles, and triples rates are corrected for deadtime, background, and normalization. The auxilliary scaler rates are corrected for background, but not for deadtime or normalization. The accidentals/singles test and the outlier test are performed.
+
+# Background Measurement
+A background measurement determines the singles, doubles, and triples rates and the two auxilliary scaler rates for room background. Previous background rates are automatically replaced with the new ones. A warning message is generated if the doubles background rate exceeds 1 count/s (default) or if the triples background rate exceeds 1 count/s (default).
+Background measurements of the singles, doubles, and triples rates are corrected for deadtime, but not for background or normalization. Background measurements of the rates for the auxilliary scalers are not corrected for deadtime, background, or normalization.
+The accidentals/singles test is not done, but the outlier test is performed.
+
+# Initial Source Measurement
+The initial source measurement determines the doubles rate and error for a reference 252Cf source. These values and the measurement date are saved automatically and are used for the analysis of future normalization measurements. The reference 252Cf source must be measured long enough to reach a precision for the doubles rate of 0.3 % (default) or the results are not accepted. If the measurement does not reach the required precision, a recommended measurement time is calculated and displayed:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_106.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_107.png)
+= recommended measurement time
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_108.png)
+= actual measurement time
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_109.png)
+= doubles rate corrected for deadtime and background
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_110.png)
+= theoretical standard deviation of the doubles rate
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_111.png)
+= required precision (relative standard deviation of the doubles rate)
+
+The factor of 1.1 ensures that the required precision will be reached in all practical initial source measurements. Initial source measurements are corrected for deadtime and background, but are not normalized. The accidentals/singles and outlier tests are performed.
+
+# Normalization Measurement
+The normalization measurement determines whether the detection system is stable by comparing the observed doubles rate from a 252Cf source with that expected from the source based on the initial source measurement. The expected doubles rate is calculated from the reference doubles rate, the reference measurement date, and the half life of 252Cf. The normalization constant is:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_112.png)
+
+where ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_113.png)
+is the observed doubles rate and ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_114.png)
+is the expected doubles rate:
+
+where
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_115.png)
+= reference 252Cf doubles rate,
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_116.png)
+= half life of 252Cf (2.645 years[25]; 1 year = 365.24219 days[26]),
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_117.png)
+= time from reference measurement to normalization measurement.
+
+The error of the normalization constant is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_118.png)
+
+where ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_119.png)
+are the theoretical standard deviations of ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_120.png) and
+
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_121.png)
+
+The reference <sup>252</sup>Cf source must be measured long enough to reach a precision for the doubles rate of 0.3 % (default) or the results are not accepted. If the measurement does not reach the required precision, a recommended measurement time is calculated and displayed:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_122.png)
+
+where
+
+t<sub>rec</sub> = recommended measurement time 
+
+t<sub>m</sub> = actual measurement time 
+
+p<sub>req</sub> = required precision (relative standard deviation of the doubles rate)
+
+The factor of 1.1 ensures that the required precision will be reached in all practical normalization measurements.
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_123.png)
+
+or 
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_124.png)
+
+where pk1 is the test limit in standard deviations (default = 3) and pk2 is the test limit in percent (default = 4 %). If the test passes, the normalization constant is set to 1 and its error is set to zero.
+
+If the test fails, the recommended new normalization constant and error displayed are K and σ()K. The user chooses whether to use the new normalization constant.
+
+Normalization measurements are corrected for dead time and background, but are not normalized. The accidentals/singles and outlier tests are performed.
+
+The normalization test passes if
+
+# Precision measurement
+The precision measurement tests the short term stability of the detection system by determining whether the observed scatter in a series of doubles rates measurements is statistically consistent with the expected scatter. The tested value is chi squared [23]:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_129.png)
+
+where
