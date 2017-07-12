@@ -520,3 +520,24 @@ The precision measurement tests the short term stability of the detection system
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_129.png)
 
 where
+
+Dm = measured doubles rate for one cycle, σnmD() = theoretical standard deviation of Dm for cycle n Nc = number of cycles
+The upper and lower chi squared limits are calculated from the degrees of freedom (number of cycles - 1) and the confidence interval (default = 99 %) using the chi squared algorithm from Ref. 24.
+
+The doubles rates are not corrected for deadtime, background, or normalization. The outlier test is not done, but the accidentals/singles tests is performed.
+The precision test passes if the measured chi squared value falls between the upper and lower chi squared limits. A pass/fail message is produced.
+
+# Plutonium Isotopic Updating
+The updating calculations obtain the plutonium isotopic composition and 241Am content on the 
+measurement date from the plutonium isotopic composition and 241Am content at specified dates.
+
+### Single component updating
+This refers to a plutonium item with a single isotopic composition. The plutonium isotopics and 
+241Am content are given as weight percents of plutonium on specified dates. The symbol
+definitions are:
+
+D<sup>M</sup> = date of measurement 
+D<sup>P</sup> = date of plutonium analysis 
+D<sup>A</sup> = date of americium analysis 
+m<sub>Pu</sub><sup>M</sup> = plutonium mass on measurement date
+m<sup>P</sup><sub>uP</sub> = plutonium mass on plutonium analysis date
