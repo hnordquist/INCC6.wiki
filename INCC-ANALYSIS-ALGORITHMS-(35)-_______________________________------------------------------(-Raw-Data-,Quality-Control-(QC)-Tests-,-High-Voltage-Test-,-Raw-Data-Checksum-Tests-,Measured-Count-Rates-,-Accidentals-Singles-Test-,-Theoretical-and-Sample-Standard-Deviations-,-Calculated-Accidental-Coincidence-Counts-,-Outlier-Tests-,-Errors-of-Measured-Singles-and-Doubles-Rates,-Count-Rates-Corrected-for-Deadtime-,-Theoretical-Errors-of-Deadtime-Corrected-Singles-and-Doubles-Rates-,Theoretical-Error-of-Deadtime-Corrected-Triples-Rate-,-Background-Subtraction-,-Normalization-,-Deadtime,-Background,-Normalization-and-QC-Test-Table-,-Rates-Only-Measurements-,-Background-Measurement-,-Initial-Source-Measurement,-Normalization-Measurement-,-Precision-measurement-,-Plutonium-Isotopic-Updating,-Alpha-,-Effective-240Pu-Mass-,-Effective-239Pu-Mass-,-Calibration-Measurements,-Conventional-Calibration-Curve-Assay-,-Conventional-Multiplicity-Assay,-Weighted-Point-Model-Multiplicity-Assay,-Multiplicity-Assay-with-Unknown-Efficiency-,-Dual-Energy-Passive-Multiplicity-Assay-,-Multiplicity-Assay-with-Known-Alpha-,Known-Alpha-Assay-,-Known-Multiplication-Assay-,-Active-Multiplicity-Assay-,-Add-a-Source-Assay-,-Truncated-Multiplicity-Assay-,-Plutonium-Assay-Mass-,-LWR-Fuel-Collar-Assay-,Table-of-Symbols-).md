@@ -628,15 +628,25 @@ Composite items can be specified to have different isotopic compositons, with a 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_164.png)
 = weight percent of plutonium for isotope i in composite item on date of measurement
 
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_165.png)
 = mass of isotope i in the composite sample on the date of measurement
 
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_166.png)
 = total plutonium mass for the composite sample on the date of measurement.
 
-The values of mijM and are calculated from the equations above. Then
+The values of ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_163.png) and are calculated from the equations above. Then
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_167.png)
 
 and
 
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_168.png)
+
 so
 
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_169.png)
+(i = 1 to 6)
+
+There is presently no error propagation in the composite isotopics calculation, so the composite isotopics errors are set to zero.
 
 There is presently no error propagation in the composite isotopics calculation, so the composite isotopics errors are set to zero.
