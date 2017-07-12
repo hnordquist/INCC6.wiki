@@ -597,3 +597,29 @@ The plutonium mass on the americium analysis date is
 Accounting for the beta decay of 241Pu to 241Am and the alpha decay of 241Am, the 241Am mass on the date of measurement is
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_156.png)
+
+the 0.002% alpha decay of <sup>241</sup>Pu is ignored and the growth of <sup>241</sup>Am is calculated as shown in Ref. 29. Thus, the <sup>241</sup>Am weight percent on the measurement date is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_156.png)
+
+The errors of the updated plutonium isotopic weight percents are set to the approximate values
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_157.png)
+
+and the error of the updated 241Am weight percent is set to the approximate value
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_158.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_159.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_160.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_161.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_162.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_163.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_164.png)
