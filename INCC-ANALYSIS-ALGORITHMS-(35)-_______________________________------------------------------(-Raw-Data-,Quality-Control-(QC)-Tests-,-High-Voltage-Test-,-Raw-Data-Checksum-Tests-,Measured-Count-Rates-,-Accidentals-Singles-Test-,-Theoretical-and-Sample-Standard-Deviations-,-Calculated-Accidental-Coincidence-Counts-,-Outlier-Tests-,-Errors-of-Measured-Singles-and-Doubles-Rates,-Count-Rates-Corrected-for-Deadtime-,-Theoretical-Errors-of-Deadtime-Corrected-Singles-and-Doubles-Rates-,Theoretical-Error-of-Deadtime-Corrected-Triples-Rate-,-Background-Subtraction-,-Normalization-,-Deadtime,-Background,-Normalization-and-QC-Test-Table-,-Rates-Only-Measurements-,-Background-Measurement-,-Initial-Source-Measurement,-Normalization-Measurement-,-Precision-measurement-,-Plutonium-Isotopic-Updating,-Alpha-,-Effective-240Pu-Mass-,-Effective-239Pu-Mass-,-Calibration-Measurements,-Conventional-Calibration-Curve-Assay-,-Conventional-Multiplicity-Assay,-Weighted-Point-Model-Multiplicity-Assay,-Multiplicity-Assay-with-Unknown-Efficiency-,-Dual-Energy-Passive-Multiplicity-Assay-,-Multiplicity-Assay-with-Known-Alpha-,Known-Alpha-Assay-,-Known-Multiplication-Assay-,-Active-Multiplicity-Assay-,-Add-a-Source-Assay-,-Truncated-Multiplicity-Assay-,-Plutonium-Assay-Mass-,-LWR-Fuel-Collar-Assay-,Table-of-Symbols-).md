@@ -564,21 +564,36 @@ hi  = decay fraction for isotope i from plutonium analysis date to measurement d
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_147.png) = weight percent of plutonium for isotope i on americium analysis date
 
+The plutonium isotopic masses on the plutonium analysis date are
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_148.png)
 
+and the decay fractions are
+
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_149.png)
+
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_150.png)
 
+
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_151.png)
+
+The plutonium isotopic masses on the measurement date are
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_152.png)
 
+the plutonium mass on the measurement date is
+
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_153.png)
+
+and the plutonium isotopic composition in weight percent on the measurement date is
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_154.png)
 
+The plutonium mass on the americium analysis date is
+
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_155.png)
+
+Accounting for the beta decay of 241Pu to 241Am and the alpha decay of 241Am, the 241Am mass on the date of measurement is
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_156.png)
