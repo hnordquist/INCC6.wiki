@@ -620,7 +620,23 @@ where
 Composite items can be specified to have different isotopic compositons, with a plutonium mass specified for each composition. Multiple component updating calculates an isotopic composition for the entire item. The symbol definitions are
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_162.png)
+= number of components
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_163.png)
+= mass of isotope i (as defined above) for component j on the date of measurement
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_164.png)
+= weight percent of plutonium for isotope i in composite item on date of measurement
+
+= mass of isotope i in the composite sample on the date of measurement
+
+= total plutonium mass for the composite sample on the date of measurement.
+
+The values of mijM and are calculated from the equations above. Then
+
+and
+
+so
+
+
+There is presently no error propagation in the composite isotopics calculation, so the composite isotopics errors are set to zero.
