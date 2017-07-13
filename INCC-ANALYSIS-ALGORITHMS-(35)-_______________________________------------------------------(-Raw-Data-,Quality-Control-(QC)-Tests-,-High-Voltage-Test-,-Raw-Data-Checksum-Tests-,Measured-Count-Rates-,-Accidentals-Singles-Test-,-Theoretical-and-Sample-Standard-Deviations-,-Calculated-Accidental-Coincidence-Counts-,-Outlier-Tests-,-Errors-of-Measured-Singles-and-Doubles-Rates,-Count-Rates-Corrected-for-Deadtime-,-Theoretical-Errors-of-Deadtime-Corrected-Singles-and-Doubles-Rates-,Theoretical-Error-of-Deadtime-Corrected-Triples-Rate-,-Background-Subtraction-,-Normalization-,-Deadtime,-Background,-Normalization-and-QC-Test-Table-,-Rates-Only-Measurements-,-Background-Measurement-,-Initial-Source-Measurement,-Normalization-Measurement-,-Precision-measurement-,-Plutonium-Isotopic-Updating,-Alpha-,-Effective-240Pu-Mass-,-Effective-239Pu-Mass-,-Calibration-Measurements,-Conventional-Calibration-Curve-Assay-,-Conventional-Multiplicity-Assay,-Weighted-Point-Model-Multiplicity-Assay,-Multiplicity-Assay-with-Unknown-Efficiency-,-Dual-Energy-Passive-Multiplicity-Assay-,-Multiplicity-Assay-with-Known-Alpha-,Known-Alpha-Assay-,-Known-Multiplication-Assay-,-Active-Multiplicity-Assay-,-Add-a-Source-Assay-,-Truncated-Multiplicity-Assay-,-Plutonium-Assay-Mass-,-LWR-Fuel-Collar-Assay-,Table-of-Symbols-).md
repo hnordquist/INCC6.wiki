@@ -704,3 +704,38 @@ m<sub>PU</sub> = total plutonium mass
 For calibration measurements, the count rates are corrected for deadtime, background, and normalization. The accidentals/singles and outlier tests are performed. No additional analysis is done for calibration measurements except for the known alpha analysis method, where the multiplication corrected doubles rate and error are calculated as shown in the section “Known Alpha Assay.”
 # Conventional Calibration Curve Assay
 This technique uses a calibration curve of doubles rate vs effective 240Pu mass for passive assay and doubles rate vs 235U for active assay. Howver, there is one exception. See the section on passive uranium measurements below. The assay mass and error are determined from the doubles rate and error. The doubles rate is corrected for deadtime, background, and normalization and the accidentals/singles and outlier tests are performed before the calibration curve is solved for effective 240Pu mass. Four types of calibration curves can be used:
+
+1. D=a+bm+cm<sup>2</sup>+dm<sup>3</sup>
+2. D=am<sup>b</sup>
+
+3. ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_183.png)
+
+4. D=a(1-e<sup>-bm</sup>)
+
+where 
+
+D = doubles rate 
+
+abcd,,, = calibration coefficients
+
+and, to simplify the notation in this section,
+m = effective <sup>240</sup>Pu mass or <sup>235</sup>U mass
+
+The solutions of these equations are shown below.
+
+Calibration curve type 1:
+ ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_181.png)
+
+Case 1: b=c=d=0
+
+There is no definite solution and an error message is generated.
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_188.png) ;
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_189.png)
+
+The solution is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png)
+
+case 3:
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png)
