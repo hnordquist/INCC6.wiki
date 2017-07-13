@@ -674,3 +674,33 @@ f<sub>i</sub>= mass of plutonium isotope i as a fraction of total plutonium mass
 
 # Effective 240Pu Mass
 The effective <sup>240</sup>Pu mass is defined as [20]
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_175.png)
+
+where
+
+f<sub>i</sub>  = mass of plutonium isotope i as a fraction of total plutonium mass
+
+m<sub>Pu</sub>  = total plutonium mass
+
+The effective <sup>240</sup>Pu mass fraction is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_177.png)
+
+# Effective <sup>239</sup>Pu Mass
+The effective <sup>239</sup>Pu mass is defined as [4]
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_178.png)
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_179.png)
+
+where
+f<sub>i</sub>  = mass of plutonium isotope i as a fraction of total plutonium mass
+
+f<sub>Am241</sub> = mass of 241 Am as a fraction of total plutonium mass
+
+m<sub>PU</sub> = total plutonium mass
+
+# Calibration Measurements
+For calibration measurements, the count rates are corrected for deadtime, background, and normalization. The accidentals/singles and outlier tests are performed. No additional analysis is done for calibration measurements except for the known alpha analysis method, where the multiplication corrected doubles rate and error are calculated as shown in the section “Known Alpha Assay.”
+# Conventional Calibration Curve Assay
+This technique uses a calibration curve of doubles rate vs effective 240Pu mass for passive assay and doubles rate vs 235U for active assay. Howver, there is one exception. See the section on passive uranium measurements below. The assay mass and error are determined from the doubles rate and error. The doubles rate is corrected for deadtime, background, and normalization and the accidentals/singles and outlier tests are performed before the calibration curve is solved for effective 240Pu mass. Four types of calibration curves can be used:
