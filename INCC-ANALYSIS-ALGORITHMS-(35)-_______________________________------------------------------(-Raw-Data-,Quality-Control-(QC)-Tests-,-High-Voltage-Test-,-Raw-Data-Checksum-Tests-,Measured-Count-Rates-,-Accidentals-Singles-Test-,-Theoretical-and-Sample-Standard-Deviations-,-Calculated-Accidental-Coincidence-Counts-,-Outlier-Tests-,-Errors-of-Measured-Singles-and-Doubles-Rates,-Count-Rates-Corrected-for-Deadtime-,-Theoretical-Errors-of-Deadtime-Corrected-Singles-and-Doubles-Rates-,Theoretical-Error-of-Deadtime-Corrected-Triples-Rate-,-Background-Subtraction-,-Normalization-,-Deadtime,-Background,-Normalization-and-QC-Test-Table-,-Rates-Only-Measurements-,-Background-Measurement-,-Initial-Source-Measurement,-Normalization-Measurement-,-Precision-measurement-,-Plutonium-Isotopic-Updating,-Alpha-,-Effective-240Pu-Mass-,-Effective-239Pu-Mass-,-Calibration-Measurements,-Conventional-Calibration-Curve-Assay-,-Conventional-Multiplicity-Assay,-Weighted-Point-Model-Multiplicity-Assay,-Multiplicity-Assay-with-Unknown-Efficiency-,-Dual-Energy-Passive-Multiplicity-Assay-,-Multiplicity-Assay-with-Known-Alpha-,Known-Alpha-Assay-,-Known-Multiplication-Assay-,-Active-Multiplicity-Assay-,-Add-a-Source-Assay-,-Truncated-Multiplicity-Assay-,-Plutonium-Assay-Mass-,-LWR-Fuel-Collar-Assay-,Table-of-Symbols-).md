@@ -738,34 +738,31 @@ The solution is
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png)
 
 case 3:
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png)
+ ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png)
 
 If
-
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_192.png)
+ ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_192.png)
 
 there is no real solution and an error message is generated. Otherwise, there are two real solutions:
-
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_194.png)
+ ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_194.png)
 
 and 
 
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_195.png)
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_195.png)
 
 The assay mass is taken as the lower value that falls between the upper and lower mass limits (default values: 10<sup>8</sup> and -10<sup>8</sup>, respectively). If both values are outside the mass limits, an error message is generated.
 
-case 4: ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_196.png)
+case 4:  ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_196.png)
 
 The procedure, following Ref. 4, is as follows:
 Write the cubic equation in the form
-
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_197.png)
+ ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_197.png)
 
 where
 
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_198.png)
-, ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_199.png) ,
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_200.png)
+ ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_198.png)
+,  ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_199.png) , 
+ ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_200.png)
 
 calculate
 
@@ -777,4 +774,22 @@ calculate
 
 if 
 
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_204.png)
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_204.png)
+
+set ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_205.png)
+otherwise, if 
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_206.png)
+and
+
+[](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_207.png)
+
+set [](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_205.png)
+
+Case 4a: k=0
+
+There are three real solutions:
+
+let
+
+
+
