@@ -927,3 +927,41 @@ The point model multiplicity assay equations are [19]
 where
 
 S,D,T = singles, doubles, and triples rates, respectively
+
+m = effective 240Pu mass 
+
+M = neutron multiplication 
+
+α = (α,n) to spontaneous fission neutron ratio
+
+ ε = detection efficiency
+
+f(d)f(t), = doubles and triples gate fractions, respectively 
+
+ν(s1)v(s2)v(s3) = 1st, 2nd, and 3rd factorial moments of the <sup>240</sup>Pu spontaneous
+
+fission neutron multiplicity distribution (defaults = 2.154, 3.789,
+and 5.211, respectively [8]) 
+
+ν(i1)v(i2)v(i3) = 1st, 2nd, and 3rd factorial moments of the 239Pu neutron induced
+fission neutron multiplicity distribution {defaults (2 MeV values) =
+3.163, 8.240, and 17.321, respectively [9]} 
+
+F0 = <sup>240</sup>Pu spontaneous fission rate per unit mass (default = 473.5 g-1 s-1)
+[(1020 neutrons per s per g <sup>240</sup>Pu [20]) / νs1 = 1020 / 2.154 = 473.5]
+
+Eliminating m and α from these equations gives an equation for M:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_259.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_260.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_261.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_262.png)
+
+This cubic equation is solved by iteration using Newton’s method with the following procedure:
+
+1) Set M=1
