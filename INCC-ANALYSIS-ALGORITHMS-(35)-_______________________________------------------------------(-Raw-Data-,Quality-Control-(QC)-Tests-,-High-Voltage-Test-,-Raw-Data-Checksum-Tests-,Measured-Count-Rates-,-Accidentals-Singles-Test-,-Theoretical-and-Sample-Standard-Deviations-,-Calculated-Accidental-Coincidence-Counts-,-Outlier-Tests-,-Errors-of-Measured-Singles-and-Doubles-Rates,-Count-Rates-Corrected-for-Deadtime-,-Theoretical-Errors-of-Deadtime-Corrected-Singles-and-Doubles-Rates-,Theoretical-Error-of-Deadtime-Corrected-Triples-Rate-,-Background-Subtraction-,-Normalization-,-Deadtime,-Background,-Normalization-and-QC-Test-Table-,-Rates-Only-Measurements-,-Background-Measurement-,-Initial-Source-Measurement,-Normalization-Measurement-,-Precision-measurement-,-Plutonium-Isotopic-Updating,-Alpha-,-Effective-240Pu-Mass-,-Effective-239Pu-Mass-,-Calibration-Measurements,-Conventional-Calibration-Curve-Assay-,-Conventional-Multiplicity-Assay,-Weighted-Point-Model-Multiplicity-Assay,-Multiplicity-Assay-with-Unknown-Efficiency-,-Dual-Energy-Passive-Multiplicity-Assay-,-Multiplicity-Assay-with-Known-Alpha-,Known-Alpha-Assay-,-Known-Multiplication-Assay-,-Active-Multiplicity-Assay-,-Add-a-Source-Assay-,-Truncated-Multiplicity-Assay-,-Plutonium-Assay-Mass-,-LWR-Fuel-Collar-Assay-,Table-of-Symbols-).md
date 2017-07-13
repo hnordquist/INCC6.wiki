@@ -664,7 +664,13 @@ where
 f<sub>i</sub>= mass of plutonium isotope i as a fraction of total plutonium mass
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_172.png)
-
+= mass of 241Am as a fraction of total plutonium mass
 
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_173.png)
+= constants (i = 1 to 9):
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_174.png)
+
+# Effective 240Pu Mass
+The effective <sup>240</supp>Pu mass is defined as [20]
