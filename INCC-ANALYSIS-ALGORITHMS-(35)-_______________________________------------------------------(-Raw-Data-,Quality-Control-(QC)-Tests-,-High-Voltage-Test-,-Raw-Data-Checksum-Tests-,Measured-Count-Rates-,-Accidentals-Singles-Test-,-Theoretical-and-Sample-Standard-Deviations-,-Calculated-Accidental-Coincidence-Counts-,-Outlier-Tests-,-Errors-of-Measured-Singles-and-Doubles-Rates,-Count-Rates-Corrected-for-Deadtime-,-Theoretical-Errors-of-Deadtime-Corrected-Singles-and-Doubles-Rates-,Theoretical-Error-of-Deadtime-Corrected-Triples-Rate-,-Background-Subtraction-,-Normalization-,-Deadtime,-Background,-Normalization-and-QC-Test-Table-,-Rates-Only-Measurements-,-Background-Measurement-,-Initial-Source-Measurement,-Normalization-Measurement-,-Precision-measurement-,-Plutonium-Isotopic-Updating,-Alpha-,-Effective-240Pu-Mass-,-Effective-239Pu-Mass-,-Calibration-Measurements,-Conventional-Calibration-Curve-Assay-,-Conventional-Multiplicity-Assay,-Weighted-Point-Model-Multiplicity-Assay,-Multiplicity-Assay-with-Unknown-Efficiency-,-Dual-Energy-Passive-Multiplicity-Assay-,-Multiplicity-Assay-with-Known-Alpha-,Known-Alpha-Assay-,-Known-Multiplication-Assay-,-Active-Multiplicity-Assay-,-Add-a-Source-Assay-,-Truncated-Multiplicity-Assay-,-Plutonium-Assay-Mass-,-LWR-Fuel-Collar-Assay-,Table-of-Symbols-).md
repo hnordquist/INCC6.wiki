@@ -823,12 +823,15 @@ where
 where
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_223.png)
+= doubles rate error
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_224.png)
+= error of calibration coefficient i
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_225.png)
 
 Calibration curve type 2: D=am<sup>b</sup>
+= covariance of calibration coefficients i and j
 
 If a=0 or b=0, there is no definite solution and an error message is generated. if 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_228.png)
