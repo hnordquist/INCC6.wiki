@@ -805,3 +805,34 @@ then
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_218.png)
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_219.png)
+
+
+
+For case 4 the assay mass is taken as the lowest value that falls between the upper and lower mass limits (default values: 108 and -108, respectively). If all values are outside the mass limits, there is no assay result and an error message is generated.
+
+For cases 2, 3, and 4, the mass error is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_220.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_221.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_222.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_223.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_224.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_225.png)
+
+Calibration curve type 2: D=am<sup>b</sup>
+
+If a=0 or b=0, there is no definite solution and an error message is generated. if 
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_228.png)
+ there is no solution and an error message is generated. Otherwise,
+
+
+
