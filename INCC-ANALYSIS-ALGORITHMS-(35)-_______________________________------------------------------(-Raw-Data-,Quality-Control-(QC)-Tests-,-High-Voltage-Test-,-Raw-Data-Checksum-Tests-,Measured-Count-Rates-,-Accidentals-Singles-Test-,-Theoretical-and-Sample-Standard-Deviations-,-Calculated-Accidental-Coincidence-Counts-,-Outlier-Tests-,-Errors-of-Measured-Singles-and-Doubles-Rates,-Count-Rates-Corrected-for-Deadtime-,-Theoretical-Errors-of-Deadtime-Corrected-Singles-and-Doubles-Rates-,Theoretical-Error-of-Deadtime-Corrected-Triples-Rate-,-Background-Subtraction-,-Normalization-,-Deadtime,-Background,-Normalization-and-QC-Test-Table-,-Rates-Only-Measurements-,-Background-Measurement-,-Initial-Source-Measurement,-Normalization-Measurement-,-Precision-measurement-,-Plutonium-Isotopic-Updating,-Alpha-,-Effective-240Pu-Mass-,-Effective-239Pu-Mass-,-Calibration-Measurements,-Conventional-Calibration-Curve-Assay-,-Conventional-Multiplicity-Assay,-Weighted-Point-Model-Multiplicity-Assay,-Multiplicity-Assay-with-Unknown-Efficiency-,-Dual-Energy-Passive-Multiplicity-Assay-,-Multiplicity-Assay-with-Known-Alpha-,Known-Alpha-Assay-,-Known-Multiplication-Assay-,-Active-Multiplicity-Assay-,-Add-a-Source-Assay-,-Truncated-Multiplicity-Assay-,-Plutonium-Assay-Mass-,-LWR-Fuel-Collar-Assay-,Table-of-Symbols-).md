@@ -739,3 +739,9 @@ The solution is
 
 case 3:
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png)
+
+If
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_192.png)
+
+there is no real solution and an error message is generated. Otherwise, there are two real solutions:
