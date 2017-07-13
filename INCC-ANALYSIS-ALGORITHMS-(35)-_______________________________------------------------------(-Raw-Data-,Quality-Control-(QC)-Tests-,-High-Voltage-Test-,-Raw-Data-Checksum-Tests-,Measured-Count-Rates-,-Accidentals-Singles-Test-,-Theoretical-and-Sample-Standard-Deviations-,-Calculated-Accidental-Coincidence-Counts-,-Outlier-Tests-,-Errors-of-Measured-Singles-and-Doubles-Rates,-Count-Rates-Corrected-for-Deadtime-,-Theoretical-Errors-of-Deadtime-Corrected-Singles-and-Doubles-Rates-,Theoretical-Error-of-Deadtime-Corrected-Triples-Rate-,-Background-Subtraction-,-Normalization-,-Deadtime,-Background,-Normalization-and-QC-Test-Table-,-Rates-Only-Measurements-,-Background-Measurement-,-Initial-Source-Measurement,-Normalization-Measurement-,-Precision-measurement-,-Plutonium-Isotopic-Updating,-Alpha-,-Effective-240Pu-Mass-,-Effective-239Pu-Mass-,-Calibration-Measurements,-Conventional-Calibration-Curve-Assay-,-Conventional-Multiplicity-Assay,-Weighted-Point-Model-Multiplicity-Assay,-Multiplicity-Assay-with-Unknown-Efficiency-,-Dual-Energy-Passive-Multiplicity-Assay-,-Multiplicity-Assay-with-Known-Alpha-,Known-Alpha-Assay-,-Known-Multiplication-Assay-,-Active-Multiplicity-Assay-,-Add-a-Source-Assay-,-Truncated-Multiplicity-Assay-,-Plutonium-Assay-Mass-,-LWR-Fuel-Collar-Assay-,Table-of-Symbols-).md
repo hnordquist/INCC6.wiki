@@ -781,9 +781,9 @@ otherwise, if
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_206.png)
 and
 
-[](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_207.png)
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_207.png)
 
-set [](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_205.png)
+set ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_205.png)
 
 Case 4a: k=0
 
@@ -791,5 +791,17 @@ There are three real solutions:
 
 let
 
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_213.png)
 
+if ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_214.png)
+set ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_215.png)
 
+let ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_216.png)
+
+then
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_217.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_218.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_219.png)
