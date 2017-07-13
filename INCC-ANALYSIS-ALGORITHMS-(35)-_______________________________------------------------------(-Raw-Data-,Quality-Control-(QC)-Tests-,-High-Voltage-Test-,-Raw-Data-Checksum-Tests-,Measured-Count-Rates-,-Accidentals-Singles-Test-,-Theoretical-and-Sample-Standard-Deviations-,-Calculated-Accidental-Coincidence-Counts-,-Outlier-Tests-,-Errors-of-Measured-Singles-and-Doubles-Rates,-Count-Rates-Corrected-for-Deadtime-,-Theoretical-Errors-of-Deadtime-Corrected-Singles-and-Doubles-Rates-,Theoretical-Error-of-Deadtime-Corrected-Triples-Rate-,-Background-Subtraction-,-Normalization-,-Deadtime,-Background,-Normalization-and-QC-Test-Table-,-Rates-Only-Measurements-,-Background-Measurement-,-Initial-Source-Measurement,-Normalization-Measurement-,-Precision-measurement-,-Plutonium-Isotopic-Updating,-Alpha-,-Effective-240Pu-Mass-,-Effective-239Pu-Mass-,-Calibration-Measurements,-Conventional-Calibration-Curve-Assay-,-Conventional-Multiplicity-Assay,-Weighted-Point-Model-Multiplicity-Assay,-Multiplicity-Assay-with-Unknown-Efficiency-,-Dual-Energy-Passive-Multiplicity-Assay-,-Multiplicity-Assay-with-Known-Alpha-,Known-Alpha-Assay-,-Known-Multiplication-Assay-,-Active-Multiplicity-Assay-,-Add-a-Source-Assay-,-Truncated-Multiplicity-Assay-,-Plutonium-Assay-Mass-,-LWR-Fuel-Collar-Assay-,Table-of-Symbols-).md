@@ -650,3 +650,21 @@ so
 There is presently no error propagation in the composite isotopics calculation, so the composite isotopics errors are set to zero.
 
 There is presently no error propagation in the composite isotopics calculation, so the composite isotopics errors are set to zero.
+
+# Alpha
+The alpha value used in the known alpha multiplication correction procedure is calculated from [20]
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_170.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_171.png)
+= alpha weighting factor (default = 0)
+
+f<sub>i</sub>= mass of plutonium isotope i as a fraction of total plutonium mass
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_172.png)
+
+
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_173.png)
