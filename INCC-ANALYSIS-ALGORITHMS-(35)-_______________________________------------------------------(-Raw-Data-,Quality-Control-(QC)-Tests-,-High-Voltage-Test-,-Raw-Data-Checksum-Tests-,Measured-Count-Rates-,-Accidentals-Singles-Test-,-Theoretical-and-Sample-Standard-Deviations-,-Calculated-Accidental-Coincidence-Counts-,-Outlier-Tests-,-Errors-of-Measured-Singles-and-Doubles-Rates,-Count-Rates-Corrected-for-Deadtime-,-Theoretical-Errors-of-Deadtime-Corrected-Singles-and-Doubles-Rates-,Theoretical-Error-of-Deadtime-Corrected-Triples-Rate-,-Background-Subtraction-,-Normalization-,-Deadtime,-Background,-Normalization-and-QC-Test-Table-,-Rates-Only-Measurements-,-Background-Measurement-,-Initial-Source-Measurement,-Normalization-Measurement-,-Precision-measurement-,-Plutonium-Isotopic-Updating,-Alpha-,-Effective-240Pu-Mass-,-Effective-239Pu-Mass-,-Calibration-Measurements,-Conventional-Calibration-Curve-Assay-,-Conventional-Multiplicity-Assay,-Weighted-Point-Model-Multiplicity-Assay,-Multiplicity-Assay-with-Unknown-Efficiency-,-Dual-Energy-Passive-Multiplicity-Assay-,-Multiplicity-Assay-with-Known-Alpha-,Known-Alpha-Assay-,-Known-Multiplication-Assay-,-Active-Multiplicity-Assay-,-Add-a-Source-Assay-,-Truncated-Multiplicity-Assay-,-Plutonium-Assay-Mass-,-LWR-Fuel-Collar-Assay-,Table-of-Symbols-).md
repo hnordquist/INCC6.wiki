@@ -753,3 +753,24 @@ and
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_195.png)
 
 The assay mass is taken as the lower value that falls between the upper and lower mass limits (default values: 10<sup>8</sup> and -10<sup>8</sup>, respectively). If both values are outside the mass limits, an error message is generated.
+
+case 4: ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_196.png)
+
+The procedure, following Ref. 4, is as follows:
+Write the cubic equation in the form
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_197.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_198.png)
+, ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_199.png) ,
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_200.png)
+
+calculate
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_201.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_202.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_203.png)
