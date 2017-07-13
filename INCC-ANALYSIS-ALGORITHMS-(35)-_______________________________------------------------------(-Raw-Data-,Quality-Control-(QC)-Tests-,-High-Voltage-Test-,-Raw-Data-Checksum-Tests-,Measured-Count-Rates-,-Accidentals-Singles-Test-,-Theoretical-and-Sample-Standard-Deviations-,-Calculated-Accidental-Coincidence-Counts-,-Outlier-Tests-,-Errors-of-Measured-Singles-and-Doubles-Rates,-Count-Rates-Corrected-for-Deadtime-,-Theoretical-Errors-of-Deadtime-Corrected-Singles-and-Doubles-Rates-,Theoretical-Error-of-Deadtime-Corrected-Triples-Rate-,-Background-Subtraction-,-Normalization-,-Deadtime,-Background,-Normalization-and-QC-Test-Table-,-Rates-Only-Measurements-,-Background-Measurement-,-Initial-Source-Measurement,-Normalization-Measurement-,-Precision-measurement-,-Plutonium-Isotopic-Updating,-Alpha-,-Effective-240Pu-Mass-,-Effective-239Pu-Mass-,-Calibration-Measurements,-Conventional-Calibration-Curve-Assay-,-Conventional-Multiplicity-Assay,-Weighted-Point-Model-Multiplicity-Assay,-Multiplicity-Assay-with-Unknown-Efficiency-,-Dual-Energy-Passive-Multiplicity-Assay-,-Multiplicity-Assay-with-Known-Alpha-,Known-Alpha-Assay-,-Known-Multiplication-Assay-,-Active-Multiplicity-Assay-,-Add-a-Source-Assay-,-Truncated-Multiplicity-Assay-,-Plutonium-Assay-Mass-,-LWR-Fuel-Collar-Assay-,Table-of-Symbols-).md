@@ -898,3 +898,20 @@ Heavy Metal Correction
 For the measurement of MOX fuel assemblies a heavy metal correction can be applied to the measured singles and doubles rates. This correction is in the form of
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_245.png)
+
+
+
+where HMfactor and HMref are empirically determined values from fits to data and g is the declared heavy metal content per unit length which includes the uranium and plutonium mass. This correction factor is then applied to the singles and doubles rate as:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_246.png)
+
+These corrected singles and doubles rates are then applied to the conventional calibration curve assay as described above.
+Passive Uranium Measurements
+When uranium is measured in the passive mode, the doubles rate is determined by the spontaneous fission of <sup>238</sup>U (in the absence of multiplication). The <sup>238</sup>U mass is determined from a normal passive calibration curve. The <sup>235</sup>U mass is then obtained using the entered <sup>235<sup>U enrichment of the sample:
+
+U235 = U238 * e / (1 - e)
+
+where e is the fractional enrichment of the material.
+
+# Conventional Multiplicity Assay
+The point model multiplicity assay equations are [19]
