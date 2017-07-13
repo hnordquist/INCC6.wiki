@@ -837,5 +837,64 @@ If a=0 or b=0, there is no definite solution and an error message is generated. 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_228.png)
  there is no solution and an error message is generated. Otherwise,
 
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_229.png)
 
+and 
 
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_230.png)
+
+where 
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_231.png)
+
+where ln()m is the natural logarithm of m.
+
+If m=0, then the mass error is set to
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_235.png) 
+
+If the assay mass is outside the upper and lower mass limits (default values: 10<sup>8</sup> and -10<sup>8</sup>, respectively, there is no assay result and an error message is generated.
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_231.png)
+
+If a=0, there is no definite solution and an error message is generated. If abD−=0 there is no solution and an error message is generated. Otherwise,
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_237.png)
+
+and 
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_238.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_239.png)
+
+If z<0, an error message is generated.
+
+Calibration curve type 4: D=(1-e<sup>-bm</sup>)
+
+If a=0 or b=0, there is no definite solution and an error message is generated.
+
+otherwise
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_241.png)
+
+if
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_242.png)
+
+there is no solution and an error message is generated. The mass error is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_243.png)
+
+where
+
+If z<0, an error message is generated. 
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_244.png)
+
+Heavy Metal Correction
+
+For the measurement of MOX fuel assemblies a heavy metal correction can be applied to the measured singles and doubles rates. This correction is in the form of
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_245.png)
