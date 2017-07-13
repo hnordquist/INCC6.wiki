@@ -769,8 +769,8 @@ where
 
 calculate
 
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_201.png)
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_201.png)
 
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_202.png)
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_202.png)
 
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_190.png); ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_203.png)
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_203.png)
