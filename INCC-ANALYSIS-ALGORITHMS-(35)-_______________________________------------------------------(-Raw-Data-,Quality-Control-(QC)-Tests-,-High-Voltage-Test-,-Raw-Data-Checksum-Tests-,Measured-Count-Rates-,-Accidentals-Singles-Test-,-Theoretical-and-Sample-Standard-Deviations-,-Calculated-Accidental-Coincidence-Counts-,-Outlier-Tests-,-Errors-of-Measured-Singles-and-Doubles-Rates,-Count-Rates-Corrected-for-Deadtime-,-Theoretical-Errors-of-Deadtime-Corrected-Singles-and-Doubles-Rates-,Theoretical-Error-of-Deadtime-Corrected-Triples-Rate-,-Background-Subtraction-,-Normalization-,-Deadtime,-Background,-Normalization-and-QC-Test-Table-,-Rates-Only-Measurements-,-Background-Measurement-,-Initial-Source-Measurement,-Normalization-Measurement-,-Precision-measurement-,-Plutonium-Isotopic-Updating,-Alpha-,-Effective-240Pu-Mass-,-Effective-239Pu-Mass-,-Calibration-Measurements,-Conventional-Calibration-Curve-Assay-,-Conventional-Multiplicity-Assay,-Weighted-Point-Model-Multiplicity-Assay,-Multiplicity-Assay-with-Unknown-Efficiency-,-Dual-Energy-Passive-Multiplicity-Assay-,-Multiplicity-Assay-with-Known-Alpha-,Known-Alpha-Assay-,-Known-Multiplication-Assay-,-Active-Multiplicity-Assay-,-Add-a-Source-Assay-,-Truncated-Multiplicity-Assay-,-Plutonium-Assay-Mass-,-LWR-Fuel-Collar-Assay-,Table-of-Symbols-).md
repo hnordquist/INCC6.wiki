@@ -907,7 +907,7 @@ where HMfactor and HMref are empirically determined values from fits to data and
 
 These corrected singles and doubles rates are then applied to the conventional calibration curve assay as described above.
 Passive Uranium Measurements
-When uranium is measured in the passive mode, the doubles rate is determined by the spontaneous fission of <sup>238</sup>U (in the absence of multiplication). The <sup>238</sup>U mass is determined from a normal passive calibration curve. The <sup>235</sup>U mass is then obtained using the entered <sup>235<sup>U enrichment of the sample:
+When uranium is measured in the passive mode, the doubles rate is determined by the spontaneous fission of <sup>238</sup>U (in the absence of multiplication). The <sup>238</sup>U mass is determined from a normal passive calibration curve. The <sup>235</sup>U mass is then obtained using the entered <sup>235</sup>U enrichment of the sample:
 
 U235 = U238 * e / (1 - e)
 
