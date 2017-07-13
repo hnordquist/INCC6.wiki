@@ -915,3 +915,15 @@ where e is the fractional enrichment of the material.
 
 # Conventional Multiplicity Assay
 The point model multiplicity assay equations are [19]
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_247.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_248.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_249.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_250.png)
+
+where
+
+S,D,T = singles, doubles, and triples rates, respectively
