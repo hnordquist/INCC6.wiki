@@ -1146,3 +1146,24 @@ The dual energy technique is included in the INCC code for evaluation. It has no
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_331.png)
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_332.png)
+
+S, D, T = singles, doubles, and triples rates, respectively,
+
+m = effective <sup>240</sup>Pu mass,
+
+M = neutron multiplication, α = ratio of ()n,
+
+
+εf = detection efficiency for fission spectrum neutrons 
+
+εα = detection efficiency for (α,n) neutrons 
+
+f<sub>d</sub>, f<sub>t</sub> = doubles and triples gate fractions, respectively
+
+ν<sub>s1</sub>, ν<sub>s2</sub>, ν<sub>s3</sub> = 1st, 2nd, and 3rd factorial moments of the <sup>240</sup>Pu spontaneous fission neutron multiplicity distribution (defaults = 2.154, 3.789,
+and 5.211, respectively [8])
+
+ν<sub>i1</sub>, ν<sub>i2</sub>, ν<sub>i3</sub> = 1st, 2nd, and 3rd factorial moments of the neutron distribution from
+the neutron induced fission of <sup>239</sup>Pu, fission neutron
+multiplicity distribution induced by 2 MeV neutrons {defaults =
+3.163, 8.240, and 17.321, respectively [9]}
