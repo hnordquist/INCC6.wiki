@@ -1010,3 +1010,23 @@ etc., and Z<sup>t</sup> is the transpose of Z. Let
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_280.png)
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_281.png)
+
+then
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_282.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_283.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_284.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_285.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_286.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_287.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_288.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_289.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_290.png)
