@@ -1030,3 +1030,15 @@ then
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_289.png)
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_290.png)
+
+Thus, the errors of the effective 240Pu assay mass, multiplication, and alpha are, respectively,
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_291.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_292.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_293.png)
+
+An empirical multiplication correction factor [19] is included for multiplicity assay to correct for variable multiplication that is not accounted for by the point multiplicity model. This correction factor has the form
+
+where a<sub>mc</sub>, b<sub>mc</sub>, and c<sub>mc</sub> are calibration parameters (default values = 1, 0, and 0, respectively). There is no error analysis for this correction factor, so the effective 240</sup>Pu assay mass is corrected to
