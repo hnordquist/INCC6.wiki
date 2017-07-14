@@ -1239,3 +1239,30 @@ where
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_351.png)
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_352.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_353.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_354.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_355.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_356.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_357.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_358.png)
+
+a. Set M = 1.
+
+b. Calculate
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_360.png)
+
+calculate
+
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_361.png)
+
+d. If
