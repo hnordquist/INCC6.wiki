@@ -1001,12 +1001,12 @@ where
 
 etc., and Z<sup>t</sup> is the transpose of Z. Let
 
-[](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_277.png)
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_277.png)
 
-[](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_278.png)
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_278.png)
 
-[](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_279.png)
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_279.png)
 
-[](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_280.png)
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_280.png)
 
-[](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_281.png)
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_281.png)
