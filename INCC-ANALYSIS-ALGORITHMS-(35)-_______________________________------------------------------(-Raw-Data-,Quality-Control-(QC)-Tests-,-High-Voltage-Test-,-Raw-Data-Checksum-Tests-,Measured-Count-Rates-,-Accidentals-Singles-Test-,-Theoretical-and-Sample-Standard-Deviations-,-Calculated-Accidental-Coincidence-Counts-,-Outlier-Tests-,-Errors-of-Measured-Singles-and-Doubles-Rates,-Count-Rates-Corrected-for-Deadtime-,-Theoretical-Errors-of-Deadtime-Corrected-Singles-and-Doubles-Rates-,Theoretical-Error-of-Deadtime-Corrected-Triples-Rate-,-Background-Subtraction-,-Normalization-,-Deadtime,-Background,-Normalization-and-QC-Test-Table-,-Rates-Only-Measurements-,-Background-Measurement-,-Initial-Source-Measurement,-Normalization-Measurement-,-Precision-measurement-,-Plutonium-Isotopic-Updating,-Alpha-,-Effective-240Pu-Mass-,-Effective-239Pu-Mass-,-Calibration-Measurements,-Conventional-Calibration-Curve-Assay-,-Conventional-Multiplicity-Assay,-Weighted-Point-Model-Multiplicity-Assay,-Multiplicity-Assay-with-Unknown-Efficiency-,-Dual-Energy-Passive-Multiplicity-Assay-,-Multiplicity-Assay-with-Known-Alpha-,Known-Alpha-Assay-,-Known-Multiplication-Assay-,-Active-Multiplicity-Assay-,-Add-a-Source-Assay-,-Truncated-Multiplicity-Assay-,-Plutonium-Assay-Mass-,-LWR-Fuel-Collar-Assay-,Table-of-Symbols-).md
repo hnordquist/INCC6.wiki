@@ -985,3 +985,28 @@ let ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_26
 represent the variance-covariance matrix for effective 240Pu assay mass, multiplication, and alpha:
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_270.png)
+
+then
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_271.png)
+
+where  ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_272.png)
+is the error matrix for singles, doubles, and triples
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_273.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_274.png)
+
+etc., and Z<sup>t</sup> is the transpose of Z. Let
+
+[](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_277.png)
+
+[](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_278.png)
+
+[](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_279.png)
+
+[](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_280.png)
+
+[](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_281.png)
