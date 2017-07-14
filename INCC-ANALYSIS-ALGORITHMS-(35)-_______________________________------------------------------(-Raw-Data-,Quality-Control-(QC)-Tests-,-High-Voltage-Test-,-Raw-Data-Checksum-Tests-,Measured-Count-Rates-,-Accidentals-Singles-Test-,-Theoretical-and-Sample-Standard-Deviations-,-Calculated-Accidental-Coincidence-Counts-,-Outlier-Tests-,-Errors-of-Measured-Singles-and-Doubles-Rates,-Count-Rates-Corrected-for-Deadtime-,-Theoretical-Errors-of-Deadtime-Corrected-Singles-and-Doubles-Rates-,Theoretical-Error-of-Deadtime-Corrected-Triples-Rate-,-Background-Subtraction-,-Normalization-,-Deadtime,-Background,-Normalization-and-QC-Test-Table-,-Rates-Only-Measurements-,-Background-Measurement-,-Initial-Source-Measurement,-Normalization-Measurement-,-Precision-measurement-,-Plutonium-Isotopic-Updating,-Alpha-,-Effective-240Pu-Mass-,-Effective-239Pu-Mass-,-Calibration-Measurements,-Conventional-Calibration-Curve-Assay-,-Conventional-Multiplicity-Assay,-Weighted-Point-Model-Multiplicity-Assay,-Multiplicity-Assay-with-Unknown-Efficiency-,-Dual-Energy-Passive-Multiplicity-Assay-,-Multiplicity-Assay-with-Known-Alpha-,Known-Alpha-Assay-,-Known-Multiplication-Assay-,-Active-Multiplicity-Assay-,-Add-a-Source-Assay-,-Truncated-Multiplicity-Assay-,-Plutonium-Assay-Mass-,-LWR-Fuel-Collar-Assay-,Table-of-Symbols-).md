@@ -196,7 +196,7 @@ If N<sub>c</sub> > 100 (default), this procedure is done once at the end of the 
 3. For each cycle where the triples rate is greater than three standard deviations (default) from the average, tag the corresponding cycle as an outlier.
 
 4. Calculate the average doubles and triples rates for all completed cycles not tagged as outliers.
-For verification measurements, the outlier test is performed on the effective 240Pu mass rather than on the doubles and triples rates when sample standard deviations are selected as the error calculation method. However, for add-a-source measurements, the outlier test is always performed on the doubles and triples rates.
+For verification measurements, the outlier test is performed on the effective <sup>240</sup>Pu mass rather than on the doubles and triples rates when sample standard deviations are selected as the error calculation method. However, for add-a-source measurements, the outlier test is always performed on the doubles and triples rates.
 # Errors of Measured Singles and Doubles Rates
 
 The theoretical error of the measured singles rate is [3]
@@ -703,7 +703,7 @@ m<sub>PU</sub> = total plutonium mass
 # Calibration Measurements
 For calibration measurements, the count rates are corrected for deadtime, background, and normalization. The accidentals/singles and outlier tests are performed. No additional analysis is done for calibration measurements except for the known alpha analysis method, where the multiplication corrected doubles rate and error are calculated as shown in the section “Known Alpha Assay.”
 # Conventional Calibration Curve Assay
-This technique uses a calibration curve of doubles rate vs effective 240Pu mass for passive assay and doubles rate vs 235U for active assay. Howver, there is one exception. See the section on passive uranium measurements below. The assay mass and error are determined from the doubles rate and error. The doubles rate is corrected for deadtime, background, and normalization and the accidentals/singles and outlier tests are performed before the calibration curve is solved for effective 240Pu mass. Four types of calibration curves can be used:
+This technique uses a calibration curve of doubles rate vs effective <sup>240</sup>Pu mass for passive assay and doubles rate vs 235U for active assay. Howver, there is one exception. See the section on passive uranium measurements below. The assay mass and error are determined from the doubles rate and error. The doubles rate is corrected for deadtime, background, and normalization and the accidentals/singles and outlier tests are performed before the calibration curve is solved for effective <sup>240</sup>Pu mass. Four types of calibration curves can be used:
 
 1. D=a+bm+cm<sup>2</sup>+dm<sup>3</sup>
 2. D=am<sup>b</sup>
@@ -928,7 +928,7 @@ where
 
 S,D,T = singles, doubles, and triples rates, respectively
 
-m = effective 240Pu mass 
+m = effective <sup>240</sup>Pu mass 
 
 M = neutron multiplication 
 
@@ -982,7 +982,7 @@ and
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_268.png)
 
 let ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_269.png) 
-represent the variance-covariance matrix for effective 240Pu assay mass, multiplication, and alpha:
+represent the variance-covariance matrix for effective <sup>240</sup>Pu assay mass, multiplication, and alpha:
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_270.png)
 
@@ -1031,7 +1031,7 @@ then
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_290.png)
 
-Thus, the errors of the effective 240Pu assay mass, multiplication, and alpha are, respectively,
+Thus, the errors of the effective <sup>240</sup>Pu assay mass, multiplication, and alpha are, respectively,
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_291.png)
 
@@ -1041,10 +1041,67 @@ Thus, the errors of the effective 240Pu assay mass, multiplication, and alpha ar
 
 An empirical multiplication correction factor [19] is included for multiplicity assay to correct for variable multiplication that is not accounted for by the point multiplicity model. This correction factor has the form
 
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_294.png)
+
 where a<sub>mc</sub>, b<sub>mc</sub>, and c<sub>mc</sub> are calibration parameters (default values = 1, 0, and 0, respectively). There is no error analysis for this correction factor, so the effective <sup>240</sup>Pu assay mass is corrected to
 
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_293.png)
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_298.png)
 
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_293.png)
+with error
 
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_293.png)
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_299.png)
+
+# Weighted Point Model Multiplicity Assay
+As described in [32] and [3]], the standard point model multiplicity equations [19] are modified as shown:
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_300.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_301.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_302.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_303.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_304.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_305.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_306.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_307.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_308.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_309.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_310.png)
+
+and where
+
+S, D, T = singles, doubles, and triples rates, respectively,
+
+m = effective <sup>240</sup>Pu mass,
+
+M = neutron multiplication, α = ratio of ()n,
+
+α to spontaneous fission neutrons,
+
+F0 = <sup>240</sup>Pu spontaneous fissions per gram per second,
+
+ ε = neutron detection efficiency,
+
+f<sub>d</sub>, f<sub>t</sub> = doubles and triples gate fractions, respectively,
+
+ν<sub>s1</sub>, ν<sub>s2</sub>, ν<sub>s3</sub> = 1st, 2nd, and 3rd factorial moments of the <sup>240</sup>Pu spontaneous fission
+neutron distribution,
+
+ν<sub>i1</sub>, ν<sub>i2</sub>, ν<sub>i3</sub> = 1st, 2nd, and 3rd factorial moments of the neutron distribution from
+the neutron induced fission of <sup>239</sup>Pu,
+
+and where w<sub>d</sub>, w<sup>α</sup><sub>D</sub>, w<sub>t</sub>, and w<sup>α</sup><sub>T</sub> are the variable-multiplication weighting factors. The spontaneous fission and ()n,α contributions to the doubles and triples rates are all different functions of the multiplication and therefore have different weighting factors. The singles rate is proportional to the multiplication and so does not need weighting factors. When the four weighting factors are set to unity, the weighted point model equations become the standard point model equations.
