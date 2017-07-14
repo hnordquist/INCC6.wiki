@@ -1167,3 +1167,75 @@ and 5.211, respectively [8])
 the neutron induced fission of <sup>239</sup>Pu, fission neutron
 multiplicity distribution induced by 2 MeV neutrons {defaults =
 3.163, 8.240, and 17.321, respectively [9]}
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_335.png)
+1st, 2nd, and 3rd factorial moments of the <sup>239</sup>Pu fission neutron
+multiplicity distribution induced by (α,n) neutrons
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_336.png)
+= probability that an (α,n) neutron will induce a fission
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_337.png)
+(α,n) neutron source rate
+
+F<sub>0<sub>
+<sup>240</sup>Pu spontaneous fission rate per unit mass (default = 473.5 g<sup>-1</sup> s<sup>-1</sup>)
+[(1020 neutrons per s per g <sup>240</sup>Pu [2]) / ν<sub>s1</sub> = 1020 / 2.154 = 473.5]
+
+The quantity α is the ratio of (α,n) neutrons to spontaneous fission neutrons, so
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_338.png)
+
+Eliminating m and α from the equations for S, D, and T produces an equation for M for a specified (α,n) neutron energy En. The quantities ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_339.png) and ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_340.png) depend on the (α,n) neutron energy.
+
+The solution of the dual energy multiplicity equations proceeds as follows:
+
+1. Solve the standard point model multiplicity equations for m, M, and α, as shown in the section “Passive Multiplicity Assay.”
+2. Calculate the total neutron source rate from fission (S<sub>f</sub>) using the standard model:\
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_342.png)
+
+where 
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_343.png)
+
+3. Calculate the ring ratio (r<sub>r</sub>) for (α,n) neutrons:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_344.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_344.png)
+= neutron detection efficiencies for fission spectrum neutrons in the inner and
+outer detector rings, respectively
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_345.png)
+= singles rates for the inner and outer rings of the detector, respectively
+
+The singles rates Si and So are obtained from the auxilliary scalers AUX1 and AUX2 of the multiplicity electronics, respectively, and are not deadtime corrected.
+
+4. Get the (α,n) neutron energy En from the ring ratio using the table of ring ratio vs neutron energy. Use linear interpolation between points. If the ring ratio is below the minimum or above the maximum on the table, use the minimum or maximum energy, respectively.
+
+5. Get ε<sub>α</sub> from E<sub>n</sub> using the table of neutron detection efficiency vs neutron energy. Use linear interpolation between points.
+
+6. Get the ratio (r<sub>p</sub>) of the first fission probability for (α,n) neutrons (p<sub>α</sub> ) to the fission probability for fission spectrum neutrons (p<sub>f</sub>) from the table of relative fission probability vs neutron energy. Use linear interpolation between points.
+
+7. Calculate the factorial moments of the neutron multiplicity distribution from fissions induced by (α,n) neutrons with energy En:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_347.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_348.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_349.png)
+
+These equations were obtained by least squares fitting to data from Ref. 9.
+
+8. Solve the dual energy multiplicity equation for multiplication: fMgggg()=−=14230
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_350.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_351.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_352.png)
