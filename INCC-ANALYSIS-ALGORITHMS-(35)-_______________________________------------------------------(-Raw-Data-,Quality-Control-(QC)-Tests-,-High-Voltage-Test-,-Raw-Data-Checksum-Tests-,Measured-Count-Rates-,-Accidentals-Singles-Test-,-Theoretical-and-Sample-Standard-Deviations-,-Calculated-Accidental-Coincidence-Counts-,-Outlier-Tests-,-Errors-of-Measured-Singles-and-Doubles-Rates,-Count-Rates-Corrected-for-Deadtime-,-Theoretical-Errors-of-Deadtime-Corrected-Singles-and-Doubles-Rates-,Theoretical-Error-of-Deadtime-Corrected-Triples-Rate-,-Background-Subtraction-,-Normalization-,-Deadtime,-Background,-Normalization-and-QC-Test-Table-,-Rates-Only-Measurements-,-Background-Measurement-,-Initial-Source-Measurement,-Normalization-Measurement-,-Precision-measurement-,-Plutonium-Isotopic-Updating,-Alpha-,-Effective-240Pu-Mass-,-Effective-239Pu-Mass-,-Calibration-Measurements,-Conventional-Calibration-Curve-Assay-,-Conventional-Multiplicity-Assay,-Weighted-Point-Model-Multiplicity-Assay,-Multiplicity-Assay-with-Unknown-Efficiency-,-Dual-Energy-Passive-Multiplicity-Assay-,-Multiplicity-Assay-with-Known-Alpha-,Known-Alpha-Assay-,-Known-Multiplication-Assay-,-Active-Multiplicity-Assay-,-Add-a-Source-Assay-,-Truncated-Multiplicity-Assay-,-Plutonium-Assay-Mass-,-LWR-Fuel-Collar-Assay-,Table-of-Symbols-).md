@@ -1134,3 +1134,15 @@ Neglecting the errors of the singles and doubles rates, the assay errors are
 
 # Dual Energy Passive Multiplicity Assay
 The dual energy technique is included in the INCC code for evaluation. It has not yet been experimentally verified. The dual energy technique allows the average (α,n) neutron energy to be different from the fission spectrum neutron energy. The ring ratio (the ratio of the singles count rate of the inner to outer ring of 3He tubes) is used to estimate the average (α,n) neutron energy. The dual energy multiplicity equations [29] are an extension of the standard point model multiplicity equations:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_327.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_328.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_329.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_330.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_331.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_332.png)
