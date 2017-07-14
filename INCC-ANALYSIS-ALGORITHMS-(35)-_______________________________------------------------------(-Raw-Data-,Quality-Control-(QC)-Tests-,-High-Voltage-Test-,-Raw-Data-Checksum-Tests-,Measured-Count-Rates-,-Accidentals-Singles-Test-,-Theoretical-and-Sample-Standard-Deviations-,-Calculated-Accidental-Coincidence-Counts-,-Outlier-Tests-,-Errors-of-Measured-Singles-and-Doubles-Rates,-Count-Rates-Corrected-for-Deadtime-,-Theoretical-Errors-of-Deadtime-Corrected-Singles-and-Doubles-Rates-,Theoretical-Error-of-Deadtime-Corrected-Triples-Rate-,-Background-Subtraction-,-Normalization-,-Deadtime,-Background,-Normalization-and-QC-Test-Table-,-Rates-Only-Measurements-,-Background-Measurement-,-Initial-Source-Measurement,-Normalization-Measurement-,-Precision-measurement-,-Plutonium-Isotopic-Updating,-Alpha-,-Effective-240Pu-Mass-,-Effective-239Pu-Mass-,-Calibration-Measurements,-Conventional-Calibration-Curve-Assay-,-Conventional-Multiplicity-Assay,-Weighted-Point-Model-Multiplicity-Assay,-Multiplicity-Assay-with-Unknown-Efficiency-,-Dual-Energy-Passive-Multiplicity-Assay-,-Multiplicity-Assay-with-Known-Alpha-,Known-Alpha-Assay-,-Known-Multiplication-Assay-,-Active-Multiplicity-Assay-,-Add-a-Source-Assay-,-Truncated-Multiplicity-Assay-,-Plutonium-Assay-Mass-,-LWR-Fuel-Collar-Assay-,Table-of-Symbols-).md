@@ -1110,3 +1110,27 @@ and where w<sub>d</sub>, w<sup>α</sup><sub>D</sub>, w<sub>t</sub>, and w<sup>α
 This method assumes that the detection efficiency is unknown, but that the neutron multiplication in negligible (M= 1). Then the point model multiplicity equations are
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_318.png)
+
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_319.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_320.png)
+
+where the symbols are defined in the section “Conventional Multiplicity Assay.” Thus,
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_321.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_322.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_323.png)
+
+Neglecting the errors of the singles and doubles rates, the assay errors are
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_324.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_325.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_326.png)
+
+# Dual Energy Passive Multiplicity Assay
+The dual energy technique is included in the INCC code for evaluation. It has not yet been experimentally verified. The dual energy technique allows the average (α,n) neutron energy to be different from the fission spectrum neutron energy. The ring ratio (the ratio of the singles count rate of the inner to outer ring of 3He tubes) is used to estimate the average (α,n) neutron energy. The dual energy multiplicity equations [29] are an extension of the standard point model multiplicity equations:
