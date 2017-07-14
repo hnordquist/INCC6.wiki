@@ -965,3 +965,23 @@ where
 This cubic equation is solved by iteration using Newton’s method with the following procedure:
 
 1) Set M=1
+
+2) Calculate
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_264.png)
+
+3) Set  M = z and repeat from step 2 until  M - z
+< 10<sup>-9</sup>
+
+Then
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_267.png)
+
+and 
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_268.png)
+
+let ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_269.png) 
+represent the variance-covariance matrix for effective 240Pu assay mass, multiplication, and alpha:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_270.png)
