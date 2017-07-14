@@ -1105,3 +1105,8 @@ neutron distribution,
 the neutron induced fission of <sup>239</sup>Pu,
 
 and where w<sub>d</sub>, w<sup>α</sup><sub>D</sub>, w<sub>t</sub>, and w<sup>α</sup><sub>T</sub> are the variable-multiplication weighting factors. The spontaneous fission and ()n,α contributions to the doubles and triples rates are all different functions of the multiplication and therefore have different weighting factors. The singles rate is proportional to the multiplication and so does not need weighting factors. When the four weighting factors are set to unity, the weighted point model equations become the standard point model equations.
+
+# Multiplicity Assay with Unknown Efficiency
+This method assumes that the detection efficiency is unknown, but that the neutron multiplication in negligible (M= 1). Then the point model multiplicity equations are
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_318.png)
