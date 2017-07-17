@@ -1512,5 +1512,8 @@ f<sub>d</sub>, f<sub>t</sub> = doubles and triples gate fractions, respectively
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_425.png)=  first, second, and third factorial moments of the neutron
 multiplicity distribution from the fission of <sup>235</sup>U induced by thermal neutrons (defaults = 2.414, 4.638, and 6.818, respectively [9])
 
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_426.png) = first, second, and third factorial moments of the neutron multiplicity
-distribution from the fission of <sup>235</sup>U induced by 2 MeV neutrons (defaults = 2.637, 5.623, and 9.476, respectively[9])
+![](https://github.com/hnor
+
+Eliminating F from the equations for D and T produces the following equation for the neutron multiplication:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_425.png)
