@@ -1496,3 +1496,21 @@ After the effective <sup>239</sup>Pu mass is obtained,
 
 # Active Multiplicity Assay
 Active multiplicity assay uses the measured doubles and triples rates to determine the neutron leakage multiplication of uranium samples. It does not presently determine the 235U mass in the sample. In an active system the doubles (D) and triples (T) rates are given by the point model equations [30]:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_422.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_423.png)
+
+F = <sup>235</sup>U fission rate
+
+ε = neutron detection efficiency
+
+M = neutron multiplication
+
+f<sub>d</sub>, f<sub>t</sub> = doubles and triples gate fractions, respectively
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_425.png)=  first, second, and third factorial moments of the neutron
+multiplicity distribution from the fission of <sup>235</sup>U induced by thermal neutrons (defaults = 2.414, 4.638, and 6.818, respectively [9])
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_426.png) = first, second, and third factorial moments of the neutron multiplicity
+distribution from the fission of <sup>235</sup>U induced by 2 MeV neutrons (defaults = 2.637, 5.623, and 9.476, respectively[9])
