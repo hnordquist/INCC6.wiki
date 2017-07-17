@@ -1266,3 +1266,55 @@ calculate
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_361.png)
 
 d. If
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_362.png)
+
+set 
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_363.png)
+
+and repeat from step b.
+
+e. Calculate h1, h2, h3, h4, g1, and g2.
+
+f. Calculate
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_364.png)
+
+g. Calculate the estimated effective <sup>240</sup>Pu mass (m’):
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_365.png)
+
+9 if
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_366.png)
+
+calculate the estimated total neutron source rate from fission
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_367.png)
+
+where 
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_368.png)
+
+then set m = m’, and repeat from step 3.
+
+10. Let the values and errors from the solution of the standard multiplicity equations be M0, σ(M0), α0, σ(α0), m0, and 
+σ(m0) for the multiplication, alpha, and effective 240Pu mass, respectively. Then set
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_369.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_370.png)
+
+and
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_371.png)
+
+where M, α, and m are the corresponding values obtained from the dual energy multiplicity equations.
+
+# Multiplicity Assay with Known Alpha
+This method assumes that the detection efficiency is unknown, but that the materials are pure such that the alpha value calculated from the isotopic values is correct. The point model multiplicity assay equations [19] given in the section “Conventional Multiplicity Assay” are solved from the efficiency, multiplication, and 240Pu effective mass. The point model multiplicity equations are rewritten in the form:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_372.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_373.png)
