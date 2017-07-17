@@ -1512,8 +1512,62 @@ f<sub>d</sub>, f<sub>t</sub> = doubles and triples gate fractions, respectively
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_425.png)=  first, second, and third factorial moments of the neutron
 multiplicity distribution from the fission of <sup>235</sup>U induced by thermal neutrons (defaults = 2.414, 4.638, and 6.818, respectively [9])
 
-![](https://github.com/hnor
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_426.png)
 
 Eliminating F from the equations for D and T produces the following equation for the neutron multiplication:
 
-![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_425.png)
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_427.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_428.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_429.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_430.png)
+
+The cubic equation for M is solved by iteration as follows:
+
+a) Set M = 3
+
+b) Calculate
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_431.png)
+
+c) If
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_432.png)
+
+set M = z and repeat from step b).
+
+# Add-a-Source Assay
+Add-a-source assay is the same as calibration curve assay except that the doubles rate is multiplied by an add-a-source correction factor obtained from the <sup>252</sup>Cf add-a-source measurements. The add-a-source correction factor is [26]
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_433.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_434.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_435.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_436.png)= calculated doubles rate for the add-a-source with an empty drum on the
+measurement date
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_437.png)= doubles rate measured for the add-a-source plus the assay drum
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_438.png)= doubles rate measured for the assay drum without the add-a-source
+
+The accidentals/singles and outlier tests are done for all measurements. Background is subtracted and the count rates are normalized.
+
+The calculated add-a-source doubles rate for an empty drum on the measurement date is 
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_439.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_440.png)= initial (reference) doubles rate for the add-a-source with empty drum
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_441.png)
