@@ -1384,3 +1384,7 @@ The error in ε is:
 where
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_389.png)
+
+The error in m is:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_390.png)
