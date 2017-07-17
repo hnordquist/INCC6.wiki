@@ -1318,3 +1318,56 @@ This method assumes that the detection efficiency is unknown, but that the mater
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_372.png)
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_373.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_374.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_375.png)
+
+Eliminating m and ε from these equations gives a quadratic equation for M:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_376.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_377.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_378.png)
+
+The solutions for the multiplication are solved with the quadratic equation:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_379.png)
+
+where M+ and M- are the two solutions.
+
+Then the two solutions for the efficiency and <sup>240</sup>Pu effective mass are:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_380.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_381.png)
+
+The solution with valid ranges for the M, ε, and m is chosen as the answer. The ranges are:
+
+M > 1,
+
+0 < ε < 1,
+
+m > 0.
+
+For cases in which there are two valid solutions, the solution with the efficiency closest to the reported efficiency of the counter will be chosen. Also, it is possible to have cases where there will be no solutions. These may occur when the alpha value is significantly different then the alpha value calculated from the isotopic values. In this case the initial assumptions are violated and the solutions are not valid.
+
+The calculation of the errors is very complicated. To simplify the analysis, only the triples rate will be assumed to contribute to the error. The quadratic equation for the multiplication is rewritten in the form: 
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_382.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_383.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_384.png)
+
+The error in M due only to T is:
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_385.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_386.png)
