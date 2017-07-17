@@ -1676,3 +1676,5 @@ For assay measurements, the measured singles, zeros, ones, and twos rates for an
 where S, M<sub>0</sub>, M<sub>1</sub>, and M<sub>2</sub> are the background corrected rates and the superscripts item and bkgd refer to the item plus background rates and the background rates, respectively. The corresponding errors are
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_476.png)
+
+and likewise for M<sub>0</sub>, M<sub>1</sub>, and M<sub>2</sub>.
