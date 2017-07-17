@@ -1571,3 +1571,81 @@ where
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_440.png)= initial (reference) doubles rate for the add-a-source with empty drum
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_441.png)
+
+The initial add-a-source doubles rate is the average of the doubles rates for up to 20 positions:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_442.png)
+
+where 
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_443.png)= number of add-a-source positions
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_444.png) = initial (reference) add-a-source doubles rate for the i-th position.
+
+Similarly, the doubles rate for the drum plus the add-a-source is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_445.png) 
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_446.png) 
+
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_447.png) = background subtracted doubles rate and error for the i-th position
+for the add-a-source plus the assay drum.
+
+The background error is ignored in the calculation of ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_448.png), which is always the sample standard deviation of the doubles rate measured at position i for the add-a-source plus assay drum.
+
+The measured net add-a-source doubles rate for the i-th position is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_449.png)
+
+and the error is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_450.png)
+
+The calculated empty drum add-a-source doubles rate for the i-th position at the time of measurement is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_451.png)
+
+so the ratio of the calculated empty drum to measured net doubles rates at the i-th position is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_452.png)
+
+the error of ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_453.png) is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_454.png)
+
+The error of ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_455.png) is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_456.png)
+
+The doubles rate and error for the calibration curve assay are
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_457.png)
+
+and 
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_458.png)
+
+respectively.
+
+# Truncated Multiplicity Assay
+The probabilities of obtaining 0, 1, or 2 real (correlated) pulses in the real-plus-accidental gate are [28]
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_459.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_460.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_461.png)
+
+respectively, where ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_462.png)+ and ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_463.png) are the measured number of events with multiplicity n in the real-plus-accidental and accidental gates, respectively. The measured rates for the occurrence of real multiplicities of 0, 1, or 2 in the real-plus-accidental gate are called the measured zeros rate (Mm0), ones rate (M<sub>m1</sub>), and twos rate (M<sub>m2</sub>), respectively:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_464.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_465.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_466.png)
+
+and t<sub>m</sub> is the measurement time.
+Deadtime corrections are not done for truncated multiplicity analysis. Approximate errors are calculated for the zeros, ones, and twos rates. If theoretical standard deviations are selected, the following equations are used; otherwise, the sample standard deviations are calculated. The zeros rate error is approximated by weighting the singles rate error by the zeros/singles ratio:
