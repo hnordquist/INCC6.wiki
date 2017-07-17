@@ -1649,3 +1649,30 @@ respectively, where ![](https://github.com/hnordquist/INCC6/blob/master/Help/Ima
 
 and t<sub>m</sub> is the measurement time.
 Deadtime corrections are not done for truncated multiplicity analysis. Approximate errors are calculated for the zeros, ones, and twos rates. If theoretical standard deviations are selected, the following equations are used; otherwise, the sample standard deviations are calculated. The zeros rate error is approximated by weighting the singles rate error by the zeros/singles ratio:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_467.png)
+
+where C<sub>S</sub> is the singles count and t<sub>m</sub> is the measurement time. The ones rate error and twos rate error are calculated from the multiplicity distributions assuming that the multiplicity counts are Poisson distributed and uncorrelated and that the singles rate error is negligible. Then from the equations above for M<sub>m1</sub> and M<sub>m2</sub>
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_469.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_470.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_471.png)
+
+For assay measurements, the measured singles, zeros, ones, and twos rates for an item are corrected for background as follows:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_472.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_473.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_474.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_475.png)
+
+
+where S, M<sub>0</sub>, M<sub>1</sub>, and M<sub>2</sub> are the background corrected rates and the superscripts item and bkgd refer to the item plus background rates and the background rates, respectively. The corresponding errors are
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_476.png)
