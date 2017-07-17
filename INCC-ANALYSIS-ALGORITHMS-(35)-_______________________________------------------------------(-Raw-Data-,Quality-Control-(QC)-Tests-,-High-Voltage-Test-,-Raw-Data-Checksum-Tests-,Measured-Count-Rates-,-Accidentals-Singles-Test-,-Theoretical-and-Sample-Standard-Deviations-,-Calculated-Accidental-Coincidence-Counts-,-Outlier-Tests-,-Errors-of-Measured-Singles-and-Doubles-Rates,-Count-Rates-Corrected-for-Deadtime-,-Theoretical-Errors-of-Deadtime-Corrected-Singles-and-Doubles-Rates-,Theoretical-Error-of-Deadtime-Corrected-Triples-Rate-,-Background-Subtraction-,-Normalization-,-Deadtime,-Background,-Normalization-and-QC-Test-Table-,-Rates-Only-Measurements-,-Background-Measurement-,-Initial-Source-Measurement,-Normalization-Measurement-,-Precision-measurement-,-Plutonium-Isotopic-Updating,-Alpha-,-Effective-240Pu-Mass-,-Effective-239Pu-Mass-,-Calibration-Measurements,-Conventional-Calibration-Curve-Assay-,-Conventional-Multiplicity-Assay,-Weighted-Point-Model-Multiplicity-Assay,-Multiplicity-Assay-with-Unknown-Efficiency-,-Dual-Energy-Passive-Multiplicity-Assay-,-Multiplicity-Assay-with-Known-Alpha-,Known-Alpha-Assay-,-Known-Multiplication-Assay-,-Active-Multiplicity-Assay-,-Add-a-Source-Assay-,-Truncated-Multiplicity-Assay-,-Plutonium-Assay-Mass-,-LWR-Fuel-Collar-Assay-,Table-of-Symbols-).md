@@ -1388,3 +1388,19 @@ where
 The error in m is:
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_390.png)
+
+# Known Alpha Assay
+
+where the symbols are defined in the section “Conventional Multiplicity Assay.” If α is known, eliminating m from these equations produces an equation for M:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_391.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_392.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_393.png)
+
+where ρ0 is the doubles/singles ratio for a non multiplying sample containing only <sup>240</sup>Pu. Although, theoretically,
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_395.png)
