@@ -1441,3 +1441,58 @@ An estimate of the error of α is presently not included in the calculation of t
 The multiplication corrected calibration curve
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_407.png)= ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_401.png) + ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_402.png) m
+
+is solved for effective 240Pu mass and error as shown in the section “Conventional Calibration Curve Assay.”
+### Heavy Metal Correction
+For the measurement of MOX fuel assemblies a heavy metal correction can be applied to the measured singles and doubles rates. 
+
+where HMfactor and HMref are empirically determined values from fits to data and g is the declared heavy metal content per unit length which includes the uranium and plutonium mass. This correction factor is then applied to the singles and doubles rate as follows:
+
+S'=KS
+
+These corrected singles and doubles rates are then applied to the known alpha assay as described above.
+
+# Known Multiplication Assay
+This method assumes that alpha is unknown, but that the multiplication is a known function of the effective 239Pu mass. Presently, only a quadratic dependence of multiplication on effective 239Pu mass is supported and no error analysis is done. Eliminating alpha from the point model equations for the singles and doubles rates from the section “Conventional Multiplicity Assay” gives:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_408.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_409.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_410.png)= = effective <sup>239</sup>Pu mass
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_411.png) = calibration parameters
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_412.png)
+
+and where the other symbols are defined in the section “Conventional Multiplicity Assay.” The factor kM is a function of the isotopic composition only, so the known multiplicity equation can be solved for effective <sup>239</sup>Pu mass using Newton’s method as follows:
+
+1. Set z=0
+
+2. Calculate
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_415.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_416.png)
+
+3. Set
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_417.png)
+
+4. if
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_418.png)
+
+set ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_419.png) and go to step 2.
+After the effective <sup>239</sup>Pu mass is obtained,
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_420.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_421.png)
+
+# Active Multiplicity Assay
+Active multiplicity assay uses the measured doubles and triples rates to determine the neutron leakage multiplication of uranium samples. It does not presently determine the 235U mass in the sample. In an active system the doubles (D) and triples (T) rates are given by the point model equations [30]:
