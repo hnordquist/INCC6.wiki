@@ -1368,6 +1368,19 @@ where
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_384.png)
 
 The error in M due only to T is:
+
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_385.png)
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_386.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_387.png)
+
+The error in ε is:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_388.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_389.png)
