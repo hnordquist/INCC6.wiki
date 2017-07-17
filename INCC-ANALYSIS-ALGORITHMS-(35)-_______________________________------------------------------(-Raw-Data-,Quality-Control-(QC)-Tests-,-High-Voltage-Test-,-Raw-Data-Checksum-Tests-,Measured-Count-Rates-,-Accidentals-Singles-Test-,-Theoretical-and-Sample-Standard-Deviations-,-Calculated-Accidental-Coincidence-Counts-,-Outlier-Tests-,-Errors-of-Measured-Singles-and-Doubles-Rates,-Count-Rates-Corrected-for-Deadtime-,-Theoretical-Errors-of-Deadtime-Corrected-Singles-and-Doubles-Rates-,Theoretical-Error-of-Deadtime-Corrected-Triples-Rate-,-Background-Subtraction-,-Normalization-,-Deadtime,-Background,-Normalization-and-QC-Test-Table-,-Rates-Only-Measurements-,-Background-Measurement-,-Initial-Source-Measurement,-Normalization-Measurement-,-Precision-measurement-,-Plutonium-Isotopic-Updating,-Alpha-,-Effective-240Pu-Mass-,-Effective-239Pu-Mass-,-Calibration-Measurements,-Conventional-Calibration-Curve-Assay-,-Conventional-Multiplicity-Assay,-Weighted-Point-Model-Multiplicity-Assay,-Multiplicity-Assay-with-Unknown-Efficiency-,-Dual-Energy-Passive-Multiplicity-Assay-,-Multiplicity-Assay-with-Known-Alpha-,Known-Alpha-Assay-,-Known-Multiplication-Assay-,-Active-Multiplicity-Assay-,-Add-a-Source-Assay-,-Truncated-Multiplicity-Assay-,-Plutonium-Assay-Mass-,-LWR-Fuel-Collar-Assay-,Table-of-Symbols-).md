@@ -1404,3 +1404,40 @@ where
 where ρ0 is the doubles/singles ratio for a non multiplying sample containing only <sup>240</sup>Pu. Although, theoretically,
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_395.png)
+
+ρ0 is not restricted to this value, but is entered as one of the known alpha calibration parameters.
+Solving the quadratic equation for M gives
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_396.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_397.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_398.png)
+
+The multiplication corrected doubles rate is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_399.png)
+
+and the calibration curve is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_400.png)
+
+where a<sub>kα</sub> and b<sub>kα</sub>  are calibration constants. Theoretically,
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_403.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_404.png)
+
+but ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_402.png) is usually obtained by least squares fitting, using multiplication corrected doubles rate vs effective <sup>240</sup>Pu mass for a series of pure plutonium standards.
+
+Neglecting the correlation between S and D, the error of the multiplication corrected coincidence rate is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_406.png)
+
+An estimate of the error of α is presently not included in the calculation of the error of D<sub>c</sub>.
+
+The multiplication corrected calibration curve
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_407.png)= ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_401.png) + ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_402.png) m
