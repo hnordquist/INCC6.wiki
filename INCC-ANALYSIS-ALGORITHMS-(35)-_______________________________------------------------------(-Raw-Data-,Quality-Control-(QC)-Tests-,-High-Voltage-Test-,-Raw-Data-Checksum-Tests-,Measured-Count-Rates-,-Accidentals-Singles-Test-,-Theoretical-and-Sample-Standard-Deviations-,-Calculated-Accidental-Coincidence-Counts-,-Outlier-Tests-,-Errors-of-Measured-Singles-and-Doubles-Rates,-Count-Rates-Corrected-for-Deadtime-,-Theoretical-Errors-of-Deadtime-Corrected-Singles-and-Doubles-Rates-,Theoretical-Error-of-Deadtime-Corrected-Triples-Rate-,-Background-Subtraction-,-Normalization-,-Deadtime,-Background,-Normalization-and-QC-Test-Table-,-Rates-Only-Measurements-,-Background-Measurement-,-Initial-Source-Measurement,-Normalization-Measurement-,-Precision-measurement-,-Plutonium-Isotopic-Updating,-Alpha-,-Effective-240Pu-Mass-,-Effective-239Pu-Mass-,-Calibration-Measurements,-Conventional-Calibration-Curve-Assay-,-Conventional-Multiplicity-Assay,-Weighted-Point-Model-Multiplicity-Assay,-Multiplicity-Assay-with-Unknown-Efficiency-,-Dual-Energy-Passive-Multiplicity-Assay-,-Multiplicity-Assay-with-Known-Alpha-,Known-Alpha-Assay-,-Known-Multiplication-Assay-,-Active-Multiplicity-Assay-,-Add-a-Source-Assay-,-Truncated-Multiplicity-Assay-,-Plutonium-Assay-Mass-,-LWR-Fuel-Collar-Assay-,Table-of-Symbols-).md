@@ -2061,6 +2061,14 @@ the standard deviation is calculated as
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_573.png)
 
-where the weak correlation between m235 and Lfuel through the uranium correction factor k4 is ignored as insignificant in practical situations.
+where the weak correlation between m235 and Lfuel through the uranium correction factor k<sub>4</sub> is ignored as insignificant in practical situations.
 
 Finally, the declared minus assay mass difference and standard deviation are
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_574.png)
+
+and
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_575.png)
+
+where the weak correlation between mu<sub>235</sub> and m<sup>total</sup><sub>235</sub> through the poison correction factor k<sub>3</sub> and the uranium correction factor k<sub>4</sub> is ignored as insignificant in practical situations. Because the k<sub>3</sub> and k<sub>4</sub> correction factors are insensitive to the <sup>235</sup>U mass, the assay solution for m<sup>total</sup><sub>235</sub>5 is not iterated
