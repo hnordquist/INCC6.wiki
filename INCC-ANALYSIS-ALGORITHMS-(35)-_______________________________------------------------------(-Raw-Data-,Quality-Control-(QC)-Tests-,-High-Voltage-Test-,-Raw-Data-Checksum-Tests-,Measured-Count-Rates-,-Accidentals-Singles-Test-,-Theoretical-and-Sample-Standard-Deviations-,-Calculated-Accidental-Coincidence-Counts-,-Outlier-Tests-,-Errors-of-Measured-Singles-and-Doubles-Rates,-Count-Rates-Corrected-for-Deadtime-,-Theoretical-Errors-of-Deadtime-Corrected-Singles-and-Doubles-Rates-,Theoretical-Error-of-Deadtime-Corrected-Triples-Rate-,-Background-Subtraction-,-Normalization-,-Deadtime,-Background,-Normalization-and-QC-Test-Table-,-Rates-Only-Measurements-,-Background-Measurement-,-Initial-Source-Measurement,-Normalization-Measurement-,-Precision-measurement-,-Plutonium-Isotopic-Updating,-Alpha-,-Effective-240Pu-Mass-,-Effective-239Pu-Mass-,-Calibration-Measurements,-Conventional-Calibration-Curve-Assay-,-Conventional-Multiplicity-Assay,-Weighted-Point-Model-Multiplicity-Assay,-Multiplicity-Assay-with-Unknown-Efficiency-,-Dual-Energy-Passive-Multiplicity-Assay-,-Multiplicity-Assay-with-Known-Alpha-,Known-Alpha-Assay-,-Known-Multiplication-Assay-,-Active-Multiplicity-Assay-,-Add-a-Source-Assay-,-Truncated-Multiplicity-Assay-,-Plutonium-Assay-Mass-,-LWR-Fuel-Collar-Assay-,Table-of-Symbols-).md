@@ -1962,4 +1962,4 @@ and
 
 respectively.
 
-The standard deviation of <sub>k4</sub> is
+The standard deviation of k<sub>4</sub> is
