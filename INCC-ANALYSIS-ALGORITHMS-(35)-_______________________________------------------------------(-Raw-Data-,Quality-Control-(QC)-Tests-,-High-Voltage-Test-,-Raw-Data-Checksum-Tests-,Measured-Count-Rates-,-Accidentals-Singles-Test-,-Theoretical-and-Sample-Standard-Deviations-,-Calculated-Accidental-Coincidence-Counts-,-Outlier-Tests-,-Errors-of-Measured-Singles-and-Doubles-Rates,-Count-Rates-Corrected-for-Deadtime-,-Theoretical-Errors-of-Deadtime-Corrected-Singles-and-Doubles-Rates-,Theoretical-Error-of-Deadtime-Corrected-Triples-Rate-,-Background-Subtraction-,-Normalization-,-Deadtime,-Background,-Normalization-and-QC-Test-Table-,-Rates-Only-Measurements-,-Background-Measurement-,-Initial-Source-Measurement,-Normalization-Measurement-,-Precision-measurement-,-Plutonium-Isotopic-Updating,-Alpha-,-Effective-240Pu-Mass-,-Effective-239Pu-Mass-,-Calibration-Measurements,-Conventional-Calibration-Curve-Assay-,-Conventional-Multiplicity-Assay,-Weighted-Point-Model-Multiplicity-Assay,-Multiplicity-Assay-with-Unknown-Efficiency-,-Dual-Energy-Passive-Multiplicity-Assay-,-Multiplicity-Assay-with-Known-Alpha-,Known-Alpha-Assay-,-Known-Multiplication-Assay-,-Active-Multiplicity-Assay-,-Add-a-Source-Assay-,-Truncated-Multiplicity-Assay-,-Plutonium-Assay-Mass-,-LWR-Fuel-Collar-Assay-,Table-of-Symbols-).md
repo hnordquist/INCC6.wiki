@@ -1977,3 +1977,43 @@ where
  ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_551.png)
 
  ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_552.png)
+
+The errors needed for the uranium correction factor error calculation are quantities entered with the calibration parameters or with assay item data.
+
+The miscellaneous effects factor is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_553.png)
+
+where ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_554.png) is the factor for the i-th effect and Neffects is the number of effects.
+The standard deviation of k<sub>5</sub> is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_555.png)
+
+The total collar correction factor is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_556.png)
+
+For the calculation of the error of kcollar, the normalization measurement date is set equal to the assay date: 
+
+Δt<sub>2</sub> = assay measurement date – AmLi source MRC95 reference date
+
+this simplifies database operations in the INCC code and has zero or negligible effect on the error in practical 
+situations.
+
+Let
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_557.png)
+
+then
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_558.png)
+ 
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_559.png)
+
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_560.png)
+
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_561.png)
