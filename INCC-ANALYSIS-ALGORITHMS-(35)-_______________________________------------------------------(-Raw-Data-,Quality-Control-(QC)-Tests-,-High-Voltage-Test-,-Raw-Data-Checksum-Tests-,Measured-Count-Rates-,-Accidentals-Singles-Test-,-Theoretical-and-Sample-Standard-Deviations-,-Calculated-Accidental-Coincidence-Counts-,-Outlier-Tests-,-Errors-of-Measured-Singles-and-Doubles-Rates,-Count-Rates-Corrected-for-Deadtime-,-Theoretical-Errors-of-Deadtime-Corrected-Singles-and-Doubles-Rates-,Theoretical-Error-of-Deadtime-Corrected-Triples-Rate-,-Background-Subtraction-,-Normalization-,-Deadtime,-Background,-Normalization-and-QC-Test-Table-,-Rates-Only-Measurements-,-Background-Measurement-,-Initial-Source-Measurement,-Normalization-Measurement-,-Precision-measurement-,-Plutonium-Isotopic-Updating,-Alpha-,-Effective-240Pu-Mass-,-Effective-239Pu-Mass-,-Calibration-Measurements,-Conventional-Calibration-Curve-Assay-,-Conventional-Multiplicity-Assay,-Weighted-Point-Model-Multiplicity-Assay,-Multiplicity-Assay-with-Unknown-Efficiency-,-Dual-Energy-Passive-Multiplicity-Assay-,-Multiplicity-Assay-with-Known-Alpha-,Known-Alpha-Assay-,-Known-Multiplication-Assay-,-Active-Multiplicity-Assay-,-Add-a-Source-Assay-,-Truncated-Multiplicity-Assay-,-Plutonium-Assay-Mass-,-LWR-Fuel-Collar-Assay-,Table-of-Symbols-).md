@@ -2071,4 +2071,27 @@ and
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_575.png)
 
-where the weak correlation between mu<sub>235</sub> and m<sup>total</sup><sub>235</sub> through the poison correction factor k<sub>3</sub> and the uranium correction factor k<sub>4</sub> is ignored as insignificant in practical situations. Because the k<sub>3</sub> and k<sub>4</sub> correction factors are insensitive to the <sup>235</sup>U mass, the assay solution for m<sup>total</sup><sub>235</sub>5 is not iterated
+where the weak correlation between mu<sub>235</sub> and m<sup>total</sup><sub>235</sub> through the poison correction factor k<sub>3</sub> and the uranium correction factor k<sub>4</sub> is ignored as insignificant in practical situations. Because the k<sub>3</sub> and k<sub>4</sub> correction factors are insensitive to the <sup>235</sup>U mass, the assay solution for m<sup>total</sup><sub>235</sub> is not iterated
+
+# Table of Symbols
+The following symbols are used in more than one section of this document and are not necessarily defined in each section.
+
+A       =                    deadtime coefficient for the singles and doubles rates
+
+B   =                        deadtime coefficient for the singles and doubles rates
+
+C =                          deadtime coefficient for the triples rate
+
+C<sub>A</sub> =                                     accidental coincidence counts
+
+C<sub>R+A</sub>=                                 real-plus-accidental coincidence counts 
+
+C<sub>S</sub>       =     singles counts (totals) counts 
+
+C<sub>X1</sub>   = counts in 1st auxiliary scaler
+
+C<sub>X2</sub>=                                    counts in 2nd auxiliary scaler
+
+
+
+R<sup>R+A</sup><sub>n</sub>=     real-plus-accidental coincidence counts with multiplicity n
