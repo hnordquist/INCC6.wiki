@@ -2109,7 +2109,7 @@ D<sub>m</sub> = measured doubles rate (no corrections)
 
 F<sub>0</sub> = 240Pu spontaneous fission neutrons per second per gram of 240Pu
 
-f<sub>240e</sub> = mass of effective 240Pu as a fraction of plutonium mass
+f<sub>240e</sub> = mass of effective <sup>240</sup>Pu as a fraction of plutonium mass
 
 f<sub>d</sub> = doubles gate fraction
 
@@ -2123,13 +2123,13 @@ G =coincidence gate length
 
 K =normalization constant
 
-m =effective 240Pu mass (short notation)
+m =effective <sup>240</sup>Pu mass (short notation)
 
 M =neutron multiplication
 
-m<sub>239e</sub> =effective 239Pu mass
+m<sub>239e</sub> =effective <sup>239</sup>Pu mass
 
-m<sub>240e</sub> =effective 240Pu mass
+m<sub>240e</sub> =effective <sup>240</sup>Pu mass
 
 m<sub>Pu</sub>= total plutonium mass
 
@@ -2140,3 +2140,46 @@ S<sub>b</sub> =singles rate corrected for deadtime and background
 S<sub>d</sub> =singles rate corrected for deadtime
 
 S<sub>m</sub> =measured singles rate (no corrections)
+
+
+T = triples rates corrected for deadtime, background, and normalization
+
+T<sub>1/2</sub> = half life
+
+T<sub>b</sub> = triples rate corrected for deadtime and background
+
+T<sub>d</sub> = triples rate corrected for deadtime
+
+t<sub>m</sub> = measurement time in seconds
+
+T<sub>m</sub> = measured triples rate (no corrections)
+
+V<sub>sdt</sub> = singles, doubles, and triples multiplicity error matrix with deadtime,
+background and normalization corrections
+
+V<sup>sd</sup><sub>dt</sub>  = singles, doubles, and triples multiplicity error matrix with deadtime and
+background corrections
+
+α = alpha value [ratio of (α,n) to spontaneous fission neutrons]
+
+αn = multiplicity deadtime coefficient for multiplicity n
+
+βn = multiplicity deadtime coefficient for multiplicity n
+
+δmult  = multiplicity deadtime
+
+Δt  = time difference
+
+ε = neutron detection efficiency
+
+ν<sub>s1</sub>, ν<sub>s2</sub>, ν<sub>s3</sub> = , 2nd, and 3rd factorial moments of the neutron emission multiplicity
+
+distribution for the spontaneous fission of <sup>240</sup>Pu
+
+ν<sub>i1</sub>, ν<sub>i2</sub>, ν<sub>i3</sub> = , 2nd, and 3rd factorial moments of the neutron emission multiplicity
+
+distribution for the neutron induced fission of <sup>239</sup>Pu
+
+σ(x) = standard deviation of x
+
+σx = standard deviation of x (short notation)
