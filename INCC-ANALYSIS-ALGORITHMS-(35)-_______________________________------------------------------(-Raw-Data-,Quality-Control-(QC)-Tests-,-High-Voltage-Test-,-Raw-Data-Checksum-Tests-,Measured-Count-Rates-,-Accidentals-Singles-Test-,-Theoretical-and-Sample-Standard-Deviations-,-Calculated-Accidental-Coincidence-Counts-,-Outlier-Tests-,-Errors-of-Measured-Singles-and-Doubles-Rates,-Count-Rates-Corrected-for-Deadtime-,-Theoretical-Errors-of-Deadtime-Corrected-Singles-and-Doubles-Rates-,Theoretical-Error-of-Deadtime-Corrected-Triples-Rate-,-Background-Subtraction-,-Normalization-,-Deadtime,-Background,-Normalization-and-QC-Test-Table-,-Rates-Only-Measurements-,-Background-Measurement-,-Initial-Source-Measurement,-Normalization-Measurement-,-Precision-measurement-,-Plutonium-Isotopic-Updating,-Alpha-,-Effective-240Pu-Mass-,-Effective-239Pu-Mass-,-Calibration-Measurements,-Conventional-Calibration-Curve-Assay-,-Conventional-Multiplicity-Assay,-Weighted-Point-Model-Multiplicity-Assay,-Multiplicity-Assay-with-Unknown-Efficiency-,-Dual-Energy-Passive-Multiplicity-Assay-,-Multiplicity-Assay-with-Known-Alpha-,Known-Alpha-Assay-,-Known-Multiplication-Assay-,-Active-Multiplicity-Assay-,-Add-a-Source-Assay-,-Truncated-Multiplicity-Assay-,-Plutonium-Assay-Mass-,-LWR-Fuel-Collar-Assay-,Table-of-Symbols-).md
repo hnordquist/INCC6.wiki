@@ -1891,10 +1891,17 @@ The poison factor is
 
 
 where
+
 n<sub>poison</sub>                      =         number of poison rods in the assay fuel assembly 
+
 N<sub>ref</sub>              =         total number of rods in the reference fuel assembly 
+
 N<sub>assay </sub>         =         total number of rods in the assay fuel assembly
+
 A<sub>c</sub>, B<sub>c</sub>, C<sub>c</sub>  = calibration constants
+
 λ<sub>a</sub>  =         poison absorption factor (also a calibration constant)
+
 G                     =         weight percent gadolinium in the poison rods
+
 E<sub>en</sub>                         =         weight percent 235U enrichment of the fuel
