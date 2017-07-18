@@ -2017,3 +2017,50 @@ where
 
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_561.png)
+
+However, if
+
+k<sub>1</sub>=1
+
+and
+
+σ(k<sub>1</sub>)
+
+then
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_562.png)
+
+The standard deviation of k<sub>collar</sub> is then
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_563.png)
+
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_564.png)
+
+where 
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_565.png)
+
+where
+ 
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_566.png)
+
+The standard deviation of the corrected doubles rate Dc is then
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_567.png)
+
+where σ(D) is the standard deviation of the measured doubles rate.
+The assay <sup>235</sup>U mass per unit length of fuel and the standard deviation (m<sub>235</sub> and )(<sup>235</sup>mσ) are then obtained from Dc and )(σD<sub>c</sub>) as shown in the section “Conventional Calibration Curve Assay.”
+
+The total assay <sup>235</sup>U mass ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_571.png) is
+calculated from
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_572.png)
+
+the standard deviation is calculated as
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_573.png)
+
+where the weak correlation between m235 and Lfuel through the uranium correction factor k4 is ignored as insignificant in practical situations.
+
+Finally, the declared minus assay mass difference and standard deviation are
