@@ -1709,3 +1709,25 @@ but w<sub>aas</sub> is not restricted to this value; rather, it is an add-a-sour
 The doubles rate derived from the ones rate is used for add-a-source analysis only when this doubles rate is below a threshold value called the “Truncated multiplicity doubles rate upper limit” (default = 100 counts/s). For doubles rates above this value, the standard add-a-source analysis is done.
 ### Assay calculation: known efficiency
 This calculation assumes that the neutron detection efficiency is not significantly changed by sample moderation and absorption. The efficiency is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_485.png)
+
+where ε is the efficiency from the detector parameters and K is the normalization constant. Then the assay effective <sup>240</sup>Pu mass and error are
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_486.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_487.png)
+
+F<sub>0</sub> = <sup>240</sup>Pu spontaneous fission rate per unit mass (default = 473.5 g<sup>-1</sup> s<sup>-1</sup>)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_488.png)= average number of neutrons emitted per spontaneous fission of <sup>240</sup>Pu
+(default = 2.154)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_489.png) = truncated multiplicity calibration parameter (default = 1) that doesn’t have an
+assigned error.
+
+then
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_490.png)
+
+and, ignoring the error of S,
