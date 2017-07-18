@@ -1963,3 +1963,17 @@ and
 respectively.
 
 The standard deviation of k<sub>4</sub> is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_547.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_548.png)
+
+where
+
+ ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_549.png)
+
+ ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_550.png)
+
+ ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_551.png)
+
+ ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_552.png)
