@@ -1927,3 +1927,35 @@ where
 The enrichment is calculated from
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_540.png)
+
+
+where mU<sub>235</sub> and mU<sub>238</sub> are the declared masses of <sup>235</sup>U and <sup>238</sup>U in the fuel, respectively.
+
+Then
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_541.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_542.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_543.png)
+
+The poison absorption factor λa does not have an assigned error; the other errors in the poison correction factor are quantities entered with the calibration parameters or with assay item data.
+
+The uranium factor is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_544.png)
+
+where
+m<sub>U</sub>                            =         total uranium mass (g)
+L<sub>fuel</sub>                          =         fuel length (cm)
+D<sub>c</sub>, E<sub>c</sub>                     =         calibration constants
+
+The total uranium mass and standard deviation are calculated from
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_545.png)
+
+and 
+
+ ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_546.png)
