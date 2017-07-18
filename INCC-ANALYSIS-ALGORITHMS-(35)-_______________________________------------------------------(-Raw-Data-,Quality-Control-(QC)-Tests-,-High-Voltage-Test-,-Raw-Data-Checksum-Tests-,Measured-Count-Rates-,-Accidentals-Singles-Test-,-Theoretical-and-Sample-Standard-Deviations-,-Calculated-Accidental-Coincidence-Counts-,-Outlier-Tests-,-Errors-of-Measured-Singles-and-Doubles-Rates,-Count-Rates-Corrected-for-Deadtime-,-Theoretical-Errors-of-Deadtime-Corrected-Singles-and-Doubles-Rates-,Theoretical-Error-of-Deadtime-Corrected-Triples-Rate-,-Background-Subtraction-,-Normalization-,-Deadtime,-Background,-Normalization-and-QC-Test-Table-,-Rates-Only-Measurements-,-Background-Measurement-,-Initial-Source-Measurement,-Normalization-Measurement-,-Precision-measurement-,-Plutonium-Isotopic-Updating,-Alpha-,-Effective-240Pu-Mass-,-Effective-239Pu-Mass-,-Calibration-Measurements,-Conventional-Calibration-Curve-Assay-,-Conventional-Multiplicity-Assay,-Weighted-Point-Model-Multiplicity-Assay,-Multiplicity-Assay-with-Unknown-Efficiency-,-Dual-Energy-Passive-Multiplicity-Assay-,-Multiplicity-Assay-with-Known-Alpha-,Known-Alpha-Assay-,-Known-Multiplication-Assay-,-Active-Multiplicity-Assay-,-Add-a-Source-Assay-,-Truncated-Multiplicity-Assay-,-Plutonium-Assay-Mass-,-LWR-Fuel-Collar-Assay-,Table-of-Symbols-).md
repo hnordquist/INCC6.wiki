@@ -1678,3 +1678,30 @@ where S, M<sub>0</sub>, M<sub>1</sub>, and M<sub>2</sub> are the background corr
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_476.png)
 
 and likewise for M<sub>0</sub>, M<sub>1</sub>, and M<sub>2</sub>.
+
+The real gate multiplicity probabilities for the spontaneous fission of <sup>240</sup>Pu are [28]
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_477.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_478.png)
+
+where 
+
+ε = neutron detection efficiency
+
+f<sub>d</sub> = doubles gate fraction 
+
+s<sub>n</sub> = probability of multiplicity n from the spontaneous fission of <sup>240</sup>Pu [24]:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_481.png)
+
+### Truncated multiplicity assay with add-a-source
+When truncated multiplicity is used in an add-a-source system, the ones rate is multiplied by a weighting factor to produce the doubles rate (D) used in the add-a-source calibration curve. Theoretically, the weighting factor is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_482.png)
+
+but w<sub>aas</sub> is not restricted to this value; rather, it is an add-a-source calibration parameter (default = 1.2). The weighting factor does not have an assigned error, so
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_484.png)
