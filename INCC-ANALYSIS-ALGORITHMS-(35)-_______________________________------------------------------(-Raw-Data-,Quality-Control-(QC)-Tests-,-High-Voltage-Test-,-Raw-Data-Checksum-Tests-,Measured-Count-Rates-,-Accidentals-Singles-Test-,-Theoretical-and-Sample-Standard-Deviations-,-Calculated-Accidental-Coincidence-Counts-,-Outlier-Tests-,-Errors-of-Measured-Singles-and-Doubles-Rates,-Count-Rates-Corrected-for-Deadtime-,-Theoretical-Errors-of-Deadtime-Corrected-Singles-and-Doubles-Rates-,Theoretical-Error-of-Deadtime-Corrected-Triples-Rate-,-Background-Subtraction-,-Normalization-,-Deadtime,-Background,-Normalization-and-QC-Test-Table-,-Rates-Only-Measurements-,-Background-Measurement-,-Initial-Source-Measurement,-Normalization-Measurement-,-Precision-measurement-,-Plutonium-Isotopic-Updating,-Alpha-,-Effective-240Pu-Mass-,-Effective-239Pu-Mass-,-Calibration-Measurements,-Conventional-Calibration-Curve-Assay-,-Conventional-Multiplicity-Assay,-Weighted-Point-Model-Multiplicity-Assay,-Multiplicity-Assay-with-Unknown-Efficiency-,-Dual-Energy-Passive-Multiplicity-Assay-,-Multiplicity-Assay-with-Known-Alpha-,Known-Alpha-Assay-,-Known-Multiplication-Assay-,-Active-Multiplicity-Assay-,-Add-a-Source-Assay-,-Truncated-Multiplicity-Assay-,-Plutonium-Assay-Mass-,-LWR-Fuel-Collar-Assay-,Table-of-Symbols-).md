@@ -2095,3 +2095,48 @@ C<sub>X2</sub>=                                    counts in 2nd auxiliary scale
 
 
 R<sup>R+A</sup><sub>n</sub>=     real-plus-accidental coincidence counts with multiplicity n
+
+
+C<sup>A</sup><sub>n</sub> = accidental coincidence counts with multiplicity n
+
+D = doubles rate corrected for deadtime, background and normalization
+
+D<sub>b</sub> = doubles rate corrected for deadtime and background
+
+D<sub>d</sub> = doubles rate corrected for deadtime
+
+D<sub>m</sub> = measured doubles rate (no corrections)
+
+F<sub>0</sub> = 240Pu spontaneous fission neutrons per second per gram of 240Pu
+
+f<sub>240e</sub> = mass of effective 240Pu as a fraction of plutonium mass
+
+f<sub>d</sub> = doubles gate fraction
+
+f<sup>theor</sup><sub>d</sub> = theoretical doubles gate fraction
+
+f<sub>i</sub> = mass of plutonium isotope i as a fraction of plutonium mass
+
+f<sub>t</sub> = triples gate fraction
+
+G =coincidence gate length
+
+K =normalization constant
+
+m =effective 240Pu mass (short notation)
+
+M =neutron multiplication
+
+m<sub>239e</sub> =effective 239Pu mass
+
+m<sub>240e</sub> =effective 240Pu mass
+
+m<sub>Pu</sub>= total plutonium mass
+
+S =singles rates corrected for deadtime, background and normalization
+
+S<sub>b</sub> =singles rate corrected for deadtime and background
+
+S<sub>d</sub> =singles rate corrected for deadtime
+
+S<sub>m</sub> =measured singles rate (no corrections)
