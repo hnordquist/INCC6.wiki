@@ -1905,3 +1905,25 @@ A<sub>c</sub>, B<sub>c</sub>, C<sub>c</sub>  = calibration constants
 G                     =         weight percent gadolinium in the poison rods
 
 E<sub>en</sub>                         =         weight percent 235U enrichment of the fuel
+
+The standard deviation of k<sub>3</sub> is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_533.png)
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_534.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_535.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_536.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_537.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_538.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_539.png)
+
+
+The enrichment is calculated from
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_540.png)
