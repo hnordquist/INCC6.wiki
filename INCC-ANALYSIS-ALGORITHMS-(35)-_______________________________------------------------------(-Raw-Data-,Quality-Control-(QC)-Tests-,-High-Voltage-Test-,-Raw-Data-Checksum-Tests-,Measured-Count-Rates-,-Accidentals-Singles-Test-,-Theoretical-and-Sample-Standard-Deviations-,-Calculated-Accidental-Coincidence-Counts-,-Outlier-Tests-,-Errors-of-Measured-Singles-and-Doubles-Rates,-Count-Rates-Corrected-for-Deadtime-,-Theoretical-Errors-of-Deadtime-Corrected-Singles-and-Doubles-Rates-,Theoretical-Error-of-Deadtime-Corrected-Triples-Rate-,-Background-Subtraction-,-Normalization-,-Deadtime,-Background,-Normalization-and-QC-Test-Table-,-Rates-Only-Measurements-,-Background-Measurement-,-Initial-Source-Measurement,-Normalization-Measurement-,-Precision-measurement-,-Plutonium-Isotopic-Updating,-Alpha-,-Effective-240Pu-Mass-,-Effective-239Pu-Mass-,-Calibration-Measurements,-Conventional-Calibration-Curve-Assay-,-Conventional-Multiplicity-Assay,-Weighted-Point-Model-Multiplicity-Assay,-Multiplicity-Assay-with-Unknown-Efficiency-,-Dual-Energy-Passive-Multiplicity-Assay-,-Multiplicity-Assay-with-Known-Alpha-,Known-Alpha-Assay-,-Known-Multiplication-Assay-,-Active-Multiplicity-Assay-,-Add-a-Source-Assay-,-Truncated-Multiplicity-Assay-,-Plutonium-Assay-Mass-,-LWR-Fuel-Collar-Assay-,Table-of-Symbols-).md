@@ -1759,3 +1759,42 @@ Similarly, the approximate error of alpha is
 
 # Plutonium Assay Mass
 Plutonium assay mass is calculated from the effective 240Pu mass and the plutonium isotopic composition:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_507.png)
+
+where
+
+m<sub>240e</sub> = effective <sup>240</sup>Pu mass
+
+and the effective <sup>240</sup>Pu mass fraction is [20]
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_508.png)
+
+where
+
+f<sub>i</sub> = mass of plutonium isotope i as a fraction of total plutonium mass.
+If the plutonium assay mass is not between the upper and lower mass limits in the calibration parameter set, then a warning message is generated.
+
+The plutonium mass error is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_509.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_510.png) = standard deviation of
+m<sub>240e</sub>
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_511.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_512.png) = standard deviation of mass fraction of plutonium isotope i
+
+All calibration parameter sets (except for truncated multiplicity) have a calibration parameter labeled “Sigma(x) (%)” (default = 0), which is used to account for sources of error beyond counting statistics errors and calibration errors. The extra mass error is combined quadratically with the plutonium mass error above to produce the final plutonium assay mass error:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_513.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_514.png) = Sigma(x) (%) = extra error as percent of
+m<sub>Pu</sub>
