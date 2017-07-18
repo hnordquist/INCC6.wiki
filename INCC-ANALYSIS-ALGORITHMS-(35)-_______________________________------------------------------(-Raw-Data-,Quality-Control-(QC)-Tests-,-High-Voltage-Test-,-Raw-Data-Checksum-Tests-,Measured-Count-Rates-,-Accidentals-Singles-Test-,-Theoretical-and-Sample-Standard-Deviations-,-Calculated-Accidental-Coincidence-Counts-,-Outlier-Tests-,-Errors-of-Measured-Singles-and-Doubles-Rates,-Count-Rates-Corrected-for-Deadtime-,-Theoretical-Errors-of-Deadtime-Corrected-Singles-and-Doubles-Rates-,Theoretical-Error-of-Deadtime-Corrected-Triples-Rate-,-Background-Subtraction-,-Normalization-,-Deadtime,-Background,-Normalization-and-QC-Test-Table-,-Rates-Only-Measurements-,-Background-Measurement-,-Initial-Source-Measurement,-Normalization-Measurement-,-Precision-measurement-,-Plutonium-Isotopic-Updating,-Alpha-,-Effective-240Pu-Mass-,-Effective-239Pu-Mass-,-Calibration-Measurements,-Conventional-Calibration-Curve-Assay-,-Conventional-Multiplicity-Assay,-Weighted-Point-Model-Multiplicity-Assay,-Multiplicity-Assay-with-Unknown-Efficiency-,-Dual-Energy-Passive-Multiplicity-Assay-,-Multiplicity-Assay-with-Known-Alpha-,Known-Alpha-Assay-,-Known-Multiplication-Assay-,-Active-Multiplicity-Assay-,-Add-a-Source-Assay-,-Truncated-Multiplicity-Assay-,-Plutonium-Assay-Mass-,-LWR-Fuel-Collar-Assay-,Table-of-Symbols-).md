@@ -1959,3 +1959,7 @@ The total uranium mass and standard deviation are calculated from
 and 
 
  ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_546.png)
+
+respectively.
+
+The standard deviation of k4</sub> is
