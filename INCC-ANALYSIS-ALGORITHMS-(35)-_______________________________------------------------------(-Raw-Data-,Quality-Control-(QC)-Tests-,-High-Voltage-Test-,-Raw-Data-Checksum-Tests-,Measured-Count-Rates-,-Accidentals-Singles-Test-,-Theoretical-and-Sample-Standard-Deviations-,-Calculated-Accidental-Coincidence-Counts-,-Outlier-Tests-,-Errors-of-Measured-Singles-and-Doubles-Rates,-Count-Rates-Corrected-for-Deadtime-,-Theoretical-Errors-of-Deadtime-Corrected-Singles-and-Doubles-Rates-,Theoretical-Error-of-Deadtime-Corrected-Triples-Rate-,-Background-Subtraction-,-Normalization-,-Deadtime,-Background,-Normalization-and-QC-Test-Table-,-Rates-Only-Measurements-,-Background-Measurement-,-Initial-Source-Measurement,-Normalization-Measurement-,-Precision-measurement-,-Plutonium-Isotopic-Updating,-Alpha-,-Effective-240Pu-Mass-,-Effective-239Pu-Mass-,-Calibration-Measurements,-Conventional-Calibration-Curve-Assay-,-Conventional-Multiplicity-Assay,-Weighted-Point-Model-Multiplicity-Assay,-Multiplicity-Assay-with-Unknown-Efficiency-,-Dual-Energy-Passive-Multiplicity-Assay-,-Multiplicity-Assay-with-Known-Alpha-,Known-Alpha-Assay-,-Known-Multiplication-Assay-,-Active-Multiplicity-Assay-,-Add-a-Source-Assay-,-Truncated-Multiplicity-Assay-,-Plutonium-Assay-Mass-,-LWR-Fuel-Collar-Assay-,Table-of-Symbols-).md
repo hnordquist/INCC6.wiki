@@ -1798,3 +1798,93 @@ where
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_514.png) = Sigma(x) (%) = extra error as percent of
 m<sub>Pu</sub>
+# LWR Fuel Collar Assay
+The assay of light water reactor (LWR) fuel using the LWR collar detector is performed as described in Ref. 31. The calibration equation is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_515.png)
+
+where m<sub>235</sub> is the <sup>235</sup>U mass per unit length of fuel, a and b are calibration parameters, and D<sub>c</sub> is the corrected doubles rate:
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_516.png)
+
+where D is the measured doubles rate and where the k<sub>i</sub> are correction factors described below. In this section all rates are corrected for deadtime and background. The calibration equation is solved for m<sub>235</sub> as shown in the section “Conventional Calibration Curve Assay.”
+The six correction factors are:
+
+k0             americium-lithium (AmLi) source yield factor
+
+k1             efficiency factor
+
+k2             detector response factor
+
+k3             poison factor
+
+k4             uranium factor
+
+k5             miscellaneous effects factor
+
+The source yield factor is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_517.png)
+
+where
+Δ<sub>t1</sub> = assay measurement date - calibration date
+
+T<sub>1/2</sub> = <sup>241</sup>Am half life (433.6 years)
+
+
+where
+
+Y = neutron yield of the AmLi source used for the measurement (applied source)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_518.png)
+
+Y<Sub>MRC95</sub> = neutron yield of the reference AmLi source MCR95
+The relative yields r<sub>y</sub> for a number of sources are listed in Table II of Ref. 31.
+The standard deviation of k<sub>0</sub> is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_519.png)
+
+where
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_525.png)
+
+and ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_526.png) 
+is obtained from the normalization measurement; the measurement of MRC95
+used to obtain the relative source yield is not the same measurement used to obtain the reference 
+MRC95 singles rate for normalization measurements.
+
+If
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_527.png)
+
+where p<sub>collar</sub> is the acceptance limit for the collar normalization measurement in percent, then
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_528.png)
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_529.png)
+
+
+The detector response factor k<sub>2</sub> is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_530.png)
+
+where
+D<sub>ref_collar</sub> = doubles rate for the reference collar on the cross calibration date with the
+reference fuel assembly.
+and
+
+
+D<sub>applied_collar</sub> = doubles rate for the applied collar on the cross calibration date with the 
+reference fuel assembly.
+
+The standard deviation of k2 is estimated to be
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_531.png)
+
+
+The detector response factors for a number of collars are listed for BWR and PWR
+assemblies with and without cadmium liners in Tables XII-XV in Ref. 31.
+
+The poison factor is
+
+![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_532.png)
