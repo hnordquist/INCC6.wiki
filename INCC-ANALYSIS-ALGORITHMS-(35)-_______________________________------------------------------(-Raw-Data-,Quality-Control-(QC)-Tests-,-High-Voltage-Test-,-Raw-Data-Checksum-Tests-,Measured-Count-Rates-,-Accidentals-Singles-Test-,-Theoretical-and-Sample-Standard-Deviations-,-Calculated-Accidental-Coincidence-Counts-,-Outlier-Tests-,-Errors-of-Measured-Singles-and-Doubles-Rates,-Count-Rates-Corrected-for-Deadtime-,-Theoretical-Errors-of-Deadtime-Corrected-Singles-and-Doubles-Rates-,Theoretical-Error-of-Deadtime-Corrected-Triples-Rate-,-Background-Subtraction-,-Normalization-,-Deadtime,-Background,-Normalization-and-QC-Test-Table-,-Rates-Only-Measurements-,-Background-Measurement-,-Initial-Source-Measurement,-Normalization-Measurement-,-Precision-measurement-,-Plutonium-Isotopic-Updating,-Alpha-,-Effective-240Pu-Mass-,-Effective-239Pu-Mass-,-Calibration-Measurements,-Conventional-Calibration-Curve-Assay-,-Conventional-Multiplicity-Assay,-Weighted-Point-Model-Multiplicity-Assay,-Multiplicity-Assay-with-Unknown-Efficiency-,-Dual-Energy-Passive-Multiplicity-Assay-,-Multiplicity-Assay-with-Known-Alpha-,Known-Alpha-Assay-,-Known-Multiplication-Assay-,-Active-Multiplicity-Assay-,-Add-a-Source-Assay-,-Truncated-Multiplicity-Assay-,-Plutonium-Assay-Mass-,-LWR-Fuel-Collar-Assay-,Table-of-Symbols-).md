@@ -1705,3 +1705,7 @@ When truncated multiplicity is used in an add-a-source system, the ones rate is 
 but w<sub>aas</sub> is not restricted to this value; rather, it is an add-a-source calibration parameter (default = 1.2). The weighting factor does not have an assigned error, so
 
 ![](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/image9_484.png)
+
+The doubles rate derived from the ones rate is used for add-a-source analysis only when this doubles rate is below a threshold value called the “Truncated multiplicity doubles rate upper limit” (default = 100 counts/s). For doubles rates above this value, the standard add-a-source analysis is done.
+### Assay calculation: known efficiency
+This calculation assumes that the neutron detection efficiency is not significantly changed by sample moderation and absorption. The efficiency is
