@@ -1,0 +1,1 @@
+The INCC Regression Test Suite was created to verify the INCC calculations whenever a new version of software is released. This test suite may be run by downloading the 
