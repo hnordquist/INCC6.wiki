@@ -12,7 +12,7 @@ What's new in INCC6?
 <p>Nuclear Engineering and Nonproliferation Division</p>
 <p>Safeguards Science and Technology Group, NEN-1</p>
 <p>Point of contact: Heather Nordquist <p>Point of contact: Heather Nordquist 
-    `<a rel="nofollow" class="external text" href="mailto:heather@lanl.gov">heather@lanl.gov</a>`
+    <a rel="nofollow" class="external text" href="mailto:heather@lanl.gov">heather@lanl.gov</a>
  (505) 667-0234</p>
 
           
