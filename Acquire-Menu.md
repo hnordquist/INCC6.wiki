@@ -53,8 +53,8 @@ The data source can be shift register, list mode device, list mode pulse/pair fi
 *    Database refers to the database of previously acquired measurement data.
 *    List Mode Device refers to a PTR-32 device connected to the computer.
 *    Disk file refers to specially formatted disk files that allow arbitrary measurement data sets to be analyzed.
-*    Manual entry allows the user to type in a count time, measurement date and up to 200 sets of totals (singles), reals plus accidentals and accidentals.
-*     Review disk file refers to measurement data files that have been exported by Radiation Review or iRap programs.
+*    Manual entry allows the user to type in a count time, measurement date and up to 200 cycles of data.
+*    Review disk file refers to measurement data files that have been exported by Radiation Review or iRap programs.
 
 If you select **Database** as the data source, you will get an inverse chronological list (most recent first) of previous measurements of the same data acquisition method. When you select one of the previous measurements, the raw measurement data for that measurement are read from the database and are processed as though they came from the device. All of the parameters that are used to process the data are the current parameters in the database. This allows you, for example, to reanalyze old measurement data with different background, deadtime, calibration coefficients, etc. Measurements can only be reanalyzed one at a time.
 
