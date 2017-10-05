@@ -69,8 +69,6 @@ Check the ending comment box if you want to be able to add a description of the 
 You can select the detail to display and print by checking boxes for the desired options under **Setup | Facility/Inspection**.
 
 When the doubles rate is obtained from the calculated accidentals coincidence rate, the doubles rate for a complete measurement is calculated as the average of the doubles rates for the individual cycles and differs slightly from the doubles rate calculated from the summed raw data; this method was chosen because the calculation assumes that the singles rate is constant during the data collection, and this is more likely to be true for each cycle than for the entire measurement.
-
-
 ## Rates Only Acquire
 To use this feature, select **Acquire | Rates only**. A Rates only measurement is a general purpose measurement used simply to get singles, doubles, triples and scaler count rates. You can enter an item id to identify the measurement. The program does nothing with the results except save them in the database. This measurement method corrects the raw data for deadtime and normalization, and subtracts background. These measurements can later be reanalyzed as verification measurements by selecting _Database_ as the data source after selecting **Acquire | Verification**.
 ## Background Acquire
