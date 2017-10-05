@@ -6,14 +6,10 @@ What's new in INCC6?
 * [Collar Using Cf for Active Measurement](https://github.com/hnordquist/INCC6/wiki/Collar-Using-Cf-Source-for-Active-Measurements)
 * [Regression Test Suite](https://github.com/hnordquist/INCC6/wiki/Regression-Test-Suite)
 
-### LA-UR-10-6227
+### LA-UR-10-6227 -- INCC User Guide 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Los_Alamos_logo.svg/200px-Los_Alamos_logo.svg.png)
-<p>Nuclear Nonproliferation Division</p>
-<p>Safeguards Science and Technology Group, N-1</p>
-<p>Safeguards and Security Systems Group, N-4</p>
-          
-                                INCC Software
-                                Users Manual
-                                March 29, 2009
+<p>Nuclear Engineering and Nonproliferation Division</p>
+<p>Safeguards Science and Technology Group, NEN-1</p>
+<p>Point of contact: Heather Nordquist [heather@lanl.gov](mailto:heather@lanl.gov) (505) 667-0234</p>
 
-INCC User Guide                                                                                      Contents • 1
+          
