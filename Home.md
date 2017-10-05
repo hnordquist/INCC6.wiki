@@ -1,4 +1,8 @@
 Welcome to the INCC6 wiki!
+
+What's new in INCC6?
+
+List mode
 ### LA-UR-10-6227
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Los_Alamos_logo.svg/200px-Los_Alamos_logo.svg.png)
 <p>Nuclear Nonproliferation Division</p>
