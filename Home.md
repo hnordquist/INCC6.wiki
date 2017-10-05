@@ -11,6 +11,8 @@ What's new in INCC6?
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Los_Alamos_logo.svg/200px-Los_Alamos_logo.svg.png)
 <p>Nuclear Engineering and Nonproliferation Division</p>
 <p>Safeguards Science and Technology Group, NEN-1</p>
-<p>Point of contact: Heather Nordquist [heather@lanl.gov]([mailto:heather@lanl.gov?Subject=Help with INCC) (505) 667-0234</p>
+<p>Point of contact: Heather Nordquist <p>Point of contact: Heather Nordquist 
+    `<a rel="nofollow" class="external text" href="mailto:heather@lanl.gov">heather@lanl.gov</a>`
+ (505) 667-0234</p>
 
           
