@@ -2,8 +2,9 @@ IAEA has 10 ‘pull requests’, containing potentially useful fixes and improve
 
 IAEA provides these as 10 sequential pull requests for the ‘master’ branch or trunk. Each pull request is on a commit made into a uniquely named branch. Every pull request branch is based on the ‘master’ branch, with the preceding pull request commits included. The pull requests are not all mutually exclusive, especially the database schema changes. Consider managing each request in the order presented here. 
 
-Commits with database schema changes are marked with DB
-Commits with significant bug fixes are marked X
+Commits with database schema changes are marked with **DB**
+
+Commits with significant bug fixes are marked **X**
 
 The branch ‘IAEAContrib’ has all 10 commits mentioned above, as does PR10IAEA. These branches contain new features and bug fixes from IAEA for LANL.
 
