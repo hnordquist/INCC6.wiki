@@ -9,7 +9,7 @@ To run the test suite:
 ![]([[https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/ncctestercmd.jpg]|alt=ncctestercmd])
 
 3. Press enter to run the tester. The command line and parameters are as follows:
-NCCTester.exe <<folder for results>> <<folder with test files>> <<tolerance as a floating point value>>
+NCCTester.exe [folder for results] [folder with test files] [tolerance as a floating point value]
 ![]([[https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/ncctesterresultscmd.jpg]|alt=ncctesterresultscmd])
 
 Results will be shown to the screen.
