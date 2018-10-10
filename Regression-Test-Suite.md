@@ -4,7 +4,7 @@ To run the test suite:
 
 1. Place the tester and required files in a folder of your choosing (here we used c:\NCC Tester)
 ![]([[https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/ncctesterfolder.jpg|alt=ncctesterfolder]])
-
+![NCC Tester Folder](https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/ncctesterfolder.jpg)
 2. Open a command window and navigate to the folder containing the NCCTester.exe
 ![]([[https://github.com/hnordquist/INCC6/blob/master/Help/ImagesExt/ncctestercmd.jpg]|alt=ncctestercmd])
 
